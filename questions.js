@@ -9,11 +9,12 @@ window.GST_CONFIG = {
   shuffleQuestions: true,
   shuffleOptions: true,
   passMark: 50,             // percent shown as "Passing" on results
-  whatsappUrl: "https://whatsapp.com/channel/0029VbCdz9H6rsQoEQkTTV2J",  // required join step, shown once per device. Leave empty to turn it off.
+  whatsappUrl: "https://whatsapp.com/channel/0029VbCdz9H6rsQoEQkTTV2J",  // official channel link. Students are invited after finishing a test, and see a Join button on the home screen. Leave empty to turn it off.
   premiumPrice: "₦2,000",   // shown on the Premium card and in the WhatsApp message
   premiumWhatsApp: "2349058237495",       // your WhatsApp number for premium requests: digits only, with country code, e.g. 2348012345678
-  freeDailyQuestions: 20,   // free users can practise this many questions a day. Premium has no limit. Use 0 to remove the limit.
+  freeDailyQuestions: 30,   // free users can practise this many questions a day (in 10s, 20s or 30s). Premium has no limit. Use 0 to remove the limit.
   freeExplanations: false,  // false = detailed explanations are for Premium only. true = free users see them too.
+  shareUrl: "",             // your live website link, used in "Share score" messages. Leave empty to use the link the student is on.
   premiumGroupUrl: "",      // paste your premium WhatsApp group invite link here. Students see a Join button after unlocking.
   signupForm: {             // every new sign-in is saved to this Google Form (open the form, then Responses)
     url: "https://docs.google.com/forms/d/e/1FAIpQLScd9SyaZ0-m3hLDU13t0e8jU4AJavuWGxquXB-8K0r4wDaJTg/formResponse",
@@ -1459,6 +1460,531 @@ window.GST_COURSES = [
         options: ["True", "False"],
         answer: 0,
         explain: "True. A summary must be clear and understandable."
+      },
+      {
+        q: "The success of the Use of English course can be measured by the learner's explicit knowledge of rules.",
+        topic: "Basic Skills of Communication",
+        options: ["True", "False"],
+        answer: 1,
+        explain: "False. The course aims at communicative competence, which is the ability to use English well in real situations, and not only knowing its rules."
+      },
+      {
+        q: "A diphthong is regarded as two separate vowels.",
+        topic: "Pronunciation",
+        options: ["True", "False"],
+        answer: 1,
+        explain: "False. A diphthong is one vowel sound made of two elements in a single syllable, such as /aɪ/ in 'time'."
+      },
+      {
+        q: "Two types of lexical verbs are:",
+        topic: "Phrases and Groups",
+        options: ["primary and modal", "finite and auxiliary", "transitive and intransitive", "regular and modal"],
+        answer: 2,
+        explain: "Transitive verbs take an object. Intransitive verbs do not."
+      },
+      {
+        q: "A subjective noun phrase does the work of the grammatical subject by being the ____ of the predicator in a sentence.",
+        topic: "Clauses",
+        options: ["agent", "recipient", "messenger", "beneficiary"],
+        answer: 0,
+        explain: "The subject usually names the doer, or agent, of the action."
+      },
+      {
+        q: "Which of these auxiliary verbs does not change in reported speech?",
+        topic: "Reporting",
+        options: ["will", "can", "should", "may"],
+        answer: 2,
+        explain: "Will, can and may become would, could and might. Should stays the same."
+      },
+      {
+        q: "Another name for synonymy is:",
+        topic: "Cohesion",
+        options: ["sameness of meaning", "opposite of meaning", "inclusion of meaning", "many meanings"],
+        answer: 0,
+        explain: "Synonyms such as big and large have similar meanings."
+      },
+      {
+        q: "An ideogrammatic writing system is one in which:",
+        topic: "The Writing Skill",
+        options: ["a symbol represents a single sound", "a symbol represents a letter only", "a symbol represents an idea or a whole word", "a symbol represents a syllable"],
+        answer: 2,
+        explain: "Ideograms, such as Chinese characters, stand for ideas or words and not for sounds."
+      },
+      {
+        q: "Wrong use of punctuation marks can:",
+        topic: "Mechanics of Written English",
+        options: ["hinder the comprehension of a written material", "make a text shorter", "make the spelling correct", "improve the meaning"],
+        answer: 0,
+        explain: "'Let's eat, Grandma' and 'Let's eat Grandma' mean very different things."
+      },
+      {
+        q: "Which of the following is a barrier to effective listening?",
+        topic: "Listening Skills",
+        options: ["eye contact", "taking notes", "noise and distractions", "asking questions"],
+        answer: 2,
+        explain: "Noise and distractions stop the listener from taking in the message. The other three help listening."
+      },
+      {
+        q: "A dictionary entry usually tells you the word's:",
+        topic: "The Dictionary",
+        options: ["meaning, pronunciation and word class", "author, price and publisher only", "length and weight", "only its spelling"],
+        answer: 0,
+        explain: "A typical entry gives how to say the word, what class it belongs to and what it means."
+      },
+      {
+        q: "How many syllables does the word 'communication' have?",
+        topic: "Pronunciation",
+        options: ["three", "four", "five", "six"],
+        answer: 2,
+        explain: "The word breaks into com-mu-ni-ca-tion, which is five syllables."
+      },
+      {
+        q: "Which of the following words contains a silent letter?",
+        topic: "Pronunciation",
+        options: ["knife", "ship", "bed", "milk"],
+        answer: 0,
+        explain: "The k in knife is not pronounced."
+      },
+      {
+        q: "The word 'church' begins with which sound?",
+        topic: "Pronunciation",
+        options: ["/ʃ/", "/k/", "/tʃ/", "/dʒ/"],
+        answer: 2,
+        explain: "The letters ch in church spell the affricate /tʃ/."
+      },
+      {
+        q: "The suffix -ness in the word 'kindness' forms a:",
+        topic: "Morphology",
+        options: ["noun from an adjective", "verb from a noun", "adverb from an adjective", "adjective from a verb"],
+        answer: 0,
+        explain: "Kind is an adjective. Adding -ness makes the noun kindness."
+      },
+      {
+        q: "Which of the following words is formed by compounding?",
+        topic: "Morphology",
+        options: ["happiness", "unkind", "classroom", "teachers"],
+        answer: 2,
+        explain: "Classroom joins the two words class and room."
+      },
+      {
+        q: "How many morphemes are in the word 'unbelievable'?",
+        topic: "Morphology",
+        options: ["three", "two", "four", "five"],
+        answer: 0,
+        explain: "The word is un- + believe + -able, which is three morphemes."
+      },
+      {
+        q: "In the sentence 'She sang beautifully', the adverb is:",
+        topic: "Word Classes",
+        options: ["she", "sang", "beautifully", "none of the words"],
+        answer: 2,
+        explain: "Beautifully tells how she sang, so it modifies the verb."
+      },
+      {
+        q: "The word 'honesty' is an example of a(n):",
+        topic: "Word Classes",
+        options: ["abstract noun", "proper noun", "collective noun", "concrete noun"],
+        answer: 0,
+        explain: "Honesty names a quality that we cannot see or touch."
+      },
+      {
+        q: "Which of the following is a proper noun?",
+        topic: "Word Classes",
+        options: ["country", "city", "Nigeria", "river"],
+        answer: 2,
+        explain: "A proper noun names a particular person or place and begins with a capital letter."
+      },
+      {
+        q: "A simple sentence contains:",
+        topic: "Sentences",
+        options: ["one independent clause", "two independent clauses", "one main and one subordinate clause", "three subordinate clauses"],
+        answer: 0,
+        explain: "A simple sentence has just one clause that can stand alone."
+      },
+      {
+        q: "Which of the following is an imperative sentence?",
+        topic: "Sentences",
+        options: ["Did you close the door?", "The door is closed.", "Close the door.", "What a big door!"],
+        answer: 2,
+        explain: "An imperative sentence gives a command or request."
+      },
+      {
+        q: "In 'He gave her a book', the word 'her' is the:",
+        topic: "Sentences",
+        options: ["indirect object", "direct object", "subject", "adjunct"],
+        answer: 0,
+        explain: "'Her' receives the book, so it is the indirect object."
+      },
+      {
+        q: "Neither of the boys ____ here.",
+        topic: "Concord",
+        options: ["are", "were", "is", "have been"],
+        answer: 2,
+        explain: "'Neither' is singular, so it takes is."
+      },
+      {
+        q: "Mathematics ____ my favourite subject.",
+        topic: "Concord",
+        options: ["is", "are", "were", "have"],
+        answer: 0,
+        explain: "Names of subjects ending in -ics are singular."
+      },
+      {
+        q: "Each of the girls ____ a book.",
+        topic: "Concord",
+        options: ["have", "are having", "has", "were"],
+        answer: 2,
+        explain: "'Each' is singular, so it takes has."
+      },
+      {
+        q: "They ____ football when it started to rain.",
+        topic: "Tense",
+        options: ["were playing", "play", "have played", "will play"],
+        answer: 0,
+        explain: "The past continuous shows an action in progress when another past action happened."
+      },
+      {
+        q: "If I ____ rich, I would travel the world.",
+        topic: "Tense",
+        options: ["am", "was being", "were", "will be"],
+        answer: 2,
+        explain: "Were is used for unreal conditions in the subjunctive."
+      },
+      {
+        q: "The passive form of 'They are building a house' is:",
+        topic: "Passive Voice",
+        options: ["A house is being built.", "A house is built.", "A house was being built.", "A house has built."],
+        answer: 0,
+        explain: "The present continuous passive uses is/are being plus the past participle."
+      },
+      {
+        q: "'I will come tomorrow,' he said. In reported speech this becomes:",
+        topic: "Reporting",
+        options: ["He said he will come tomorrow.", "He said he came the next day.", "He said he would come the next day.", "He said I would come tomorrow."],
+        answer: 2,
+        explain: "Will becomes would, and tomorrow becomes the next day."
+      },
+      {
+        q: "The American English word for the British 'lift' is:",
+        topic: "Varieties of English",
+        options: ["elevator", "escalator", "stairs", "hoist"],
+        answer: 0,
+        explain: "Americans say elevator and British speakers say lift."
+      },
+      {
+        q: "The American English word for the British 'biscuit' (a small sweet baked item) is:",
+        topic: "Varieties of English",
+        options: ["cake", "pie", "cookie", "tart"],
+        answer: 2,
+        explain: "Cookie is American. Biscuit is British."
+      },
+      {
+        q: "In Nigerian English, a 'go-slow' means:",
+        topic: "Varieties of English",
+        options: ["a traffic jam", "a slow walker", "a strike by workers", "a type of food"],
+        answer: 0,
+        explain: "Go-slow is a well-known Nigerian English word for heavy, slow traffic."
+      },
+      {
+        q: "Words such as 'plaintiff' and 'verdict' belong to the ____ register.",
+        topic: "English Registers",
+        options: ["sports", "religion", "law", "agriculture"],
+        answer: 2,
+        explain: "They are used in courts and legal work."
+      },
+      {
+        q: "Which of the following is a conjunction used to link sentences in a text?",
+        topic: "Cohesion",
+        options: ["however", "quickly", "table", "beautiful"],
+        answer: 0,
+        explain: "However links two ideas and shows contrast."
+      },
+      {
+        q: "A question mark is used at the end of a:",
+        topic: "Mechanics of Written English",
+        options: ["statement", "command", "direct question", "long paragraph"],
+        answer: 2,
+        explain: "A direct question ends with a question mark."
+      },
+      {
+        q: "Quotation marks are used to:",
+        topic: "Mechanics of Written English",
+        options: ["enclose direct speech", "end a sentence", "show possession", "separate list items"],
+        answer: 0,
+        explain: "Quotation marks show the exact words that someone said."
+      },
+      {
+        q: "Which of the following is the correct spelling of the word meaning 'to make someone feel ashamed'?",
+        topic: "Mechanics of Written English",
+        options: ["embarass", "embarras", "embarrass", "embaras"],
+        answer: 2,
+        explain: "Embarrass has a double r and a double s."
+      },
+      {
+        q: "Which of the following is the correct spelling of the word meaning 'to divide'?",
+        topic: "Mechanics of Written English",
+        options: ["separate", "seperate", "separete", "sepparate"],
+        answer: 0,
+        explain: "Separate has an 'a' in the middle: sep-a-rate."
+      },
+      {
+        q: "Transitional words such as 'however' and 'nevertheless' show:",
+        topic: "The Paragraph",
+        options: ["addition", "time", "contrast", "result"],
+        answer: 2,
+        explain: "They tell the reader that the next idea goes against the previous one."
+      },
+      {
+        q: "A good summary is:",
+        topic: "Summarisation",
+        options: ["shorter than the original and written in your own words", "longer than the original", "a copy of the first paragraph", "full of examples from the passage"],
+        answer: 0,
+        explain: "A summary keeps the main points and leaves out detail."
+      },
+      {
+        q: "Reading a passage quickly to get the general idea is called:",
+        topic: "Reading",
+        options: ["scanning", "memorising", "skimming", "proofreading"],
+        answer: 2,
+        explain: "Skimming means reading fast to get the main idea without reading every word."
+      },
+      {
+        q: "Context clues help a reader to:",
+        topic: "Reading",
+        options: ["guess the meaning of unknown words", "write faster", "spell better", "speak louder"],
+        answer: 0,
+        explain: "The words around an unfamiliar word often hint at its meaning."
+      },
+      {
+        q: "Taking notes while listening helps you to:",
+        topic: "Listening Skills",
+        options: ["talk more", "avoid the speaker", "remember the main points", "stop paying attention"],
+        answer: 2,
+        explain: "Notes keep the key points for later."
+      },
+      {
+        q: "The students ____ present.",
+        topic: "Concord",
+        options: ["are", "is", "has been", "was"],
+        answer: 0,
+        explain: "'Students' is plural, so it takes are."
+      },
+      {
+        q: "I ____ in this town since 2020.",
+        topic: "Tense",
+        options: ["lived", "am living", "have lived", "will live"],
+        answer: 2,
+        explain: "'Since' with a past starting point calls for the present perfect."
+      },
+      {
+        q: "The passive form of 'The teacher praised the students' is:",
+        topic: "Passive Voice",
+        options: ["The students were praised by the teacher.", "The students praised the teacher.", "The teacher was praised by the students.", "The students are praising the teacher."],
+        answer: 0,
+        explain: "The object becomes the subject, and the verb becomes was or were plus the past participle."
+      },
+      {
+        q: "Which of the following words is an article?",
+        topic: "Word Classes",
+        options: ["at", "and", "an", "any"],
+        answer: 2,
+        explain: "A, an and the are the articles."
+      },
+      {
+        q: "A relative clause usually begins with a word such as:",
+        topic: "Clauses",
+        options: ["who", "but", "and", "so"],
+        answer: 0,
+        explain: "Who, which, whom, whose and that begin relative clauses."
+      },
+      {
+        q: "Which of the following sentences is punctuated correctly?",
+        topic: "Mechanics of Written English",
+        options: ["She bought, bread rice and beans.", "She bought bread rice, and, beans.", "She bought bread, rice and beans.", "She bought bread. rice and beans."],
+        answer: 2,
+        explain: "Commas separate the items in a list."
+      },
+      {
+        q: "Interrupting a speaker again and again is a barrier to:",
+        topic: "Listening Skills",
+        options: ["effective listening", "good writing", "correct spelling", "clear pronunciation"],
+        answer: 0,
+        explain: "Interruptions stop the speaker from finishing the message."
+      },
+      {
+        q: "Communication is a fundamental aspect of human interaction, enabling the exchange of:",
+        topic: "Rudiments of Communication",
+        options: ["money, goods and services", "land, houses and cars", "ideas, information and emotions", "books, pens and papers"],
+        answer: 2,
+        explain: "Communication lets people share ideas, information and feelings with each other."
+      },
+      {
+        q: "By the end of the first unit, students should be able to define communication and explain its basic:",
+        topic: "Rudiments of Communication",
+        options: ["components", "rules of spelling", "types of dictionaries", "figures of speech"],
+        answer: 0,
+        explain: "The unit introduces the basic parts that make up the communication process."
+      },
+      {
+        q: "Understanding the core principles of communication helps individuals to:",
+        topic: "Rudiments of Communication",
+        options: ["avoid group work", "speak without listening", "connect effectively, build relationships and achieve shared goals", "write without reading"],
+        answer: 2,
+        explain: "Knowing how communication works makes it easier to deal with other people."
+      },
+      {
+        q: "The core components of communication skills in English are the ability to:",
+        topic: "Rudiments of Communication",
+        options: ["listen, speak, read and write", "sing, dance, draw and act", "count, add, subtract and divide", "buy, sell, trade and save"],
+        answer: 0,
+        explain: "The four language skills are listening, speaking, reading and writing."
+      },
+      {
+        q: "Decoding is the receiver's act of interpreting the symbols sent by the sender based on their own experiences, culture and context.",
+        topic: "Rudiments of Communication",
+        options: ["True", "False"],
+        answer: 0,
+        explain: "True. The receiver turns the symbols back into meaning using what they know and where they come from."
+      },
+      {
+        q: "The act of interpreting the symbols sent by the sender is called:",
+        topic: "Rudiments of Communication",
+        options: ["decoding", "encoding", "feedback", "transmission"],
+        answer: 0,
+        explain: "The receiver decodes the message to find its meaning."
+      },
+      {
+        q: "The receiver in the communication process is the person who:",
+        topic: "Rudiments of Communication",
+        options: ["creates the message", "encodes the message", "gets and interprets the message", "interrupts the message"],
+        answer: 2,
+        explain: "The receiver is the target of the message and decodes it."
+      },
+      {
+        q: "The channel in the communication process is:",
+        topic: "Rudiments of Communication",
+        options: ["the medium through which the message travels", "the sender's feelings", "the receiver's answer", "the meaning of the message"],
+        answer: 0,
+        explain: "Speech, writing, telephone and email are channels."
+      },
+      {
+        q: "Feedback helps the sender to know:",
+        topic: "Rudiments of Communication",
+        options: ["the receiver's age", "the price of the message", "whether the message was understood as intended", "the sender's weight"],
+        answer: 2,
+        explain: "With feedback, the sender can correct or repeat the message if needed."
+      },
+      {
+        q: "Loud music during a conversation is an example of ____ noise.",
+        topic: "Rudiments of Communication",
+        options: ["physical", "semantic", "psychological", "emotional"],
+        answer: 0,
+        explain: "Physical noise is a sound or disturbance in the environment."
+      },
+      {
+        q: "A receiver who is not listening because of prejudice against the speaker is facing ____ noise.",
+        topic: "Rudiments of Communication",
+        options: ["physical", "semantic", "psychological", "mechanical"],
+        answer: 2,
+        explain: "Psychological noise comes from the mind, such as attitudes and feelings."
+      },
+      {
+        q: "Verbal communication is communication that uses:",
+        topic: "Rudiments of Communication",
+        options: ["words, spoken or written", "only gestures", "only facial expressions", "only silence"],
+        answer: 0,
+        explain: "Words, whether spoken or written, are the basis of verbal communication."
+      },
+      {
+        q: "Gestures, posture and facial expressions belong to ____ communication.",
+        topic: "Rudiments of Communication",
+        options: ["verbal", "written", "non-verbal", "formal"],
+        answer: 2,
+        explain: "They carry meaning without words."
+      },
+      {
+        q: "Maintaining eye contact while someone speaks usually shows:",
+        topic: "Rudiments of Communication",
+        options: ["attention and interest", "boredom", "anger only", "fear only"],
+        answer: 0,
+        explain: "Eye contact tells the speaker that you are listening."
+      },
+      {
+        q: "Which of the following is an example of oral communication?",
+        topic: "Rudiments of Communication",
+        options: ["a letter", "a memo", "a telephone conversation", "a report"],
+        answer: 2,
+        explain: "Oral communication uses spoken words."
+      },
+      {
+        q: "Communication between two or more people face to face is called ____ communication.",
+        topic: "Rudiments of Communication",
+        options: ["interpersonal", "intrapersonal", "mass", "private"],
+        answer: 0,
+        explain: "Inter means between, so interpersonal communication goes between people."
+      },
+      {
+        q: "Two-way communication differs from one-way communication because it includes:",
+        topic: "Rudiments of Communication",
+        options: ["noise", "only writing", "feedback", "only a sender"],
+        answer: 2,
+        explain: "In two-way communication, the receiver responds and the roles can change."
+      },
+      {
+        q: "Communication in which the receiver cannot understand the language used breaks down at the stage of:",
+        topic: "Rudiments of Communication",
+        options: ["decoding", "encoding", "sending", "listening only"],
+        answer: 0,
+        explain: "The receiver cannot turn the symbols into meaning."
+      },
+      {
+        q: "Technical words or 'jargon' that the receiver does not know are a ____ barrier.",
+        topic: "Rudiments of Communication",
+        options: ["physical", "emotional", "semantic", "mechanical"],
+        answer: 2,
+        explain: "Semantic barriers come from the meaning of words."
+      },
+      {
+        q: "The setting or situation in which communication takes place is called the:",
+        topic: "Rudiments of Communication",
+        options: ["context", "channel", "noise", "feedback"],
+        answer: 0,
+        explain: "Context includes the place, time, culture and relationship between the people."
+      },
+      {
+        q: "Which of the following is another name for the sender in the communication process?",
+        topic: "Rudiments of Communication",
+        options: ["target", "decoder", "source", "noise"],
+        answer: 2,
+        explain: "The sender is also called the source or the encoder."
+      },
+      {
+        q: "A good message should be:",
+        topic: "Rudiments of Communication",
+        options: ["clear, concise and complete", "long and confusing", "vague and unfinished", "rude and hurried"],
+        answer: 0,
+        explain: "Clarity, brevity and completeness help the receiver to understand."
+      },
+      {
+        q: "Formal communication is typically used in:",
+        topic: "Rudiments of Communication",
+        options: ["chats between close friends", "jokes at a party", "official settings such as offices and schools", "private diaries only"],
+        answer: 2,
+        explain: "Formal communication follows set rules, such as in letters and meetings."
+      },
+      {
+        q: "Which of the following best describes effective communication?",
+        topic: "Rudiments of Communication",
+        options: ["the message is understood by the receiver as the sender intended", "the sender speaks the loudest", "the message is as long as possible", "the receiver never replies"],
+        answer: 0,
+        explain: "Communication is effective when the meaning received matches the meaning sent."
+      },
+      {
+        q: "Hearing a sound and listening to a message differ in that:",
+        topic: "Rudiments of Communication",
+        options: ["hearing needs training and listening does not", "they mean exactly the same", "listening needs attention and understanding, while hearing happens naturally", "listening is only for the deaf"],
+        answer: 2,
+        explain: "Hearing is natural. Listening is a skill that has to be practised."
       }
     ]
   }

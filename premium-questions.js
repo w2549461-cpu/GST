@@ -1060,6 +1060,531 @@ window.GST_PREMIUM = {
       options: ["True", "False"],
       answer: 1,
       explain: "False. Copying whole sentences or phrases is not good summary writing."
+    },
+    {
+      q: "The last of the short vowels, /ə/, is also known as:",
+      topic: "Pronunciation",
+      options: ["a diphthong", "schwa", "a glide", "a plosive"],
+      answer: 1,
+      explain: "The weak vowel /ə/, as in the first sound of 'about', is called the schwa."
+    },
+    {
+      q: "Which of the following is a level of reading comprehension?",
+      topic: "Reading",
+      options: ["phonetic comprehension", "spelling comprehension", "handwriting comprehension", "literal comprehension"],
+      answer: 3,
+      explain: "Literal comprehension means understanding what the text says directly. Higher levels look for implied meaning and judge the text."
+    },
+    {
+      q: "A direct object with a di-transitive verb can be identified through:",
+      topic: "Phrases and Groups",
+      options: ["relativisation and apposition", "passive transformation and to/for transformation", "subordination and coordination", "pluralisation and negation"],
+      answer: 1,
+      explain: "In 'He gave her a book', 'a book' can become the subject of a passive ('A book was given to her') and can be moved after 'to' ('gave a book to her'). That shows it is the direct object."
+    },
+    {
+      q: "Which of the following is a pattern in which a simple statement can be built?",
+      topic: "Sentences",
+      options: ["PSAC", "CSPA", "APSC", "SPCA"],
+      answer: 3,
+      explain: "The English clause elements usually follow the order Subject, Predicator, Complement, Adjunct, as in SPCA."
+    },
+    {
+      q: "____ context has to do with the environment within which a particular word occurs.",
+      topic: "Meaning in English",
+      options: ["Situational", "Linguistic", "Cultural", "Historical"],
+      answer: 1,
+      explain: "Linguistic context is the words and sentences surrounding a word."
+    },
+    {
+      q: "Writing is best described as:",
+      topic: "The Writing Skill",
+      options: ["the use of speech to share ideas", "the study of old manuscripts", "a way of reading aloud", "the representation of spoken language by means of written symbols"],
+      answer: 3,
+      explain: "Writing turns speech into marks or symbols on a surface."
+    },
+    {
+      q: "Consonants after long vowel sounds spell double before suffixes.",
+      topic: "Mechanics of Written English",
+      options: ["True", "False"],
+      answer: 1,
+      explain: "False. A consonant is not doubled after a long vowel, as in 'boat' to 'boating'. It is doubled after a short vowel, as in 'stop' to 'stopping'."
+    },
+    {
+      q: "The outline is a vital part of the organising and planning process that concludes all writing.",
+      topic: "Outlining",
+      options: ["True", "False"],
+      answer: 1,
+      explain: "False. An outline is a plan made before the writing starts. It does not conclude the writing."
+    },
+    {
+      q: "Registers are the same in every field of activity.",
+      topic: "English Registers",
+      options: ["True", "False"],
+      answer: 1,
+      explain: "False. Each field, such as law, sports or medicine, has its own words and expressions."
+    },
+    {
+      q: "The internet acronym for 'laugh out loud' is:",
+      topic: "English in the Internet Age",
+      options: ["LTL", "LAL", "LOU", "LOL"],
+      answer: 3,
+      explain: "LOL is formed from the first letters of the words."
+    },
+    {
+      q: "Words that sound the same but differ in spelling and meaning are called:",
+      topic: "Pronunciation",
+      options: ["synonyms", "homophones", "antonyms", "homographs"],
+      answer: 1,
+      explain: "Right and write are homophones."
+    },
+    {
+      q: "The word 'ship' begins with which sound?",
+      topic: "Pronunciation",
+      options: ["/s/", "/tʃ/", "/dʒ/", "/ʃ/"],
+      answer: 3,
+      explain: "The letters sh spell the sound /ʃ/."
+    },
+    {
+      q: "Which of the following is a long vowel sound?",
+      topic: "Pronunciation",
+      options: ["/ɪ/", "/uː/", "/ʊ/", "/ə/"],
+      answer: 1,
+      explain: "The length mark ː shows that /uː/, as in 'food', is long. /ɪ/, /ʊ/ and /ə/ are short."
+    },
+    {
+      q: "The prefix 'dis-' in the word 'disagree' gives the meaning of:",
+      topic: "Morphology",
+      options: ["again", "before", "too much", "not or the opposite"],
+      answer: 3,
+      explain: "Dis- reverses the meaning of the base, as in agree and disagree."
+    },
+    {
+      q: "'Smog', formed from smoke and fog, is an example of:",
+      topic: "Morphology",
+      options: ["clipping", "blending", "conversion", "reduplication"],
+      answer: 1,
+      explain: "Blending joins parts of two words to make a new one."
+    },
+    {
+      q: "An adjective is a word that:",
+      topic: "Word Classes",
+      options: ["describes a verb", "joins two clauses", "replaces a noun", "describes a noun"],
+      answer: 3,
+      explain: "In 'a tall girl', tall describes the noun girl."
+    },
+    {
+      q: "A conjunction is a word used to:",
+      topic: "Word Classes",
+      options: ["describe a noun", "join words, phrases or clauses", "replace a noun", "name a person"],
+      answer: 1,
+      explain: "And, but and or are conjunctions."
+    },
+    {
+      q: "The word 'team' is an example of a(n):",
+      topic: "Word Classes",
+      options: ["abstract noun", "proper noun", "adjective", "collective noun"],
+      answer: 3,
+      explain: "A collective noun names a group, such as team, class or flock."
+    },
+    {
+      q: "Which of the following is a possessive pronoun?",
+      topic: "Word Classes",
+      options: ["me", "mine", "myself", "I"],
+      answer: 1,
+      explain: "Mine shows ownership, as in 'The book is mine.'"
+    },
+    {
+      q: "Which of the following is an interrogative sentence?",
+      topic: "Sentences",
+      options: ["Close the door.", "What a lovely day!", "I am going home.", "Where are you going?"],
+      answer: 3,
+      explain: "An interrogative sentence asks a question."
+    },
+    {
+      q: "Which of the following is an exclamatory sentence?",
+      topic: "Sentences",
+      options: ["Is it a beautiful day?", "What a beautiful day!", "It is a beautiful day.", "Come and see the day."],
+      answer: 1,
+      explain: "An exclamatory sentence shows strong feeling."
+    },
+    {
+      q: "A sentence fragment is:",
+      topic: "Sentences",
+      options: ["a very short sentence", "a sentence with two verbs", "a compound sentence", "an incomplete group of words that is punctuated as a sentence"],
+      answer: 3,
+      explain: "'Because it rained.' is a fragment, since it does not complete the thought."
+    },
+    {
+      q: "The news ____ shocking.",
+      topic: "Concord",
+      options: ["are", "is", "were", "have been"],
+      answer: 1,
+      explain: "News looks plural but takes a singular verb."
+    },
+    {
+      q: "The police ____ looking for him.",
+      topic: "Concord",
+      options: ["is", "has been", "was", "are"],
+      answer: 3,
+      explain: "Police is a plural noun and takes a plural verb."
+    },
+    {
+      q: "She ____ to school every day.",
+      topic: "Tense",
+      options: ["go", "goes", "going", "gone"],
+      answer: 1,
+      explain: "A habit in the simple present takes -es with the third person singular."
+    },
+    {
+      q: "By next year, he ____ graduated.",
+      topic: "Tense",
+      options: ["has", "had", "is", "will have"],
+      answer: 3,
+      explain: "The future perfect, will have plus the past participle, shows an action finished before a future time."
+    },
+    {
+      q: "The passive form of 'Ada wrote the letter' is:",
+      topic: "Passive Voice",
+      options: ["The letter wrote Ada.", "The letter was written by Ada.", "Ada was written by the letter.", "The letter is writing by Ada."],
+      answer: 1,
+      explain: "The object becomes the subject, and the verb becomes was plus the past participle."
+    },
+    {
+      q: "'I am tired,' she said. In reported speech this becomes:",
+      topic: "Reporting",
+      options: ["She said she is tired.", "She said I am tired.", "She says she had been tired.", "She said she was tired."],
+      answer: 3,
+      explain: "The tense moves back (am to was) and the pronoun changes."
+    },
+    {
+      q: "'Where do you live?' he asked me. In reported speech this becomes:",
+      topic: "Reporting",
+      options: ["He asked me where do I live.", "He asked me where I lived.", "He asked me where did I live.", "He asked me where I live now."],
+      answer: 1,
+      explain: "A reported question takes statement order and the tense moves back."
+    },
+    {
+      q: "The British English word for the American 'truck' is:",
+      topic: "Varieties of English",
+      options: ["van", "trolley", "tractor", "lorry"],
+      answer: 3,
+      explain: "Lorry is the British word for a large goods vehicle."
+    },
+    {
+      q: "Which of the following spellings is American?",
+      topic: "Varieties of English",
+      options: ["colour", "color", "colur", "coloure"],
+      answer: 1,
+      explain: "American English drops the u in words such as colour, honour and neighbour."
+    },
+    {
+      q: "In Nigerian English, 'okada' means:",
+      topic: "Varieties of English",
+      options: ["a type of market", "a local dish", "a bus stop", "a motorcycle used as a taxi"],
+      answer: 3,
+      explain: "Okada is a motorcycle taxi."
+    },
+    {
+      q: "Words such as 'diagnosis' and 'prescription' belong to the ____ register.",
+      topic: "English Registers",
+      options: ["law", "medicine", "sports", "education"],
+      answer: 1,
+      explain: "They are used in hospitals and health care."
+    },
+    {
+      q: "A word used to avoid repeating a noun is a:",
+      topic: "Cohesion",
+      options: ["verb", "preposition", "article", "pronoun"],
+      answer: 3,
+      explain: "Instead of 'Ada said Ada was tired', we say 'Ada said she was tired.'"
+    },
+    {
+      q: "A colon is used to:",
+      topic: "Mechanics of Written English",
+      options: ["end a sentence", "introduce a list", "show possession", "join two words into one"],
+      answer: 1,
+      explain: "A colon often comes before a list, as in 'Bring these: pen, paper, ruler.'"
+    },
+    {
+      q: "Which of the following is the correct spelling of the word meaning 'needed'?",
+      topic: "Mechanics of Written English",
+      options: ["neccessary", "necesary", "nesessary", "necessary"],
+      answer: 3,
+      explain: "Necessary has one c and two s's."
+    },
+    {
+      q: "Which of the following is the correct spelling of the word meaning 'without doubt'?",
+      topic: "Mechanics of Written English",
+      options: ["definately", "definitely", "definitly", "defanitely"],
+      answer: 1,
+      explain: "Definitely comes from definite, and its spelling is d-e-f-i-n-i-t-e-l-y."
+    },
+    {
+      q: "The topic sentence of a paragraph usually comes:",
+      topic: "The Paragraph",
+      options: ["in the middle only", "after the title only", "at the end of the book", "at the beginning"],
+      answer: 3,
+      explain: "Many paragraphs begin with the topic sentence so the reader knows the main idea at once."
+    },
+    {
+      q: "Transitional words such as 'therefore' and 'consequently' show:",
+      topic: "The Paragraph",
+      options: ["contrast", "result", "time", "example"],
+      answer: 1,
+      explain: "They show that what follows is the result of what came before."
+    },
+    {
+      q: "Good lecture notes should be:",
+      topic: "Note-taking and Note-making",
+      options: ["a copy of everything said", "full of irrelevant examples", "written without headings", "brief and well organised"],
+      answer: 3,
+      explain: "Short, clearly arranged notes are easier to revise."
+    },
+    {
+      q: "Looking quickly through a text to find a specific piece of information, such as a name, is called:",
+      topic: "Reading",
+      options: ["skimming", "scanning", "studying", "proofreading"],
+      answer: 1,
+      explain: "Scanning is reading to find particular details."
+    },
+    {
+      q: "An active listener:",
+      topic: "Listening Skills",
+      options: ["looks away from the speaker", "interrupts often", "thinks about something else", "pays attention, asks questions and gives feedback"],
+      answer: 3,
+      explain: "Active listeners take part in the communication."
+    },
+    {
+      q: "A dictionary arranges its entries:",
+      topic: "The Dictionary",
+      options: ["by length of word", "in alphabetical order", "by date of origin", "in random order"],
+      answer: 1,
+      explain: "Alphabetical order makes a word easy to find."
+    },
+    {
+      q: "Everyone ____ welcome.",
+      topic: "Concord",
+      options: ["are", "were", "have been", "is"],
+      answer: 3,
+      explain: "'Everyone' is singular and takes is."
+    },
+    {
+      q: "He ____ his homework before dinner yesterday.",
+      topic: "Tense",
+      options: ["finishes", "had finished", "has finished", "will finish"],
+      answer: 1,
+      explain: "The past perfect shows an action completed before another past time."
+    },
+    {
+      q: "The word 'quickly' is a(n):",
+      topic: "Word Classes",
+      options: ["adjective", "noun", "pronoun", "adverb"],
+      answer: 3,
+      explain: "It tells how an action is done."
+    },
+    {
+      q: "A compound sentence joins its clauses with a coordinating conjunction such as:",
+      topic: "Sentences",
+      options: ["because", "but", "although", "if"],
+      answer: 1,
+      explain: "And, but and or join clauses of equal rank. The other words begin subordinate clauses."
+    },
+    {
+      q: "An apostrophe is used to show possession and also to show:",
+      topic: "Mechanics of Written English",
+      options: ["a list", "a question", "a pause before an example", "the omission of letters"],
+      answer: 3,
+      explain: "In 'don't', the apostrophe replaces the o in not."
+    },
+    {
+      q: "The main idea of a paragraph is usually found in the:",
+      topic: "Reading",
+      options: ["last word", "topic sentence", "title of the book", "page number"],
+      answer: 1,
+      explain: "The topic sentence states what the paragraph is about."
+    },
+    {
+      q: "Words with opposite meanings are called:",
+      topic: "Meaning in English",
+      options: ["synonyms", "homophones", "collocations", "antonyms"],
+      answer: 3,
+      explain: "Hot and cold are antonyms."
+    },
+    {
+      q: "Effective communication involves the purposeful sharing of thoughts, feelings and ideas through channels such as:",
+      topic: "Rudiments of Communication",
+      options: ["speech only", "speech, writing, gestures and signals", "writing only", "gestures only"],
+      answer: 1,
+      explain: "Messages can be carried by spoken words, written words, gestures and signals."
+    },
+    {
+      q: "Clear and effective communication is critical for:",
+      topic: "Rudiments of Communication",
+      options: ["avoiding all people", "speaking louder than others", "hiding information", "achieving understanding, resolving conflicts and accomplishing shared goals"],
+      answer: 3,
+      explain: "Whether in school, at work or at home, good communication helps people understand each other and work together."
+    },
+    {
+      q: "The main critical components of the communication process are:",
+      topic: "Rudiments of Communication",
+      options: ["pen, paper, book and desk", "sender, message, channel, receiver and feedback", "noun, verb, adjective and adverb", "speech, spelling, sound and stress"],
+      answer: 1,
+      explain: "A message travels from a sender through a channel to a receiver, who responds with feedback."
+    },
+    {
+      q: "Communication is a shared responsibility. The receiver's interpretation (decoding), the clarity of the channel and the presence of feedback all play crucial roles alongside the sender's encoding.",
+      topic: "Rudiments of Communication",
+      options: ["True", "False"],
+      answer: 0,
+      explain: "True. Communication only succeeds when both sender and receiver play their part."
+    },
+    {
+      q: "The transformation of a sender's internal thoughts, ideas or emotions into a symbolic form, such as words, gestures or images, that is ready for transmission is known as:",
+      topic: "Rudiments of Communication",
+      options: ["decoding", "encoding", "feedback", "noise"],
+      answer: 1,
+      explain: "Encoding is putting an idea into a form that can be sent."
+    },
+    {
+      q: "The sender in the communication process is the person who:",
+      topic: "Rudiments of Communication",
+      options: ["receives the message", "blocks the message", "corrects the message", "starts the communication by creating and sending the message"],
+      answer: 3,
+      explain: "The sender, or source, is where the message begins."
+    },
+    {
+      q: "In the communication process, the message is:",
+      topic: "Rudiments of Communication",
+      options: ["the person who sends", "the information, idea or feeling that the sender wants to share", "the noise in the room", "the response to the sender"],
+      answer: 1,
+      explain: "The message is the content that is being communicated."
+    },
+    {
+      q: "Feedback in the communication process is:",
+      topic: "Rudiments of Communication",
+      options: ["the sender's first idea", "the channel used", "the language of the message", "the receiver's response to the message"],
+      answer: 3,
+      explain: "Feedback tells the sender whether the message was understood."
+    },
+    {
+      q: "Anything that interferes with the message in the communication process is called:",
+      topic: "Rudiments of Communication",
+      options: ["feedback", "noise", "encoding", "a channel"],
+      answer: 1,
+      explain: "Noise can be loud sounds, bad mobile signal or even a wrong attitude."
+    },
+    {
+      q: "The use of difficult words that the receiver does not understand is an example of ____ noise.",
+      topic: "Rudiments of Communication",
+      options: ["physical", "physiological", "mechanical", "semantic"],
+      answer: 3,
+      explain: "Semantic noise comes from words and meanings that the receiver cannot follow."
+    },
+    {
+      q: "The two broad forms of communication are:",
+      topic: "Rudiments of Communication",
+      options: ["loud and quiet", "verbal and non-verbal", "old and new", "long and short"],
+      answer: 1,
+      explain: "Verbal communication uses words. Non-verbal communication uses everything else, such as gestures."
+    },
+    {
+      q: "Which of the following is an example of non-verbal communication?",
+      topic: "Rudiments of Communication",
+      options: ["reading a textbook", "writing an email", "giving a speech", "nodding your head"],
+      answer: 3,
+      explain: "Gestures such as nodding, smiling and pointing do not use words."
+    },
+    {
+      q: "The tone, pitch and volume of the voice are known as:",
+      topic: "Rudiments of Communication",
+      options: ["grammar", "paralanguage", "vocabulary", "punctuation"],
+      answer: 1,
+      explain: "Paralanguage is how something is said, apart from the words."
+    },
+    {
+      q: "Which of the following is an example of written communication?",
+      topic: "Rudiments of Communication",
+      options: ["a smile", "a phone call", "a handshake", "an email"],
+      answer: 3,
+      explain: "Emails, letters and memos use written words."
+    },
+    {
+      q: "Communication with oneself, such as thinking or talking to yourself, is called ____ communication.",
+      topic: "Rudiments of Communication",
+      options: ["interpersonal", "intrapersonal", "group", "mass"],
+      answer: 1,
+      explain: "Intra means within, so intrapersonal communication happens within a person."
+    },
+    {
+      q: "Communication addressed to a large audience through the radio, television or newspapers is called ____ communication.",
+      topic: "Rudiments of Communication",
+      options: ["interpersonal", "intrapersonal", "private", "mass"],
+      answer: 3,
+      explain: "Mass communication reaches many people at once through media."
+    },
+    {
+      q: "A lecture in which the students never respond or ask questions is an example of:",
+      topic: "Rudiments of Communication",
+      options: ["two-way communication", "one-way communication", "group discussion", "intrapersonal communication"],
+      answer: 1,
+      explain: "The message flows in one direction only."
+    },
+    {
+      q: "Which of the following is a barrier to communication?",
+      topic: "Rudiments of Communication",
+      options: ["a clear message", "good feedback", "a quiet room", "a language the receiver does not understand"],
+      answer: 3,
+      explain: "A language barrier stops the message from being understood."
+    },
+    {
+      q: "Being angry or upset and unable to listen is an example of an ____ barrier to communication.",
+      topic: "Rudiments of Communication",
+      options: ["physical", "emotional", "semantic", "mechanical"],
+      answer: 1,
+      explain: "Strong feelings can stop a person from listening or speaking clearly."
+    },
+    {
+      q: "The order of the main components in the communication process is:",
+      topic: "Rudiments of Communication",
+      options: ["receiver, channel, message, sender, feedback", "feedback, receiver, message, sender, channel", "message, feedback, sender, channel, receiver", "sender, message, channel, receiver, feedback"],
+      answer: 3,
+      explain: "The sender sends the message through a channel to the receiver, who gives feedback."
+    },
+    {
+      q: "Which of the following is another name for the receiver in the communication process?",
+      topic: "Rudiments of Communication",
+      options: ["encoder", "decoder", "source", "channel"],
+      answer: 1,
+      explain: "The receiver decodes the message."
+    },
+    {
+      q: "Which of the following is NOT a component of the communication process?",
+      topic: "Rudiments of Communication",
+      options: ["sender", "channel", "feedback", "spelling"],
+      answer: 3,
+      explain: "Spelling is a language skill. The components of the process are sender, message, channel, receiver and feedback."
+    },
+    {
+      q: "Informal communication is typically used:",
+      topic: "Rudiments of Communication",
+      options: ["in a court of law", "among friends and family in relaxed settings", "in official letters", "in a speech to the nation"],
+      answer: 1,
+      explain: "Informal communication is relaxed and uses everyday language."
+    },
+    {
+      q: "Communication skills in English matter in academic, professional and personal settings.",
+      topic: "Rudiments of Communication",
+      options: ["True", "False"],
+      answer: 0,
+      explain: "True. Clear communication helps in school, at work and in daily life."
+    },
+    {
+      q: "Whether in academic, professional or personal settings, clear and effective communication is critical for achieving:",
+      topic: "Rudiments of Communication",
+      options: ["silence", "understanding", "confusion", "isolation"],
+      answer: 1,
+      explain: "Clear communication helps people understand each other and reach shared goals."
     }
   ]
 };
