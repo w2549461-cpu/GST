@@ -14,7 +14,16 @@
            false     = it only adds a number on the bell
    link and linkText are optional. Use a full link starting with https://
    ========================================================== */
-window.GST_NOTICES = [
+window.GST_NOTICES = [  {
+    id: "2026-12-07-a",
+    type: "update",
+    popup: true,
+    date: "7 Dec 2026",
+    title: "New for Premium students",
+    text: "Premium students can now access the GST manual and study materials, and should expect something special soon. Not on Premium yet? Tap the Premium button at the top of the home page.",
+    link: "",
+    linkText: ""
+  },
   {
     id: "2026-12-05-a",
     type: "update",
