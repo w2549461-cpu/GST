@@ -827,7 +827,7 @@ function renderPremTeaser(){
   $("#pt-go").onclick=()=>tab("premium");
 }
 function home(){
-  renderChanCard();renderStreak();updateBell();
+  renderChanCard();renderStreak();updateBell();maybePopNotice();
   const first=user.name.split(" ")[0];
   $("#home-h").textContent="Welcome, "+first;
   const rs=$("#resume");
@@ -974,10 +974,11 @@ function sha256(ascii){
 }
 const codeHash=c=>sha256("gst111-premium:"+String(c||"").toUpperCase().replace(/[^A-Z0-9]/g,""));
 const codeOk=h=>!!h&&(window.GST_CODES||[]).indexOf(h)>=0;
+const codeRevoked=h=>!!h&&(window.GST_REVOKED||[]).indexOf(h)>=0;
 function loadScript(src){return new Promise((ok,no)=>{const t=document.createElement("script");t.src=src+"?v="+Date.now();t.onload=ok;t.onerror=no;document.head.appendChild(t)})}
 async function loadPremium(){
   const p=store.get("gst.premium",null);if(!p||!p.token)return;
-  if(!codeOk(p.h)){store.del("gst.premium");store.del("gst.prem.data");removePrem();return}
+  if(codeRevoked(p.h)){store.del("gst.premium");store.del("gst.prem.data");removePrem();return}
   const g=CFG.premiumGroupUrl||"";if(g!==p.group)store.set("gst.premium",{token:p.token,h:p.h,group:g});
   try{
     if(!window.GST_PREMIUM)await loadScript("premium-questions.js");
@@ -1136,6 +1137,14 @@ function openNotices(){
   store.set("gst.seen",Array.from(new Set(seen.concat(list.map(n=>n.id)))).slice(-100));
   updateBell();
   if(!$("#dlg-notice").open)$("#dlg-notice").showModal();
+}
+let noticePopped=false;
+function maybePopNotice(){
+  if(noticePopped||!user)return;
+  const seen=store.get("gst.seen",[]);
+  if(!notices().some(n=>n.popup&&!seen.includes(n.id)))return;
+  noticePopped=true;
+  setTimeout(()=>{if(!document.querySelector("dialog[open]")&&!$("#v-home").hidden)openNotices()},1400);
 }
 $("#bell").onclick=openNotices;
 $("#nt-close").onclick=()=>$("#dlg-notice").close();

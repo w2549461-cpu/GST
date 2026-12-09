@@ -1,4 +1,4 @@
-const V = "gst-cbt-v27"; // change this number whenever you redeploy so phones refresh their saved copy
+const V = "gst-cbt-v29"; // change this number whenever you redeploy so phones refresh their saved copy
 const CORE = ["./", "index.html", "questions.js", "premium-codes.js", "notices.js", "faculties.js", "logo.png", "icon-192.png", "manifest.webmanifest"];
 // files you edit often: always try the network first so new questions show up straight away
 const LIVE = /(\/|index\.html|questions\.js|premium-codes\.js|notices\.js|premium-questions\.js|faculties\.js)$/;

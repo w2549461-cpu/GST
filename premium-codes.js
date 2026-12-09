@@ -1,9 +1,17 @@
 /* ==========================================================
-   PREMIUM CODES (the list of codes that unlock Premium)
+   PREMIUM CODES
    Only scrambled versions of the codes are kept here, so nobody
-   can read a real code from this file. To add more codes, run
-   node tools/make-codes.js 10  and paste the lines it prints.
-   To switch a code off, delete its line and redeploy.
+   can read a real code from this file.
+
+   GST_CODES   = the codes that can unlock Premium right now.
+     To STOP NEW PEOPLE using a code, delete its line from this list.
+     Students who already unlocked Premium with it KEEP their access.
+
+   GST_REVOKED = codes that must stop working for EVERYONE,
+     including students who already unlocked. Use this only for a code
+     that was leaked or abused. Copy the code's line into this list.
+
+   To add more codes, run  node tools/make-codes.js 10  and paste the lines.
    ========================================================== */
 window.GST_CODES = [
   "e1d5ad15711438e2c9cb2be0bb9ccc54e03801ff6259cbab4ee27bb29449bc11",
@@ -27,4 +35,7 @@ window.GST_CODES = [
   "47a2e1cca53fcca5032d8435f8589434940d1fc1b94a5dd8598bcbc7cc235155",
   "8a91b636a820ff6288641dd64ae49642709887a8f411a5068588718bccddf497",
   "e27a13715e276a1fde0961fa6058bd3ed68eded8fb6f0c0e2175c0855a3f7e6f",
+];
+
+window.GST_REVOKED = [
 ];
