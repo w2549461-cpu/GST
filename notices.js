@@ -36,14 +36,14 @@ window.GST_NOTICES = [  {
   }
   /* Example of a notice that pops up. Remove the slashes and fill it in to use it.
   ,{
-    id: "2026-12-08-b",
+    id: "2026-12-11-b",
     type: "update",
     popup: true,
-    date: "8 Dec 2026",
-    title: "Your notice title",
-    text: "A short message for the students.",
-    link: "https://example.com",
-    linkText: "Read more"
+    date: "10 Dec 2026",
+    title: "GST 111 test",
+    text: "GST 111 first test begins between February.",
+    link: "https://whatsapp.com/channel/0029VbCdz9H6rsQoEQkTTV2J",
+    linkText: "our official channel"
   }
   */
 ];
