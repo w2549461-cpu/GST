@@ -20,7 +20,7 @@ window.GST_NOTICES = [  {
     popup: true,
     date: "7 Dec 2026",
     title: "New for Premium students",
-    text: "Premium students can now access the GST manual and study materials, and should expect something special soon. Not on Premium yet? Tap the Premium button at the top of the home page.",
+    text: "Premium students can now access the GST manual and study materials, and should expect something special. Not on Premium yet? Tap the Premium button at the top of the home page.",
     link: "",
     linkText: ""
   },
