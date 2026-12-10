@@ -476,6 +476,37 @@ body.has-tabs footer{padding-bottom:110px}
 .cchip{border-radius:12px}
 .cchip[aria-checked=true]{background:#EEF2FA;border-color:var(--green)}
 .cchip[aria-checked=true]::after{background:var(--gold);color:var(--green);font-weight:700}
+
+/* ===== motion (switched off automatically for people who ask their phone for less motion) ===== */
+@media (prefers-reduced-motion:no-preference){
+  @keyframes gpop{0%{transform:scale(.72);opacity:.4}100%{transform:none;opacity:1}}
+  @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}50%{transform:translateX(5px)}75%{transform:translateX(-3px)}}
+  @keyframes flick{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(1.07) rotate(-3deg)}60%{transform:scale(.97) rotate(2deg)}}
+  @keyframes ring{0%,45%,100%{transform:rotate(0)}8%{transform:rotate(14deg)}16%{transform:rotate(-12deg)}24%{transform:rotate(8deg)}32%{transform:rotate(-5deg)}40%{transform:rotate(2deg)}}
+  @keyframes grow{from{transform:scaleX(0)}}
+  @keyframes fadeIn{from{opacity:0}}
+  .view:not([hidden])>*{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+  .view:not([hidden])>*:nth-child(2){animation-delay:.05s}
+  .view:not([hidden])>*:nth-child(3){animation-delay:.1s}
+  .view:not([hidden])>*:nth-child(4){animation-delay:.15s}
+  .view:not([hidden])>*:nth-child(5){animation-delay:.2s}
+  .view:not([hidden])>*:nth-child(n+6){animation-delay:.25s}
+  .course,.btn,.pf-row,.menu-i,.cchip,.opt{transition:transform .16s ease,box-shadow .2s ease,background-color .2s ease,border-color .2s ease}
+  .course:active,.pf-row:active{transform:scale(.985)}
+  .btn:active,.menu-i:active,.cchip:active{transform:scale(.97)}
+  @media (hover:hover){.course:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(16,26,46,.12)}}
+  .tabbar button[aria-current=page] .ti{animation:gpop .4s cubic-bezier(.34,1.56,.64,1)}
+  .streak-ic svg{transform-origin:50% 85%;animation:flick 3.2s ease-in-out infinite}
+  .bell.ring svg{transform-origin:50% 12%;animation:ring 4.5s ease-in-out 1.4s infinite}
+  .q-bar i{transform-origin:left;animation:grow .9s cubic-bezier(.2,.8,.2,1) .15s both}
+  .chan-bar i{transition:none}
+  .opt.ok{animation:gpop .32s cubic-bezier(.34,1.56,.64,1)}
+  .opt.no{animation:shake .38s ease}
+  .cchip[aria-checked=true]::after{animation:gpop .3s cubic-bezier(.34,1.56,.64,1)}
+  dialog[open]:not(.sheet){animation:pop .22s ease}
+  dialog[open]::backdrop{animation:fadeIn .25s ease}
+  .nt.new{animation:rise .45s ease both}
+}
 </style>
 <noscript><style>#splash{display:none!important}</style></noscript>
 </head>
@@ -860,6 +891,7 @@ function renderProgress(){
   const h=store.get("gst.history",[]),st=store.get("gst.streak",null);
   const best=h.length?Math.max(...h.map(x=>Math.round(x.score/x.total*100)))+"%":"None yet";
   $("#pg-stats").innerHTML=`<div class="stats"><div class="stat"><b>${streakNow()}</b><span>Day streak</span></div><div class="stat"><b>${(st&&st.best)||0}</b><span>Best streak</span></div><div class="stat"><b>${h.length}</b><span>Tests finished</span></div><div class="stat"><b>${best}</b><span>Best score</span></div></div>`;
+  animateStats($("#pg-stats"));
   $("#hist").innerHTML=h.length?`<ul>${h.slice(0,10).map(x=>`<li><span>${esc(x.code)}<small>${fmtDate(x.at)}</small></span><strong>${x.score}/${x.total}</strong></li>`).join("")}</ul>`
     :`<p class="none">Finish a test and it shows up here.</p>`;
   const miss=isPremium()?COURSES.reduce((n,c)=>n+missedOf(c).length,0):0;
@@ -879,7 +911,7 @@ function renderProfile(){
     ${url?`<a class="pf-row" id="pf-chan" href="${esc(url)}" target="_blank" rel="noopener"><span>Official GST channel</span><small>Open</small></a>`:""}
     <button class="pf-row" id="pf-share" type="button"><span>Share this site</span><small>Invite friends</small></button>
     ${dip?`<button class="pf-row" id="pf-install" type="button"><span>Install app</span><small>Add to home screen</small></button>`:""}
-    <button class="pf-row danger" id="pf-out" type="button"><span>Sign out</span></button></div>`;
+    <button class="pf-row danger" id="pf-out" type="button"><span>Sign out</span></button></div><p class="note" style="text-align:center;margin-top:18px">App version 31</p>`;
   $("#pf-notice").onclick=()=>{openNotices();setTimeout(renderProfile,0)};
   if(url)$("#pf-chan").onclick=()=>store.set("gst.chanJoin",true);
   $("#pf-share").onclick=()=>doShare("Practise GST 111 with GST 111 CBT: "+shareLink());
@@ -1101,6 +1133,24 @@ $("#ss-go").onclick=()=>{
   if(mode==="exam")ready("exam",c,topic,count,()=>begin(c.code,topic,count));else ready(mode==="revise"?"revise":"practice",c,topic,count,()=>startPractice(c,topic,count,mode==="revise"));
 };
 
+/* ---------- small touches of motion ---------- */
+const calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function countTo(node,to,ms){
+  if(calm||!node||!(to>0)){return}
+  const t0=performance.now(),suffix=node.__suffix||"";
+  (function step(now){
+    const k=Math.min(1,(now-t0)/ms),e=1-Math.pow(1-k,3);
+    node.nodeValue=Math.round(to*e)+suffix;
+    if(k<1)requestAnimationFrame(step);
+  })(t0);
+}
+function animateStats(root){
+  root.querySelectorAll(".stat b").forEach(b=>{
+    const m=/^(\d+)(%?)$/.exec(b.textContent.trim());
+    if(m&&b.firstChild){b.firstChild.__suffix=m[2];countTo(b.firstChild,+m[1],900)}
+  });
+}
+
 /* ---------- streak and sharing ---------- */
 const FLAME='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2s.6 3.2-1.5 5.6C10 9.9 8 11.3 8 14.2A4.2 4.2 0 0 0 12.2 18.4c2.4 0 4.3-1.8 4.3-4.4 0-1.7-.8-3-1.5-3.9-.2 1.1-.8 1.8-1.5 2 .5-3.2-.3-7.6-.0-10.1zM12 22c-3.6 0-6-2.4-6-5.6 0-.8.2-1.5.4-2.1C7.5 16.7 9.6 20 12 20s4.5-1.6 4.9-3.6c.2.6.1 1.2.1 1.4 0 2.5-2 4.2-5 4.2z" fill="currentColor"/></svg>';
 const yKey=()=>{const d=new Date();d.setDate(d.getDate()-1);return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()};
@@ -1127,7 +1177,7 @@ function renderStreak(){
 const safeUrl=u=>/^https?:\/\//i.test(String(u||""))?String(u):"";
 const notices=()=>(window.GST_NOTICES||[]).filter(n=>n&&n.id&&n.title);
 function unseenCount(){const seen=store.get("gst.seen",[]);return notices().filter(n=>!seen.includes(n.id)).length}
-function updateBell(){const c=unseenCount(),b=$("#bell-n");b.hidden=!c;b.textContent=c>9?"9+":String(c)}
+function updateBell(){const c=unseenCount(),b=$("#bell-n");b.hidden=!c;b.textContent=c>9?"9+":String(c);$("#bell").classList.toggle("ring",c>0)}
 function openNotices(){
   const seen=store.get("gst.seen",[]),list=notices();
   $("#nt-list").innerHTML=list.length?list.map(n=>{
@@ -1323,6 +1373,7 @@ function renderResult(){
   $("#score").innerHTML=`<div class="big" aria-label="${R.score} out of ${R.total}">${R.score}<small>/${R.total}</small></div>
     <div><h1 id="r-h">${pct}%. ${msg}</h1><p>${esc(R.name)}, ${esc(R.code)}. Finished in ${mins} min ${secs} sec${R.auto?" (time ran out)":""}. ${sub}</p>
     <div class="row"><button class="btn primary" id="again" type="button">Try again</button><button class="btn" id="share" type="button">Share score</button><button class="btn" id="back" type="button">Back to courses</button></div>${R.streak?`<p class="streakline">${R.streak}-day study streak</p>`:""}</div>`;
+  {const bg=$("#score .big");if(bg&&bg.firstChild&&R.score>0)countTo(bg.firstChild,R.score,900)}
   $("#share").onclick=()=>doShare("I scored "+R.score+"/"+R.total+" ("+pct+"%) in "+R.code+" on GST 111 CBT. Try it yourself: "+shareLink());
   $("#again").onclick=()=>{const c=COURSES.find(x=>x.code===R.code);if(c)ready("exam",c,R.topic,R.count,()=>begin(R.code,R.topic,R.count));else home()};$("#back").onclick=home;
   $$("#tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===filter));
