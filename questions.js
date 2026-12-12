@@ -1,5 +1,5 @@
 /* ==========================================================
-   GST CBT: settings and question bank
+   OAU CBT: settings and question bank
    Edit this file only. No need to touch index.html.
    ========================================================== */
 
@@ -9,7 +9,7 @@ window.GST_CONFIG = {
   shuffleQuestions: true,
   shuffleOptions: true,
   passMark: 50,             // percent shown as "Passing" on results
-  whatsappUrl: "https://whatsapp.com/channel/0029VbCdz9H6rsQoEQkTTV2J/2246",  // official channel link. Students are invited after finishing a test, and see a Join button on the home screen. Leave empty to turn it off.
+  whatsappUrl: "https://whatsapp.com/channel/0029VbCdz9H6rsQoEQkTTV2J",  // official channel link. Students are invited after finishing a test, and see a Join button on the home screen. Leave empty to turn it off.
   premiumPrice: "₦2,000",   // shown on the Premium card and in the WhatsApp message
   premiumWhatsApp: "2349058237495",       // your WhatsApp number for premium requests: digits only, with country code, e.g. 2348012345678
   freeDailyQuestions: 30,   // free users can practise this many questions a day (in 10s, 20s or 30s). Premium has no limit. Use 0 to remove the limit.
@@ -1985,6 +1985,1468 @@ window.GST_COURSES = [
         options: ["hearing needs training and listening does not", "they mean exactly the same", "listening needs attention and understanding, while hearing happens naturally", "listening is only for the deaf"],
         answer: 2,
         explain: "Hearing is natural. Listening is a skill that has to be practised."
+      }
+    ]
+  },
+  {
+    code: "LIB 001",
+    title: "Library Instruction Programme",
+    questions: [
+      {
+        q: "Which LIB 001 assessment involves retrieving information using the demonstration catalogue?",
+        topic: "Course Overview (LIB 001)",
+        options: ["The library tour worth 10 marks", "The examination worth 60 marks", "The written test worth 15 marks", "The practical assignment worth 15 marks"],
+        answer: 3,
+        explain: "The practical assignment (15 marks) involves retrieval of information using the demonstration catalogue."
+      },
+      {
+        q: "How many credit units does LIB 001 carry?",
+        topic: "Course Overview (LIB 001)",
+        options: ["1 unit", "2 units", "3 units", "0 units"],
+        answer: 3,
+        explain: "The course information states that LIB 001 is a 0 unit course."
+      },
+      {
+        q: "In which semesters is LIB 001 offered?",
+        topic: "Course Overview (LIB 001)",
+        options: ["Harmattan and Rain Semesters", "Harmattan Semester only", "Rain Semester only", "Summer Semester only"],
+        answer: 0,
+        explain: "The study guide lists both the Harmattan and Rain Semesters."
+      },
+      {
+        q: "How many marks are allotted to the library tour in LIB 001?",
+        topic: "Course Overview (LIB 001)",
+        options: ["10 marks", "20 marks", "15 marks", "60 marks"],
+        answer: 0,
+        explain: "The assessment breakdown gives the library tour 10 marks."
+      },
+      {
+        q: "What is the minimum score for a pass in LIB 001?",
+        topic: "Course Overview (LIB 001)",
+        options: ["45", "40", "39", "50"],
+        answer: 1,
+        explain: "The grading scale is 0 - 39 Fail and 40 and above Pass."
+      },
+      {
+        q: "How many modules are listed for the LIB 001 course?",
+        topic: "Course Overview (LIB 001)",
+        options: ["10", "12", "15", "7"],
+        answer: 2,
+        explain: "The module list runs from Module 1 to Module 15."
+      },
+      {
+        q: "Which pair is given in the course outcomes as examples of legal, ethical and economic issues of information use?",
+        topic: "Course Overview (LIB 001)",
+        options: ["Binding and reprography", "Copyright and plagiarism", "Cataloguing and classification", "Indexing and abstracting"],
+        answer: 1,
+        explain: "The outcome reads: understand the legal, ethical and economic issues of information use (copyright, plagiarism)."
+      },
+      {
+        q: "Which module of LIB 001 is titled 'Legal and Ethical Issues of Information Use'?",
+        topic: "Course Overview (LIB 001)",
+        options: ["Module 9", "Module 6", "Module 3", "Module 12"],
+        answer: 1,
+        explain: "The module list gives Module 6 as Legal and Ethical Issues of Information Use."
+      },
+      {
+        q: "In the Library of Congress Classification Scheme, what do the letters represent?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["The main subject areas", "The publisher's name", "The author's surname", "The year of publication"],
+        answer: 0,
+        explain: "The notes say letters represent the main subject areas, e.g. Q for Science."
+      },
+      {
+        q: "Whose definition of a library (ALA, 2010) is quoted in Module 1?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Melvil Dewey", "L.O. Aina", "Jesse Shera", "George Eberhart"],
+        answer: 3,
+        explain: "The notes quote George Eberhart's definition published by ALA in 2010."
+      },
+      {
+        q: "According to Eberhart's definition, what is the mission of a library?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Educating, informing or entertaining a variety of audiences", "Selling books to a variety of audiences", "Printing and publishing new textbooks", "Examining and grading students"],
+        answer: 0,
+        explain: "The definition gives the mission as educating, informing, or entertaining a variety of audiences."
+      },
+      {
+        q: "Which of these is an objective of the university library?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Conducting semester examinations", "Allocating hostel accommodation", "Marketing of textbooks to students", "Conservation of knowledge amassed from time immemorial"],
+        answer: 3,
+        explain: "Conservation of knowledge is the first objective listed for the university library."
+      },
+      {
+        q: "What does SDI stand for among the university library's research services?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Subject Directory of Information", "Selective Dissemination of Information", "Serial Document Identification", "Systematic Distribution of Indexes"],
+        answer: 1,
+        explain: "SDI is spelt out in the notes as Selective Dissemination of Information."
+      },
+      {
+        q: "Which service is listed in the notes both as a research service and as an auxiliary service of the library?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Translation services", "Literature search service", "Document delivery services", "Bindery services"],
+        answer: 0,
+        explain: "Translation services appear in both lists; bindery is only auxiliary, while literature search and document delivery are only research services."
+      },
+      {
+        q: "Which of the following is one of the four types of libraries named in the notes?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Departmental bookshops", "Mobile libraries", "Commercial libraries", "Special/Research libraries"],
+        answer: 3,
+        explain: "The four types are public, special/research, school and academic libraries."
+      },
+      {
+        q: "Who is at the top of the organisation of Hezekiah Oluwasanmi Library?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["The Library Officer", "The Sectional Head", "The Vice-Chancellor", "The University Librarian"],
+        answer: 3,
+        explain: "The organisation list starts with the University Librarian."
+      },
+      {
+        q: "How many departments does Hezekiah Oluwasanmi Library presently have?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Five", "Three", "Four", "Six"],
+        answer: 0,
+        explain: "The five departments are Collection Development, Readers' Services, Technical Services, ICT E-Resources (Repository) and Research Development."
+      },
+      {
+        q: "Circulation, Reference and Faculty Libraries belong to which department?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Technical Services", "ICT E-Resources (Repository)", "Collection Development", "Readers' Services"],
+        answer: 3,
+        explain: "Readers' Services is made up of Circulation, Reference and Faculty Libraries."
+      },
+      {
+        q: "Which sections make up the Technical Services department?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Circulation, Reference and Faculty Libraries", "Serials and Orders", "Africana, University Archives and Government Document", "Cataloguing, Reprography and Bindery"],
+        answer: 3,
+        explain: "Technical Services comprises Cataloguing, Reprography and Bindery."
+      },
+      {
+        q: "Africana, University Archives and the Conservation Unit are under which department?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Research Development", "Collection Development", "Readers' Services", "Technical Services"],
+        answer: 0,
+        explain: "Research Development covers Africana, University Archives, Government Document, Research Commons, OAU Publications and the Conservation Unit."
+      },
+      {
+        q: "In the typical library organisation chart, which three divisions come directly under Library Administration?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Circulation, Reference and Bindery", "Acquisitions, Cataloging and Serials", "Public Services, Collection Services and Information Technology", "Africana, Archives and Multimedia"],
+        answer: 2,
+        explain: "The chart shows Public Services, Collection Services and Information Technology under Library Administration."
+      },
+      {
+        q: "What is information organisation in the library?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Repairing damaged information items", "Lending information items to registered users", "Buying new information items for the library", "Arranging information items into a system so they can be easily identified and retrieved"],
+        answer: 3,
+        explain: "The notes define it as the process of arranging information items or sources into a system for easy identification and retrieval."
+      },
+      {
+        q: "How is classification defined in Module 1?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["The summarising of the contents of a book", "The lending of books for a fixed period", "The orderly arrangement of things in classes according to common characteristics", "The listing of all books bought by a library in one year"],
+        answer: 2,
+        explain: "Classification is the orderly arrangement of things/items in classes according to common characteristics."
+      },
+      {
+        q: "Which classification scheme is in use at Hezekiah Oluwasanmi Library?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Dewey Decimal Classification Scheme", "Bliss Classification Scheme", "Library of Congress Classification Scheme", "Universal Decimal Classification Scheme"],
+        answer: 2,
+        explain: "The notes state that HOL uses the Library of Congress Classification (LCC) Scheme."
+      },
+      {
+        q: "What is the Library of Congress Classification notation made up of?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Letters only", "Colours and symbols", "A combination of letters and numbers", "Numbers only"],
+        answer: 2,
+        explain: "The LCC Scheme is made up of a combination of letters and numbers."
+      },
+      {
+        q: "Which subject is represented by the letter R in the Library of Congress Classification Scheme?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Music", "Agriculture", "Technology", "Medicine"],
+        answer: 3,
+        explain: "R is assigned to Medicine."
+      },
+      {
+        q: "Class T of the Library of Congress Classification Scheme stands for which subject?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["General works", "Military Science", "Fine Arts", "Technology"],
+        answer: 3,
+        explain: "T is the class for Technology."
+      },
+      {
+        q: "What does class A stand for in the Library of Congress Classification Scheme?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Agriculture", "Auxiliary Sciences of History", "General works", "Fine Arts"],
+        answer: 2,
+        explain: "Class A is General works."
+      },
+      {
+        q: "Philosophy, Psychology and Religion fall under which Library of Congress class?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["B", "P", "D", "C"],
+        answer: 0,
+        explain: "Class B covers Philosophy, Psychology, Religion."
+      },
+      {
+        q: "Classes U and V of the Library of Congress Classification Scheme cover which subjects respectively?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Science and Medicine", "Military Science and Naval Science", "Music and Fine Arts", "Naval Science and Military Science"],
+        answer: 1,
+        explain: "U is Military Science and V is Naval Science."
+      },
+      {
+        q: "What does the Classification Number or Call Mark denote?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["The price of a book", "The date a book was borrowed", "The number of copies of a book", "The subject content of a book or item"],
+        answer: 3,
+        explain: "The Call Mark is the code that denotes the subject content of a book or item."
+      },
+      {
+        q: "Where is the Classification Number usually found on a catalogue card?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Centre of the card", "Bottom-right hand corner", "Back of the card", "Top-left hand corner"],
+        answer: 3,
+        explain: "It is usually found at the top-left hand side corner of the catalogue card or OPAC record."
+      },
+      {
+        q: "About how many volumes of text books does Hezekiah Oluwasanmi Library hold?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Over 75,000", "Over 750,000", "Over 7,500,000", "Over 150,000"],
+        answer: 1,
+        explain: "The notes state that HOL holds over 750,000 volumes."
+      },
+      {
+        q: "Which classes of books are housed in the South wing of Hezekiah Oluwasanmi Library?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Classes K-Z", "Classes A-Z", "Classes Q-T", "Classes A-J"],
+        answer: 3,
+        explain: "The South wing houses books in Class A-J."
+      },
+      {
+        q: "Which collection holds rare and other books of primary interest to people in African Studies?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Recent Accessions", "Africana Special Collection", "Document Collection", "Serials Collection"],
+        answer: 1,
+        explain: "The Africana Special Collection serves those whose fields of interest are in African Studies."
+      },
+      {
+        q: "Official publications of the Federal Government of Nigeria and international agencies belong to which collection?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Reference Collection", "Recent Accessions", "Document Collection", "Africana Special Collection"],
+        answer: 2,
+        explain: "The Document Collection includes official government publications and those of international agencies."
+      },
+      {
+        q: "Which of these items is shelved in the Reference Room?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Recent accessions", "Old newspapers from the early 60s", "Current journals", "University calendars"],
+        answer: 3,
+        explain: "The Reference Collection includes dictionaries, encyclopedias, handbooks, directories, atlases and university calendars."
+      },
+      {
+        q: "Where are current journals shelved in Hezekiah Oluwasanmi Library?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["In the Reference Room", "In the display section of the Serials room", "In the Conservation Room", "In the Africana section"],
+        answer: 1,
+        explain: "Current journals are shelved in the display section of the Serial room."
+      },
+      {
+        q: "What are 'recent back files' in the Serials Collection?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Journals older than ten years", "The latest 10 years of journals", "Newspapers from the early 60s", "Journals received in the current week"],
+        answer: 1,
+        explain: "Recent back files refer to the latest 10 years of journals."
+      },
+      {
+        q: "What must undergraduate students do to use recent back files of journals?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Obtain a letter from the University Librarian", "Pay a fee at the Reference Desk", "Sign the register at the Loans Desk", "Fill a request form at the Serials Section"],
+        answer: 3,
+        explain: "Undergraduates and other categories of users are required to fill a request form at the Serials Section."
+      },
+      {
+        q: "Books on display as Recent Accessions may be borrowed immediately by any registered user.",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["True", "False"],
+        answer: 1,
+        explain: "They may not be borrowed while on display but may be reserved at the Loans desk."
+      },
+      {
+        q: "Which room is the depository of newspapers, magazines and some rare books?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Reference Room", "Serials Room", "Conservation Room", "Research Commons"],
+        answer: 2,
+        explain: "The Conservation room is the depository of newspapers, magazines and some rare books."
+      },
+      {
+        q: "Which two online databases are described as covering all disciplines?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Marketline and Legalpedia", "HeinOnline and Law Pavilion", "Aluka and DATAD", "Ebscohost and JSTOR"],
+        answer: 3,
+        explain: "The notes label Ebscohost and JSTOR as '(All disciplines)'."
+      },
+      {
+        q: "Which database available through the library provides business information?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Aluka", "HeinOnline", "Biomed Central", "Marketline"],
+        answer: 3,
+        explain: "Marketline is listed with the note '(Business information)'."
+      },
+      {
+        q: "AGORA, HINARI, OARE, ARDI and GOALI are programmes under which resource?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Research4Life", "JSTOR", "Ebscohost", "Springer Nature"],
+        answer: 0,
+        explain: "The notes list Research4Life (AGORA, HINARI, OARE, ARDI & GOALI)."
+      },
+      {
+        q: "Which of these is listed among the free online eBook links?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Law Pavilion", "Bookboon", "Marketline", "HeinOnline"],
+        answer: 1,
+        explain: "Bookboon appears in the list of free online eBooks links."
+      },
+      {
+        q: "About how many computers with Internet facilities do the three E-Library units have?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["Over 1,000", "Over 50", "Over 500", "Over 150"],
+        answer: 3,
+        explain: "The three units have over 150 computers with Internet facilities."
+      },
+      {
+        q: "What is the Online Public Access Catalogue (OPAC)?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["A database of bibliographic information of books and other materials available in the library", "A list of free online eBooks", "A database of all publications by staff and students", "A wireless Internet service for users"],
+        answer: 0,
+        explain: "The OPAC is a database of bibliographic information of books and other materials available in the library."
+      },
+      {
+        q: "What is the Institutional Repository (IR)?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["The catalogue of books on the shelves", "The store for old newspapers and magazines", "The University's database for all the publications published by staff or students", "The room where rare books are repaired"],
+        answer: 2,
+        explain: "The IR is the University's database for all publications published by staff or students, at ir.oauife.edu.ng."
+      },
+      {
+        q: "Users can access the library's collections through the OPAC round the clock from their halls, offices and homes.",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["True", "False"],
+        answer: 0,
+        explain: "The notes say users have round the clock access from their halls or hostels, offices and homes."
+      },
+      {
+        q: "Why are auxiliary services carried out in the library?",
+        topic: "Module 1: The Library and Information Organisation",
+        options: ["To reduce the number of library users", "To raise money for the university", "To enhance the exploration of the collections or to protect items already acquired", "To replace the work of the University Librarian"],
+        answer: 2,
+        explain: "Auxiliary services enhance the exploration of the library collections or protect the items already acquired."
+      },
+      {
+        q: "How many types of information are listed in Module 2?",
+        topic: "Module 2: Concept of Information",
+        options: ["Three", "Four", "Five", "Six"],
+        answer: 3,
+        explain: "They are oral, textual, numeric, bibliographic, graphical and multimedia information."
+      },
+      {
+        q: "There is a consensus among scholars on the definition of information.",
+        topic: "Module 2: Concept of Information",
+        options: ["True", "False"],
+        answer: 1,
+        explain: "The notes say there is no consensus because information is seen from different perspectives."
+      },
+      {
+        q: "Who defined information as summarised or otherwise manipulated data that is useful for decision making?",
+        topic: "Module 2: Concept of Information",
+        options: ["Aina (2004)", "Shera (1972)", "Williams, Sawyer and Hutchinson (1999)", "Long and Long (1996)"],
+        answer: 2,
+        explain: "This definition is credited to Williams, Sawyer and Hutchinson (1999)."
+      },
+      {
+        q: "According to Shera (1972), information may be which of the following?",
+        topic: "Module 2: Concept of Information",
+        options: ["A bit, byte or pixel", "A building, shelf or catalogue", "A patent, trademark or design", "A message, signal or stimulus"],
+        answer: 3,
+        explain: "Shera said information may be a message, signal or stimulus."
+      },
+      {
+        q: "For the purpose of the LIB 001 course, how is information perceived?",
+        topic: "Module 2: Concept of Information",
+        options: ["As bits and data", "As a stimulus", "As recorded knowledge", "As a commodity"],
+        answer: 2,
+        explain: "The notes state that for this course, information will be perceived as recorded knowledge."
+      },
+      {
+        q: "Which of these is among the views of information reviewed by McCreative and Rice (1999)?",
+        topic: "Module 2: Concept of Information",
+        options: ["Information as a classification scheme", "Information as a citation style", "Information as a library building", "Information as a representation of knowledge"],
+        answer: 3,
+        explain: "They reviewed information as a representation of knowledge, as data in the environment, as part of communication and as a resource or commodity."
+      },
+      {
+        q: "In the 'Concept of Information' figure, what is knowledge described as?",
+        topic: "Module 2: Concept of Information",
+        options: ["Captured data and knowledge", "Facts", "Our map of the world", "Informed actions"],
+        answer: 2,
+        explain: "The figure labels knowledge as 'our map of the world'."
+      },
+      {
+        q: "Which of the following is a use of information stated in the notes?",
+        topic: "Module 2: Concept of Information",
+        options: ["Decision making", "Entertainment of staff only", "Decoration of offices", "Storage of furniture"],
+        answer: 0,
+        explain: "The four uses are decision making, validating information, effective operation of organizations and knowledge creation."
+      },
+      {
+        q: "Information that contains all important and related data is said to be:",
+        topic: "Module 2: Concept of Information",
+        options: ["Complete", "Timely", "Simple", "Secured"],
+        answer: 0,
+        explain: "Complete: it must contain all important and related data."
+      },
+      {
+        q: "Information that can be used for different purposes is described as:",
+        topic: "Module 2: Concept of Information",
+        options: ["Flexible", "Timely", "Complete", "Reliable"],
+        answer: 0,
+        explain: "Flexible: information should be flexible enough to be used for different purposes."
+      },
+      {
+        q: "Which characteristic requires that unauthorized users should not be given access to information?",
+        topic: "Module 2: Concept of Information",
+        options: ["Available", "Simple", "Secured", "Concise"],
+        answer: 2,
+        explain: "Secured: access should be granted only to authorized individuals."
+      },
+      {
+        q: "What does it mean for information to be verifiable?",
+        topic: "Module 2: Concept of Information",
+        options: ["It must be cheap to produce", "It must be kept secret", "There should be a means of cross-checking it", "It must be short and brief"],
+        answer: 2,
+        explain: "Verifiable: there should be a means of cross-checking the available information."
+      },
+      {
+        q: "Interviews, conversations and eye witness accounts are examples of which type of information?",
+        topic: "Module 2: Concept of Information",
+        options: ["Oral information", "Bibliographic information", "Textual information", "Numeric information"],
+        answer: 0,
+        explain: "Oral information refers to interviews, conversation and narration of events or experiences."
+      },
+      {
+        q: "Which type of information consists of references or citations to other works?",
+        topic: "Module 2: Concept of Information",
+        options: ["Graphical information", "Bibliographic information", "Textual information", "Oral information"],
+        answer: 1,
+        explain: "Bibliographic information consists of references or citation to other works."
+      },
+      {
+        q: "What is multimedia?",
+        topic: "Module 2: Concept of Information",
+        options: ["A narration of events by an eye witness", "The integration of multiple forms of media such as text, graphics, audio, animation and video", "Data presented in the form of numbers", "A list of references to other works"],
+        answer: 1,
+        explain: "Multimedia is the integration of multiple forms of media."
+      },
+      {
+        q: "Why are CDs and DVDs known as multimedia formats, according to the notes?",
+        topic: "Module 2: Concept of Information",
+        options: ["Because they are cheap to buy", "Because they are read only once", "Because they are made of plastic", "Because they can store a lot of data"],
+        answer: 3,
+        explain: "The notes say CDs and DVDs are known as multimedia formats because they can store a lot of data."
+      },
+      {
+        q: "Into how many categories are sources of information grouped?",
+        topic: "Module 2: Concept of Information",
+        options: ["Six", "Three", "Four", "Two"],
+        answer: 1,
+        explain: "Sources are categorised as primary, secondary and tertiary."
+      },
+      {
+        q: "Primary sources are considered the most important sources of information especially for which disciplines?",
+        topic: "Module 2: Concept of Information",
+        options: ["Sports and recreation", "Science and technology based disciplines", "Arts and humanities only", "Law and administration only"],
+        answer: 1,
+        explain: "The notes say they are the most important especially for science and technology based disciplines."
+      },
+      {
+        q: "Which of these is a primary source of information?",
+        topic: "Module 2: Concept of Information",
+        options: ["A diary", "A biography", "An almanac", "A dictionary"],
+        answer: 0,
+        explain: "Diaries, letters, memos and personal narratives are listed as primary sources."
+      },
+      {
+        q: "Secondary sources are evidence written by eye-witnesses to events.",
+        topic: "Module 2: Concept of Information",
+        options: ["True", "False"],
+        answer: 1,
+        explain: "Secondary sources are not evidence but commentary on evidence, and are not written by eye-witnesses."
+      },
+      {
+        q: "Which of the following is an example of a secondary source?",
+        topic: "Module 2: Concept of Information",
+        options: ["A patent", "A conference proceeding", "Laboratory notes", "A textbook"],
+        answer: 3,
+        explain: "Textbooks, edited works, histories and reviews are listed as secondary sources."
+      },
+      {
+        q: "Which item is named in the notes as a secondary source that could also be considered a primary source?",
+        topic: "Module 2: Concept of Information",
+        options: ["Websites", "Dictionaries", "Directories", "Almanacs"],
+        answer: 0,
+        explain: "The list of secondary sources includes 'websites (could also be considered primary source)'."
+      },
+      {
+        q: "Which statement about tertiary sources is correct according to the notes?",
+        topic: "Module 2: Concept of Information",
+        options: ["They are created during the event being studied", "They report new discoveries for the first time", "They are usually not credited to any author and are in volumes", "They are always written by a single eye-witness"],
+        answer: 2,
+        explain: "The notes say tertiary sources are usually not credited to any author and they are in volumes."
+      },
+      {
+        q: "In the information timeline, which source 'breaks' the story within minutes of an event?",
+        topic: "Module 2: Concept of Information",
+        options: ["Scholarly journals", "Books", "Social media", "Monthly magazines"],
+        answer: 2,
+        explain: "The timeline places social media within minutes, noting the information may be incomplete, false or biased."
+      },
+      {
+        q: "According to the information timeline, which source appears 12+ months after an event and gives the most in-depth coverage?",
+        topic: "Module 2: Concept of Information",
+        options: ["Weekly magazines", "Books", "News sites", "Social media"],
+        answer: 1,
+        explain: "Books benefit most from hindsight and give the most in-depth coverage, 12+ months later."
+      },
+      {
+        q: "In the information timeline, news sites, TV, radio and daily newspapers report on an event within what period?",
+        topic: "Module 2: Concept of Information",
+        options: ["Within days", "Within minutes", "3+ months later", "Within a month"],
+        answer: 0,
+        explain: "The timeline places news sites, TV, radio and daily newspapers 'within days'."
+      },
+      {
+        q: "Which format allows the miniaturization and archiving of large quantities of information into a relatively small space?",
+        topic: "Module 2: Concept of Information",
+        options: ["Print formats", "Micro-formats or microforms", "Bibliographic formats", "Oral formats"],
+        answer: 1,
+        explain: "Microforms allow miniaturization and archiving of large quantities of information."
+      },
+      {
+        q: "Microfilm reels are used to store which materials?",
+        topic: "Module 2: Concept of Information",
+        options: ["Only video recordings", "Only government documents", "Only computer software", "Journals, magazines and other types of documents"],
+        answer: 3,
+        explain: "Reel microfilm is used to store journals and magazines and other types of documents."
+      },
+      {
+        q: "How many factors are to be considered in evaluating the credibility of an information source?",
+        topic: "Module 2: Concept of Information",
+        options: ["Five", "Four", "Three", "Seven"],
+        answer: 0,
+        explain: "They are authority, objectivity, quality, currency and relevance."
+      },
+      {
+        q: "Checking that the language of a work is free of emotion-rousing words and biases relates to which criterion?",
+        topic: "Module 2: Concept of Information",
+        options: ["Objectivity of the author", "Currency", "Authority of the author", "Relevance of the work"],
+        answer: 0,
+        explain: "Under objectivity, the language should be free of emotion rousing words and biases."
+      },
+      {
+        q: "Checking for logical structure, grammatical blemishes and correct labelling of tables and charts relates to which criterion?",
+        topic: "Module 2: Concept of Information",
+        options: ["Quality of the work", "Objectivity of the author", "Authority of the author", "Currency"],
+        answer: 0,
+        explain: "These checks are listed under the quality of the work."
+      },
+      {
+        q: "When evaluating a website for currency, what is very important?",
+        topic: "Module 2: Concept of Information",
+        options: ["The date of publication or when it was last updated", "The length of the web address", "The colour scheme of the site", "The number of pictures on the page"],
+        answer: 0,
+        explain: "For a website, the date of publication or last update is very important."
+      },
+      {
+        q: "Where can you find out who the author of a book is, according to the notes?",
+        topic: "Module 2: Concept of Information",
+        options: ["The accession register", "The title page of the book", "The spine label", "The back-of-the-book index"],
+        answer: 1,
+        explain: "The notes say to know the author through the title page of a book, title of articles or the top or bottom of a web page."
+      },
+      {
+        q: "Why is the term 'digital literacies' plural?",
+        topic: "Module 3: Information Literacy",
+        options: ["Because it applies to plural nouns only", "Because it is used by many countries", "Because it replaced two older terms", "Because it encompasses a broad spectrum and there is not merely one digital literacy"],
+        answer: 3,
+        explain: "The notes say it is plural because it encompasses a broad spectrum."
+      },
+      {
+        q: "Information literacy transforms an ordinary student into what?",
+        topic: "Module 3: Information Literacy",
+        options: ["A programmer and web designer", "A publisher and editor", "A librarian and cataloguer", "An information consumer and lifelong learner"],
+        answer: 3,
+        explain: "The notes say it transforms an ordinary student into an 'information consumer' and 'lifelong learner'."
+      },
+      {
+        q: "Which body defined information literacy as 'knowing when and why you need information, where to find it, and how to evaluate, use and communicate it in an ethical manner'?",
+        topic: "Module 3: Information Literacy",
+        options: ["UNESCO", "ALA", "APA", "CILIP"],
+        answer: 3,
+        explain: "This is the CILIP (2011) definition from the UK."
+      },
+      {
+        q: "Which of these is part of the definition of information literacy?",
+        topic: "Module 3: Information Literacy",
+        options: ["The ability to repair computers", "The ability to type very fast", "The ability to memorise a whole textbook", "The ability to articulate one's information need"],
+        answer: 3,
+        explain: "The first ability listed is to articulate one's information need."
+      },
+      {
+        q: "The information literacy landscape is made up of which four literacies?",
+        topic: "Module 3: Information Literacy",
+        options: ["Oral, textual, numeric and graphical literacies", "Print, microform, electronic and web literacies", "Academic, new, digital and media literacies", "Primary, secondary, tertiary and reference literacies"],
+        answer: 2,
+        explain: "The landscape comprises academic literacies, new literacies, digital literacies and media literacy."
+      },
+      {
+        q: "Which literacy explores reading and writing in academia as social practice?",
+        topic: "Module 3: Information Literacy",
+        options: ["Academic literacies", "Digital literacies", "New literacies", "Media literacy"],
+        answer: 0,
+        explain: "Academic literacies is a field exploring reading and writing in academia as social practice."
+      },
+      {
+        q: "How many digital literacies, expressed as action verbs, are identified in the notes?",
+        topic: "Module 3: Information Literacy",
+        options: ["Three", "Five", "Nine", "Four"],
+        answer: 1,
+        explain: "They are Locating and Filtering; Sharing and Collaborating; Organizing and Curating; Creating and Generating; Reusing and Repurposing."
+      },
+      {
+        q: "Digital literacy (singular) is often used to refer to what?",
+        topic: "Module 3: Information Literacy",
+        options: ["The ability to recognise advertising messages", "The ability to write a research question", "The broad ability to work with digital tools and select the appropriate tools for a task", "The ability to read printed newspapers"],
+        answer: 2,
+        explain: "Digital literacy refers to the broad ability to work with digital tools and select appropriate tools for a given task."
+      },
+      {
+        q: "Television commercials, billboards and product placement in films are examples of messages studied under which literacy?",
+        topic: "Module 3: Information Literacy",
+        options: ["Bibliographic literacy", "Academic literacies", "Numeric literacy", "Media literacy"],
+        answer: 3,
+        explain: "These are examples given under media literacy."
+      },
+      {
+        q: "In the Information Literacy Landscape figure, what sits at the centre where the four literacies overlap?",
+        topic: "Module 3: Information Literacy",
+        options: ["Media literacy", "Computer literacy", "Study skills", "Information literacy"],
+        answer: 3,
+        explain: "Information literacy (critical thinking and evaluation) is at the centre of the figure."
+      },
+      {
+        q: "Which is given as an importance of information literacy?",
+        topic: "Module 3: Information Literacy",
+        options: ["It reduces the cost of textbooks", "It removes the need for lecturers", "It increases the size of the library", "It promotes problem solving approaches and thinking skills"],
+        answer: 3,
+        explain: "The notes say it promotes problem solving approaches and thinking skills."
+      },
+      {
+        q: "Which feature of information literacy involves integrating retrieved information into one's current knowledge base?",
+        topic: "Module 3: Information Literacy",
+        options: ["PRESENT", "SYNTHESIZE", "EVALUATE", "TRANSLATE"],
+        answer: 1,
+        explain: "SYNTHESIZE: integrate the information into one's current knowledge base and apply it to the original need."
+      },
+      {
+        q: "Which feature of information literacy means applying these abilities and concepts to new projects and disciplines?",
+        topic: "Module 3: Information Literacy",
+        options: ["SYNTHESIZE", "PRESENT", "TRANSLATE", "EVALUATE"],
+        answer: 2,
+        explain: "TRANSLATE these abilities and concepts to new projects and disciplines."
+      },
+      {
+        q: "Which standard says the information literate student evaluates information critically and competently?",
+        topic: "Module 3: Information Literacy",
+        options: ["Standard Nine", "Standard Five", "Standard Two", "Standard One"],
+        answer: 2,
+        explain: "Standard Two concerns evaluating information critically and competently."
+      },
+      {
+        q: "Standards Four, Five and Six describe the student as what kind of learner?",
+        topic: "Module 3: Information Literacy",
+        options: ["An independent learner", "A part-time learner", "A dependent learner", "A postgraduate learner"],
+        answer: 0,
+        explain: "Standards Four to Six begin 'The student who is an independent learner'."
+      },
+      {
+        q: "Which standard says the student participates effectively in groups to pursue and generate information?",
+        topic: "Module 3: Information Literacy",
+        options: ["Standard Three", "Standard Four", "Standard Six", "Standard Nine"],
+        answer: 3,
+        explain: "Standard Nine: participates effectively in groups to pursue and generate information."
+      },
+      {
+        q: "Which standard is about practising ethical behaviour in regard to information and information technology?",
+        topic: "Module 3: Information Literacy",
+        options: ["Standard Six", "Standard One", "Standard Eight", "Standard Four"],
+        answer: 2,
+        explain: "Standard Eight concerns ethical behaviour in regard to information and information technology."
+      },
+      {
+        q: "According to the notes, where may information be stored?",
+        topic: "Module 3: Information Literacy",
+        options: ["Only in printed books", "In a book, technology or even with a human being", "Only in the library catalogue", "Only on the Internet"],
+        answer: 1,
+        explain: "The notes say information may be stored in book/technology or even with human beings."
+      },
+      {
+        q: "Using information in an ethical manner essentially requires students to understand what?",
+        topic: "Module 3: Information Literacy",
+        options: ["How to hide their sources", "How to avoid using the library", "How to cite and use information without offending individuals", "How to copy without being noticed"],
+        answer: 2,
+        explain: "Students must understand how to cite and use information in a way not to impinge, malign or offend individuals."
+      },
+      {
+        q: "At least how many access points (cards) are provided for an item of information in the card catalogue?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Three", "Five", "One", "Two"],
+        answer: 0,
+        explain: "At least three access points are provided: author card, title card and subject card."
+      },
+      {
+        q: "What are information access tools?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Rooms where rare books are kept", "Utilities used to locate, access and retrieve information", "Machines used to print and bind books", "Rules for borrowing library books"],
+        answer: 1,
+        explain: "They are information finding aids used to locate, access and retrieve information quickly and easily."
+      },
+      {
+        q: "A brief summary of the contents of a research work is known as what?",
+        topic: "Module 4: Information Access Tools",
+        options: ["A catalogue", "A bibliography", "An index", "An abstract"],
+        answer: 3,
+        explain: "The module's own solution gives 'Abstract' as the answer."
+      },
+      {
+        q: "Which of these is a use of an abstract?",
+        topic: "Module 4: Information Access Tools",
+        options: ["It shows the shelf where a book is kept", "It helps the reader to know the purpose of a research work", "It gives the accession number of a book", "It lists names and addresses of organizations"],
+        answer: 1,
+        explain: "Among its uses, an abstract helps the reader know the purpose of a research work and saves the reader's time."
+      },
+      {
+        q: "What is an index, as defined in Module 4?",
+        topic: "Module 4: Information Access Tools",
+        options: ["A guide to the contents of a periodical", "A program that searches a database", "A summary of a research article", "A list of all books in a library"],
+        answer: 0,
+        explain: "An index is a guide to the contents of a periodical, giving references to published articles."
+      },
+      {
+        q: "Which type of index is a list of words that appears at the end of a textbook?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Back of the Book Index", "Systematic Index", "Specialized Index", "General Index"],
+        answer: 0,
+        explain: "Back of the book indexes list major words and important concepts used in a text."
+      },
+      {
+        q: "Which category of index covers a broad variety of topics?",
+        topic: "Module 4: Information Access Tools",
+        options: ["General index", "Subject index", "Specialized index", "Systematic index"],
+        answer: 0,
+        explain: "The module's solution gives 'General index' as the answer."
+      },
+      {
+        q: "A systematic list of all published materials on a given subject or a country is called what?",
+        topic: "Module 4: Information Access Tools",
+        options: ["A bibliography", "A directory", "A concordance", "An abstract"],
+        answer: 0,
+        explain: "The module's solution gives 'Bibliography' as the answer."
+      },
+      {
+        q: "What is a library catalogue?",
+        topic: "Module 4: Information Access Tools",
+        options: ["A summary of a research article", "A web page for searching the Internet", "A list of words at the end of a textbook", "The alphabetical or classified list of all that a library or group of libraries has in stock"],
+        answer: 3,
+        explain: "It is the record or inventory of a library's holdings at a particular time."
+      },
+      {
+        q: "Which of the following is NOT one of the forms of catalogue listed in the notes?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Shelf list", "Online catalogue", "Microfiche catalogue", "Card catalogue"],
+        answer: 2,
+        explain: "The forms listed are card, printed, shelf list and online catalogue."
+      },
+      {
+        q: "On what size of card are descriptions entered in a card catalogue?",
+        topic: "Module 4: Information Access Tools",
+        options: ["3 by 5 cards", "8 by 11 cards", "4 by 6 cards", "5 by 8 cards"],
+        answer: 0,
+        explain: "The notes say descriptions are entered on 3 by 5 cards."
+      },
+      {
+        q: "Which three classification schemes are named as notable in Module 4?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Dewey Decimal, Bliss and Library of Congress", "Dewey Decimal, Colon and Universal Decimal", "Bliss, Colon and Harvard", "APA, MLA and Chicago"],
+        answer: 0,
+        explain: "Module 4 names Dewey Decimal, Bliss and Library of Congress Classification Schemes."
+      },
+      {
+        q: "The cards provided for an item in the card catalogue may be as many as:",
+        topic: "Module 4: Information Access Tools",
+        options: ["Six", "Four", "Fifty", "Fifteen"],
+        answer: 3,
+        explain: "The notes say in most cases it is far more than three and may be as many as fifteen."
+      },
+      {
+        q: "Why is the main entry so called?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Because it carries the price of the book", "Because it is filed first in the drawer", "Because it is the largest card in the catalogue", "Because it has tracings of the other entries prepared for the item"],
+        answer: 3,
+        explain: "It has tracings of other entries and so carries the fullest information."
+      },
+      {
+        q: "If a book has more than three authors, what becomes the main entry in a card catalogue?",
+        topic: "Module 4: Information Access Tools",
+        options: ["The title", "The first author", "The subject", "The publisher"],
+        answer: 0,
+        explain: "The notes say if authors are more than three, the main entry is no more the author but the title."
+      },
+      {
+        q: "The rule that a book with more than three authors is entered under title also applies to the electronic catalogue.",
+        topic: "Module 4: Information Access Tools",
+        options: ["True", "False"],
+        answer: 1,
+        explain: "The notes say this is not applicable to the electronic catalogue, which provides for as many authors as listed."
+      },
+      {
+        q: "What is an accession number?",
+        topic: "Module 4: Information Access Tools",
+        options: ["The code that denotes the subject of a book", "The number given to an item as it comes to the library, unique to each copy", "The number of pages in a book", "The international number assigned by the publisher"],
+        answer: 1,
+        explain: "The accession number is unique to a copy of a title."
+      },
+      {
+        q: "In the sample author card for 'The Benin-Ife Controversy', what is the heading?",
+        topic: "Module 4: Information Access Tools",
+        options: ["The Benin-Ife controversy", "wadOrm Communications", "Benin - Nigeria - History", "OBOMOGHIE, Wajeed"],
+        answer: 3,
+        explain: "The author card is headed by the author's surname in upper case followed by other names."
+      },
+      {
+        q: "On the sample author card, what is the year of publication of 'The Benin-Ife Controversy'?",
+        topic: "Module 4: Information Access Tools",
+        options: ["2021", "2010", "2013", "2004"],
+        answer: 2,
+        explain: "The card shows 'wadOrm, 2013'."
+      },
+      {
+        q: "What takes the heading of a subject card?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Each subject discussed in the book", "The name of the author", "The accession number", "The title of the book"],
+        answer: 0,
+        explain: "Each subject discussed in the book takes the heading of a subject card."
+      },
+      {
+        q: "What is the full meaning of OPAC?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Official Public Archive Centre", "Online Periodical and Article Collection", "Open Print Access Catalogue", "Online Public Access Catalogue"],
+        answer: 3,
+        explain: "The module's solution gives Online Public Access Catalogue."
+      },
+      {
+        q: "What is a web search tool?",
+        topic: "Module 4: Information Access Tools",
+        options: ["A web page where you can conduct a search on the web", "A printed list of websites", "A card catalogue of web pages", "A device for connecting to Wi-Fi"],
+        answer: 0,
+        explain: "A web search tool is simply a web page where you can conduct search on the web."
+      },
+      {
+        q: "Search tools that are sorted by humans are called what?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Meta-search engines", "Spiders", "Directories", "Robots"],
+        answer: 2,
+        explain: "The notes say search tools sorted by humans are called directories."
+      },
+      {
+        q: "Which statement describes directories rather than search engines?",
+        topic: "Module 4: Information Access Tools",
+        options: ["They cover far more web sites", "They scan each web site visited and record the content in a database", "They are created by computer software programs", "They are created by human editors and cover only a tiny portion of the web"],
+        answer: 3,
+        explain: "Directories are created by human editors and cover only a tiny portion of the web."
+      },
+      {
+        q: "When is a search engine more useful than a directory?",
+        topic: "Module 4: Information Access Tools",
+        options: ["When browsing menu categories alphabetically", "When seeking human reviewed sites on broad topics", "When seeking web sites about narrow, specific topics or obscure words or phrases", "When looking for ratings written by editors"],
+        answer: 2,
+        explain: "Search engines are useful for narrow, specific topics or obscure words or phrases."
+      },
+      {
+        q: "The quality of web sites indexed in a search engine is more consistent than in a directory.",
+        topic: "Module 4: Information Access Tools",
+        options: ["True", "False"],
+        answer: 1,
+        explain: "The notes say the quality of web sites indexed in a search engine is less consistent than in a directory."
+      },
+      {
+        q: "Why are subject-oriented information collections sometimes called subject trees?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Because they branch out from their opening page to many sub-pages", "Because they grow automatically every day", "Because they are printed on paper", "Because they are kept by forestry libraries"],
+        answer: 0,
+        explain: "They 'branch' out from their opening page to many sub-pages."
+      },
+      {
+        q: "What does a meta-search engine do with the keywords submitted in its search box?",
+        topic: "Module 4: Information Access Tools",
+        options: ["It transmits the search simultaneously to several individual search engines", "It searches only its own large database of web pages", "It sends the keywords to a librarian", "It stores the keywords for later use"],
+        answer: 0,
+        explain: "A meta-search engine sends the search simultaneously to several search engines and their databases."
+      },
+      {
+        q: "Which of these is an example of a meta-search engine?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Dogpile", "Jumia", "WebMD", "Google"],
+        answer: 0,
+        explain: "Examples given are MetaCrawler, Dogpile, Excite and Mamma."
+      },
+      {
+        q: "Which of these is listed as a medical search engine?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Hoovers", "Podscope", "MapQuest", "WebMD"],
+        answer: 3,
+        explain: "GoPubMed, Healia, SearchMedica and WebMD are listed under Medical."
+      },
+      {
+        q: "Jumia, Konga, OLX and Alibaba are examples of which category of search engine?",
+        topic: "Module 4: Information Access Tools",
+        options: ["All-purpose", "Business", "Social", "Books"],
+        answer: 1,
+        explain: "They are listed under the Business category."
+      },
+      {
+        q: "Youtube, Podscope and PicSearch belong to which category of search engine?",
+        topic: "Module 4: Information Access Tools",
+        options: ["Legal", "Question & Answer", "Maps", "Multimedia"],
+        answer: 3,
+        explain: "They are listed under the Multimedia category."
+      },
+      {
+        q: "Which reference source contains detailed descriptions of places and is intended primarily for the traveller?",
+        topic: "Module 5: Reference Sources",
+        options: ["Atlas", "Guidebook", "Handbook", "Directory"],
+        answer: 1,
+        explain: "That is the definition of a guidebook."
+      },
+      {
+        q: "What are reference sources?",
+        topic: "Module 5: Reference Sources",
+        options: ["Publications meant to be read from cover to cover like novels", "Publications planned and written to be consulted for items of information rather than read from cover to cover", "Unpublished notes kept by lecturers", "Books that can be borrowed for a whole semester"],
+        answer: 1,
+        explain: "Reference sources are consulted for items of information, not read from cover to cover."
+      },
+      {
+        q: "A reference source can be in the form of a book or other formats.",
+        topic: "Module 5: Reference Sources",
+        options: ["True", "False"],
+        answer: 0,
+        explain: "The notes state that a reference source or material can be in the form of a book or other formats."
+      },
+      {
+        q: "What is an atlas?",
+        topic: "Module 5: Reference Sources",
+        options: ["A book of maps and geographical information", "A list of names and addresses", "A list of events in date order", "A dictionary of geographical places"],
+        answer: 0,
+        explain: "The atlas represents a book of maps and geographical information."
+      },
+      {
+        q: "A list of important events described in order of the dates on which they occurred is called what?",
+        topic: "Module 5: Reference Sources",
+        options: ["Directory", "Chronology", "Yearbook", "Concordance"],
+        answer: 1,
+        explain: "This is the definition of a chronology."
+      },
+      {
+        q: "What is a concordance?",
+        topic: "Module 5: Reference Sources",
+        options: ["A publication on the events of the previous year", "A dictionary of geographical places", "A list of names and addresses of institutions", "An alphabetical listing of key words or phrases found in the work of an author or a collection of writings"],
+        answer: 3,
+        explain: "A concordance lists key-words or phrases found in an author's work alphabetically."
+      },
+      {
+        q: "Which reference source covers knowledge or branches of knowledge in a comprehensive but summary fashion?",
+        topic: "Module 5: Reference Sources",
+        options: ["Index", "Encyclopaedia", "Gazetteer", "Almanac"],
+        answer: 1,
+        explain: "That is the definition of an encyclopaedia."
+      },
+      {
+        q: "The reference source which provides a brief survey of a particular subject is a:",
+        topic: "Module 5: Reference Sources",
+        options: ["Concordance", "Guidebook", "Manual", "Handbook"],
+        answer: 3,
+        explain: "A handbook discusses one broad subject in brief, or gives a brief survey of a particular subject."
+      },
+      {
+        q: "Which reference source contains the trends and events of the previous year?",
+        topic: "Module 5: Reference Sources",
+        options: ["Yearbook", "Almanac", "Thesaurus", "Chronology"],
+        answer: 0,
+        explain: "A year-book contains the trends and events of the previous year."
+      },
+      {
+        q: "In Module 5, how is a bibliography described?",
+        topic: "Module 5: Reference Sources",
+        options: ["A narrative of events in date order", "A dictionary of geographical places", "A compilation of related words", "A guide to other information sources listing author, title and publication information"],
+        answer: 3,
+        explain: "A bibliography is a list of books and other materials that provides author, title and publication information."
+      },
+      {
+        q: "The Oxford Companion to Film is given as an example of which reference source?",
+        topic: "Module 5: Reference Sources",
+        options: ["Gazetteer", "Almanac", "Historical table", "Review and criticism source"],
+        answer: 3,
+        explain: "Review and criticism sources provide reviews or critiques of a person's work."
+      },
+      {
+        q: "For facts and statistics for a single year, which reference source do you need?",
+        topic: "Module 5: Reference Sources",
+        options: ["Index", "Abstract", "Historical yearbook", "Chronology"],
+        answer: 2,
+        explain: "Historical yearbooks provide facts and statistics for a single year and may be published annually."
+      },
+      {
+        q: "According to the notes, which source should be consulted first for information about a geographical location?",
+        topic: "Module 5: Reference Sources",
+        options: ["A gazetteer", "A yearbook", "An encyclopaedia", "A dictionary"],
+        answer: 0,
+        explain: "A gazetteer is designed for the sole purpose of providing information about geographical names and places."
+      },
+      {
+        q: "Which characteristic of reference books means they give a quick introduction to a topic?",
+        topic: "Module 5: Reference Sources",
+        options: ["Non-circulating", "Overview", "Tracing", "Cross reference"],
+        answer: 1,
+        explain: "Overview: reference books provide a quick introduction to your topic, a brief overview."
+      },
+      {
+        q: "Which reference material answers 'What is the meaning of the term ecosphere?'",
+        topic: "Module 5: Reference Sources",
+        options: ["Directory", "Atlas", "Dictionary", "Encyclopaedia"],
+        answer: 2,
+        explain: "Language/terms questions correspond to a dictionary."
+      },
+      {
+        q: "Which reference material answers 'What developments have taken place in building technology within the past 5 years?'",
+        topic: "Module 5: Reference Sources",
+        options: ["Gazetteer", "Yearbook", "Bibliography", "Manual"],
+        answer: 1,
+        explain: "Trend/development questions correspond to a yearbook."
+      },
+      {
+        q: "Which reference material answers 'Where was the first Nigerian architect educated?'",
+        topic: "Module 5: Reference Sources",
+        options: ["Atlas/Gazetteer", "Directory", "Encyclopaedia", "Biographical sources"],
+        answer: 3,
+        explain: "Questions about people correspond to biographical sources."
+      },
+      {
+        q: "Which reference material gives the names and addresses of some universities in East Africa?",
+        topic: "Module 5: Reference Sources",
+        options: ["Bibliography", "Yearbook", "Directory", "Gazetteer"],
+        answer: 2,
+        explain: "Organisation questions correspond to a directory."
+      },
+      {
+        q: "Which reference material gives background on a topic such as scientific socialism?",
+        topic: "Module 5: Reference Sources",
+        options: ["Manual", "Yearbook", "Directory", "Encyclopaedia"],
+        answer: 3,
+        explain: "Background questions correspond to an encyclopaedia."
+      },
+      {
+        q: "According to the discipline table, which subject matter is linked to Science (Biology) as well as Social Sciences and Humanities?",
+        topic: "Module 5: Reference Sources",
+        options: ["Gender disparities at work places", "Scientific socialism", "Women and Employment", "Discrimination against women"],
+        answer: 0,
+        explain: "'Gender disparities at work places' is listed under Science (Biology), Social Sciences, Humanities."
+      },
+      {
+        q: "Which of the following is a right protected under the Copyright Act?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Free use of the work by anyone", "Translation of the work", "Destruction of all copies of the work", "Removal of the author's name"],
+        answer: 1,
+        explain: "Protected rights include reproduction, translation, derivative works, distribution, public performance and broadcasting."
+      },
+      {
+        q: "What does intellectual property refer to?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["The land and buildings owned by a person", "The books bought by a library", "The money earned from employment", "The intellectual creativity of a creator"],
+        answer: 3,
+        explain: "Intellectual property refers to the intellectual creativity of a creator."
+      },
+      {
+        q: "What are Intellectual Property Rights (IPR)?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Exclusive rights given to creators for their creations", "Rights of libraries to lend books", "Rights of students to borrow theses", "Rights of governments to tax authors"],
+        answer: 0,
+        explain: "IPR are the exclusive rights given to creators for their creations."
+      },
+      {
+        q: "What is a patent?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["A right to copy a published book", "A licence to open a library", "An exclusive right granted for an invention", "A sign that identifies a brand"],
+        answer: 2,
+        explain: "A patent is an exclusive right granted for an invention, a product or process offering a new way of doing something."
+      },
+      {
+        q: "What is the initial term of recognition for a layout design for integrated circuits?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["70 years", "20 years", "5 years", "10 years"],
+        answer: 3,
+        explain: "The initial term is 10 years, after which it may be renewed from time to time."
+      },
+      {
+        q: "The protection of new plant varieties recognises the role of whom as cultivators and conservers?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Librarians", "Farmers", "Publishers", "Engineers"],
+        answer: 1,
+        explain: "The objective is to recognise the role of farmers and the contribution of traditional, rural and tribal communities to biodiversity."
+      },
+      {
+        q: "According to the 'Overview of Intellectual Property' figure, how long can registered design rights last?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Up to 20 years", "Up to 25 years", "Forever", "Life plus 70 years"],
+        answer: 1,
+        explain: "The figure gives 'Up to 25 years' for registered design rights."
+      },
+      {
+        q: "What is the prime objective of copyright as a form of intellectual property?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["The promotion of monopoly", "The protection of creativity", "The censorship of books", "The taxation of authors"],
+        answer: 1,
+        explain: "Copyright has as its prime objective the protection of creativity."
+      },
+      {
+        q: "Which law governs copyright acquisition and administration in Nigeria?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Trade Marks Act Cap. T13 Laws of the Federation of Nigeria 2010", "National Library Act Cap. N56 Laws of the Federation of Nigeria 2004", "Nigerian Patent Act Cap. P2 Laws of the Federation of Nigeria 1990", "Nigerian Copyright Act Cap. C28 Laws of the Federation of Nigeria 2004"],
+        answer: 3,
+        explain: "The notes cite the Nigerian Copyright Act Cap. C28 LFN 2004."
+      },
+      {
+        q: "Which principle of copyright holds that the author, being the creator, should enjoy the fruit of his labour?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Natural justice", "The economic argument", "The cultural argument", "The social argument"],
+        answer: 0,
+        explain: "Natural justice: the author should enjoy the fruit of his labour and prevent others from reaping where they did not sow."
+      },
+      {
+        q: "In which case did the Supreme Court of Nigeria give its imprimatur to the principle of natural justice in copyright?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Plateau Publishing Co. & Ors v Chief Chuks Adophy", "C.F.A.O v Archbold", "Offrey v S.O Ola & Ors", "M.C.S Ltd v Adeokin Records"],
+        answer: 0,
+        explain: "The notes cite Plateau Publishing Co. & Ors v Chief Chuks Adophy (1986) 4 N.W.L.R (PT. 34) 205."
+      },
+      {
+        q: "Which English court decision was adopted by the Nigerian Supreme Court in Plateau Publishing Co. v Adophy?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Colburn v Simmis", "Akinyemi v The Sun Publishing", "M.C.S v Adeokin", "C.F.A.O v Archbold"],
+        answer: 0,
+        explain: "The court adopted the English decision in Colburn v Simmis (1843)."
+      },
+      {
+        q: "Which publisher's African writers series is said to have brought out the beauty in African culture?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Prentice Hall", "Kogan Page", "Heinemann Educational Books Ltd", "Bosem Publishers"],
+        answer: 2,
+        explain: "The notes credit the series by Heinemann Educational Book Ltd."
+      },
+      {
+        q: "Which requirement means a work must be the creator's own ingenuity to qualify for copyright?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Originality", "Fixation", "Publicity", "Nationality"],
+        answer: 0,
+        explain: "Originality: the work must be an original work of the creator's ingenuity."
+      },
+      {
+        q: "The 'nationality' condition for copyright means the work must be such that could be accorded what?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["National treatment", "A national tax exemption", "A national library number", "A national award"],
+        answer: 0,
+        explain: "The work must be such that could be accorded 'national treatment', especially when originating from a foreign country."
+      },
+      {
+        q: "According to M.C.S Ltd v Adeokin Records, who can be the legal owner of copyright with the right to seek redress?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["The reader, the borrower or the librarian", "The author, the assignee or the licensee", "The printer, the binder or the seller", "The reviewer, the critic or the editor"],
+        answer: 1,
+        explain: "The Court of Appeal named the author himself, the assignee and the licensee."
+      },
+      {
+        q: "How long does copyright last in literary, musical or artistic works other than photographs?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Seventy years after the end of the year in which the author dies", "Ten years, renewable from time to time", "Twenty years from the date of filing", "Fifty years after the end of the year in which the author dies"],
+        answer: 0,
+        explain: "The First Schedule gives seventy years after the end of the year in which the author dies."
+      },
+      {
+        q: "For a literary work owned by government or a body corporate, copyright lasts seventy years from when?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["The end of the year in which the author dies", "The date the work was registered", "The end of the year in which the work was first published", "The date the work was written"],
+        answer: 2,
+        explain: "For government or a body corporate it is seventy years after the end of the year of first publication."
+      },
+      {
+        q: "What is violation of copyright better known as?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Fixation", "Assignment", "Infringement", "Fair dealing"],
+        answer: 2,
+        explain: "The notes say violation of copyright is better known as infringement."
+      },
+      {
+        q: "What must circumstantial evidence of copyright infringement typically show?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["That the copier is a registered library user", "That both works were written in the same year", "Substantial similarity between the works and that the copier had access to the original", "That both works have the same publisher"],
+        answer: 2,
+        explain: "It must show substantial similarity and prove that the copier had access to the original."
+      },
+      {
+        q: "If two works are identical but each was produced through the original and independent work of its creator, there is no infringement.",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["True", "False"],
+        answer: 0,
+        explain: "The notes say there is no infringement where each work is produced through original and independent work."
+      },
+      {
+        q: "Innocence is a complete defence to an action for infringement of copyright.",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["True", "False"],
+        answer: 1,
+        explain: "The court held that innocence is no defence to an action for infringement of copyright."
+      },
+      {
+        q: "For private reproduction for personal purposes to be an exception to copyright, it must be what?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["A single copy that is not a substantial part of the work", "Any number of copies for sale", "Up to ten copies of the whole work", "A full copy shared with a class"],
+        answer: 0,
+        explain: "It must be a single copy, not a substantial part, and must not prejudice the interest of the author."
+      },
+      {
+        q: "In academic parlance, the ethical use of information is most associated with which subject?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Plagiarism and academic dishonesty", "Binding and reprography", "Cataloguing and classification", "Patents and trademarks"],
+        answer: 0,
+        explain: "The most relevant issue in academic parlance is plagiarism and academic dishonesty."
+      },
+      {
+        q: "Which of these is an incidence of plagiarism?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Putting a quotation in quotation marks and citing the source", "Listing every source in the references", "Copying blocks of text directly without quotation marks and appropriate referencing", "Asking a librarian for help with a search"],
+        answer: 2,
+        explain: "Copying text directly without quotation marks and referencing is the first example given."
+      },
+      {
+        q: "Paraphrasing another author's ideas without referencing the source is not plagiarism because no direct quotation is used.",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["True", "False"],
+        answer: 1,
+        explain: "The notes say paraphrasing that substantially reflects another author's ideas without reference is plagiarism."
+      },
+      {
+        q: "According to the 'Privacy Issues' slide, what captures information about you every time you visit a site?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Tracings", "Cookies", "Spiders", "Abstracts"],
+        answer: 1,
+        explain: "The slide states that cookies capture information about you every time you visit a site."
+      },
+      {
+        q: "Which of these is a privacy issue listed in regard to the ethical use of information?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Length of abstracts", "Risk of identity theft", "Cost of textbooks", "Shortage of catalogue cards"],
+        answer: 1,
+        explain: "Privacy issues listed include loss of control, misuse of information, risk to physical privacy and identity theft."
+      },
+      {
+        q: "What is the primary purpose of citation or referencing?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["To hide the sources used", "To enable the reader to easily locate the source materials taken from another author's work", "To make the document longer", "To increase the price of the publication"],
+        answer: 1,
+        explain: "The primary purpose is to enable the reader to easily locate the source materials."
+      },
+      {
+        q: "When is a page number required in an in-text citation?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Only when citing a website", "Whenever a book has more than one author", "Never", "When referring to a quotation or to figures/data"],
+        answer: 3,
+        explain: "A page number is required if one is referring to a quotation or to figures/data."
+      },
+      {
+        q: "What does CBE stand for among the organizations that have produced style manuals?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["Centre for Book Editing", "Council of British Editors", "Committee on Bibliographic Entries", "Council of Biology Editors"],
+        answer: 3,
+        explain: "The notes list the Council of Biology Editors (CBE)."
+      },
+      {
+        q: "In the MLA book examples given, where does the year of publication appear?",
+        topic: "Module 6: Legal and Ethical Issues of Information Use",
+        options: ["At the end, after the publisher", "It is not given", "In brackets after the author's name", "Before the title"],
+        answer: 0,
+        explain: "In the MLA examples the year comes last, e.g. New York: Vintage books, 1972."
+      },
+      {
+        q: "Which statement about the introduction of a report is correct?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["It contains the writer's recommendations", "It is never written in past tense", "It can be written last but is usually presented first", "It must be written first and presented last"],
+        answer: 2,
+        explain: "The introduction can be written last but is usually presented first."
+      },
+      {
+        q: "Who described a report as a formal, objective and authoritative document designed to address a particular problem?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["Akerele (2018)", "Soola (2005)", "Aina (2004)", "Forsyth (2010)"],
+        answer: 1,
+        explain: "This definition is credited to Soola (2005)."
+      },
+      {
+        q: "Reports form the basis for solving problems and making decisions, often in which subjects?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["Business and the sciences", "Sports and recreation", "Music and fine arts", "Religion and philosophy"],
+        answer: 0,
+        explain: "The notes say often in the subject of business and the sciences."
+      },
+      {
+        q: "Why is a report usually written following a standardized format?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["So that only the writer can understand it", "So readers can find information easily and focus on specific areas", "So that it is as long as possible", "So that it cannot be copied"],
+        answer: 1,
+        explain: "A standardized format allows readers to find the information easily and focus on specific areas."
+      },
+      {
+        q: "Which of these is a characteristic of an effective written report?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["Unstructured and informal", "Long, complex and technical", "Emotional and persuasive", "Clear, concise and accurate"],
+        answer: 3,
+        explain: "An effective report is clear, concise, accurate, easy to understand, appropriate and well organised."
+      },
+      {
+        q: "How many sections of a written report are listed in Module 7?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["Five", "Ten", "Twelve", "Seven"],
+        answer: 1,
+        explain: "From title page to appendices there are ten sections."
+      },
+      {
+        q: "Which section of a report gives the headings, subheadings and page numbers?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["Abstract", "References", "Table of contents", "Findings"],
+        answer: 2,
+        explain: "The table of contents shows the sections of the report with headings, subheadings and page numbers."
+      },
+      {
+        q: "When is the abstract or executive summary of a report prepared?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["First", "Last", "Before the investigation", "After the title page only"],
+        answer: 1,
+        explain: "It is mainly written in past tense and prepared last."
+      },
+      {
+        q: "What does the 'procedure' aspect of a report's introduction outline?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["The methods used to collect information", "The key findings of the report", "The list of sources consulted", "The opinions of the writer"],
+        answer: 0,
+        explain: "The procedure outlines methods such as questionnaire, interviews, observations and/or research."
+      },
+      {
+        q: "When presenting the findings of a report, the writer should include his or her own interpretation.",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["True", "False"],
+        answer: 1,
+        explain: "Only facts are given, with no interpretation by the writer during presentation of the findings."
+      },
+      {
+        q: "In which part of a report may the writer analyse, interpret and evaluate the findings?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["Appendices", "Discussion", "Table of contents", "Title page"],
+        answer: 1,
+        explain: "In the discussion you may be required to analyse, interpret and evaluate the findings."
+      },
+      {
+        q: "Which section gives the opinions of the writer about possible changes or solutions to the problems?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["Findings", "Introduction", "Abstract", "Recommendations"],
+        answer: 3,
+        explain: "Recommendations state who should take action, what should be done, when and how."
+      },
+      {
+        q: "Which of these may be included in the appendices of a report?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["The title of the report", "Interview questions", "The terms of reference", "The main conclusions"],
+        answer: 1,
+        explain: "Appendices may include interview questions, surveys, glossary and figures."
+      },
+      {
+        q: "What is a citation, in simple terms?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["A summary of a report", "A number given to a book in the library", "A list of chapters in a book", "A reference to an information source"],
+        answer: 3,
+        explain: "A citation is simply a reference to an information source."
+      },
+      {
+        q: "What does MLA stand for?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["Modern Language Association", "Media Literacy Association", "Modern Library Association", "Manual of Literary Authors"],
+        answer: 0,
+        explain: "MLA style is that of the Modern Language Association."
+      },
+      {
+        q: "Which of the following is NOT one of the four citation styles listed in Module 7?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["Bliss style", "APA style", "Chicago/Turabian style", "Harvard style"],
+        answer: 0,
+        explain: "Bliss is a classification scheme, not a citation style; the four styles are APA, Harvard, MLA and Chicago/Turabian."
+      },
+      {
+        q: "What does in-text citation involve?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["Putting the full title of each source in the table of contents", "Writing a summary of each source", "Citing the author's last name, year of publication and/or page number within the body of the write-up", "Listing all sources at the end of the report"],
+        answer: 2,
+        explain: "In-text citation places author's last names, year and/or page number within the text."
+      },
+      {
+        q: "What is the first step in writing citation?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["Identify the citation elements", "Create the in-text citation", "Choose your citation style", "Determine the kind of source"],
+        answer: 2,
+        explain: "The first step listed is to choose your citation style."
+      },
+      {
+        q: "Which step comes immediately after creating the in-text citation?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["Prepare the appendices", "Choose your citation style", "Write the abstract", "Determine the kind of source"],
+        answer: 3,
+        explain: "After creating the in-text citation, decide what kind of source you want to cite."
+      },
+      {
+        q: "Bibliographic citations usually contain more publication facts than in-text citations.",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["True", "False"],
+        answer: 0,
+        explain: "The notes say bibliographic citations usually contain more publication facts than the in-text citation."
+      },
+      {
+        q: "When creating a bibliographic citation, what should you pay particular attention to?",
+        topic: "Module 7: Report Writing and Citation",
+        options: ["The number of pages in the source", "The price of the source", "The colour of the ink used", "What is and is not capitalized, and the punctuation and spaces separating each part"],
+        answer: 3,
+        explain: "Pay attention to capitalization and to the punctuation and spaces that separate each part."
       }
     ]
   }
