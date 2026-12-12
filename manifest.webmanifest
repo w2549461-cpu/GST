@@ -1,7 +1,7 @@
 {
-  "name": "GST 111 CBT",
-  "short_name": "GST 111 CBT",
-  "description": "Timed GST 111 practice tests for OAU students.",
+  "name": "OAU CBT",
+  "short_name": "OAU CBT",
+  "description": "Timed CBT practice tests for OAU students.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
