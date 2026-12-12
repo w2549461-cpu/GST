@@ -581,8 +581,8 @@ html[data-theme=dark] .opt.ok .t,html[data-theme=dark] .ro.right span{color:var(
     <!-- SIGN IN -->
     <section class="view auth" id="v-auth" tabindex="-1" aria-labelledby="auth-h">
       <div>
-        <p class="eyebrow">General Studies, GST 111</p>
-        <h1 id="auth-h">Practice GST 111 the way the exam is run.</h1>
+        <p class="eyebrow">General Studies, GST 111 and LIB 001</p>
+        <h1 id="auth-h">Practice GST and LIB the way the exam is run.</h1>
         <p class="lead">Timed questions and the full correction for every answer once you finish.</p>
         <ul class="facts">
           <li>Timed like the real CBT<span>The clock starts when you start and submits for you at zero.</span></li>
@@ -1085,7 +1085,7 @@ function renderPremium(){
   const el=$("#premium"),p=store.get("gst.premium",null);
   if(p&&p.token){
     const has=COURSES.some(c=>c.premium);
-    el.innerHTML=`<section class="prem ok" aria-labelledby="prem-h"><div><p class="eyebrow">GST 111 Premium</p><h2 id="prem-h">Premium is unlocked</h2><p class="prem-copy">${has?"Your most likely questions are at the top of the course list below.":"Your access is active. The premium questions are being added, so check back soon."} You also have detailed explanations, no daily limits and revision sessions.${p.group?" Join the dedicated WhatsApp group for your study materials.":""}</p></div>${p.group?`<div><a class="btn primary block" href="${esc(p.group)}" target="_blank" rel="noopener">Open the WhatsApp group</a></div>`:""}</section>`;
+    el.innerHTML=`<section class="prem ok" aria-labelledby="prem-h"><div><p class="eyebrow">OAU CBT Premium</p><h2 id="prem-h">Premium is unlocked</h2><p class="prem-copy">${has?"Your most likely questions are at the top of the course list below.":"Your access is active. The premium questions are being added, so check back soon."} You also have detailed explanations, no daily limits and revision sessions.${p.group?" Join the dedicated WhatsApp group for your study materials.":""}</p></div>${p.group?`<div><a class="btn primary block" href="${esc(p.group)}" target="_blank" rel="noopener">Open the WhatsApp group</a></div>`:""}</section>`;
     return;
   }
   const price=CFG.premiumPrice||"\u20a62,000",num=String(CFG.premiumWhatsApp||"").replace(/\D/g,"");
@@ -1093,7 +1093,7 @@ function renderPremium(){
   const buy=num?`<a class="btn primary block" id="prem-buy" href="https://wa.me/${num}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Unlock Premium</a>`:`<button class="btn primary block" id="prem-buy" type="button">Unlock Premium</button>`;
   const lim=freeLimit();
   el.innerHTML=`<section class="prem" aria-labelledby="prem-h">
-    <div class="prem-head"><p class="eyebrow">GST 111 Premium</p><h2 id="prem-h">Prepare with the questions most likely to come out</h2>
+    <div class="prem-head"><p class="eyebrow">OAU CBT Premium</p><h2 id="prem-h">Prepare with the questions most likely to come out</h2>
       <p class="prem-copy">Practise the questions most likely to come out in your tests and exams, with detailed explanations, no daily limits and revision sessions.</p></div>
     <ul class="feats">
       <li><b>Most likely questions</b><span>Practise the questions most likely to come out in the test and the exam.</span></li>
@@ -1234,7 +1234,7 @@ function renderStreak(){
   const t=n>0?`<b>${n}-day streak</b><span>${done?"You have practised today. Come back tomorrow to keep it going.":"Finish a test today to keep your streak alive."}</span>`
     :`<b>Start your study streak</b><span>Finish a test every day and watch the number grow.</span>`;
   el.innerHTML=`<section class="streak" aria-label="Study streak"><span class="streak-ic">${FLAME}</span><div class="streak-t">${t}</div><button class="btn" id="home-share" type="button">Share</button></section>`;
-  $("#home-share").onclick=()=>doShare("I am practising GST 111 on OAU CBT"+(n>0?" and I am on a "+n+"-day streak":"")+". Try it: "+shareLink());
+  $("#home-share").onclick=()=>doShare("I am practising GST and LIB on OAU CBT"+(n>0?" and I am on a "+n+"-day streak":"")+". Try it: "+shareLink());
 }
 
 /* ---------- notifications ---------- */
