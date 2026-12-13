@@ -48,5 +48,4 @@ window.GST_CODES = [
 
 window.GST_REVOKED = [LJS7-HC8K-NM8U 
                       77J5-5XEG-9U2K
-MMSJS8A7GMQQ
 ];
