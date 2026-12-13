@@ -31,5 +31,5 @@ window.GST_CODES = [
   "e27a13715e276a1fde0961fa6058bd3ed68eded8fb6f0c0e2175c0855a3f7e6f",
 ];
 
-window.GST_REVOKED = [
+window.GST_REVOKED = [8JBL-G39D-TW67
 ] ;
