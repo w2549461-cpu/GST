@@ -46,6 +46,5 @@ window.GST_CODES = [
   "25384fdd986c3e0c8bc2d441cf73c7f627a409a69045005ca6292361502bc58e",
 ];
 
-window.GST_REVOKED = [LJS7-HC8K-NM8U 
-                      77J5-5XEG-9U2K
+window.GST_REVOKED = [
 ];
