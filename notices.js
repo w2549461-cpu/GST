@@ -24,7 +24,7 @@ window.GST_NOTICES = [
     premium: true,
     date: "14 Dec 2026",
     title: "Notice to free users",
-    text: "From today, free users can answer 20 questions a day instead of 30. Premium users have unlimited questions.",
+    text: "free users will soon be limited to 20 questions a day instead of 30. Premium users have unlimited access.",
     link: "",
     linkText: ""
   },
