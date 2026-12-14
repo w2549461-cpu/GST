@@ -45,8 +45,7 @@ window.GST_NOTICES = [
     date: "14 Dec 2026",
     title: "notice to free users",
     text: "daily question will be reduced from 30 to 20 in a Day, premium user's have unlimited questions.",
-    link: " ",
-    linkText: " "
+    link: "",
+    linkText: ""
   }
-  / 
 ];
