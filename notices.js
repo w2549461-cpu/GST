@@ -29,7 +29,7 @@ window.GST_NOTICES = [
     linkText: ""
   },
   {
-    id: "2026-12-05-a",
+    id: "2026-12-05-b",
     type: "update",
     popup: false,
     date: "5 Dec 2026",
