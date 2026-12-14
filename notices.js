@@ -18,6 +18,17 @@
    ========================================================== */
 window.GST_NOTICES = [
   {
+    id: "2026-12-14-a",
+    type: "update",
+    popup: true,
+    premium: true,
+    date: "14 Dec 2026",
+    title: "Notice to free users",
+    text: "From today, free users can answer 20 questions a day instead of 30. Premium users have unlimited questions.",
+    link: "",
+    linkText: ""
+  },
+  {
     id: "2026-12-11-a",
     type: "update",
     popup: true,
@@ -35,16 +46,6 @@ window.GST_NOTICES = [
     date: "5 Dec 2026",
     title: "New: study streak, share your score and notifications",
     text: "Finish a test every day to build your streak. Share your score with friends after any test. New updates from us will appear here, so check the bell.",
-    link: "",
-    linkText: ""
-  }
-  ,{
-    id: "2026-14-08-a",
-    type: "update",
-    popup: true,
-    date: "14 Dec 2026",
-    title: "notice to free users",
-    text: "daily question will be reduced from 30 to 20 in a Day, premium user's have unlimited questions.",
     link: "",
     linkText: ""
   }
