@@ -14,22 +14,49 @@
            false     = it only adds a number on the bell
    premium: true = shows a "Get Premium" button that opens your WhatsApp with the
                    purchase message (hidden for students who already have Premium)
+   icon: optional picture shown on the card: megaphone (default), gift, book, star,
+         alert, tag or bell
    link and linkText are optional. Use a full link starting with https://
    ========================================================== */
 window.GST_NOTICES = [
   {
+    id: "2026-12-16-b",
+    icon: "download",
+    type: "update",
+    popup: true,
+    premium: true,
+    date: "16 Dec 2026",
+    title: "Download the OAU CBT app",
+    text: "Tap the three dots at the top right of the Home screen and choose Download app to add OAU CBT to your phone. Premium students can also use the app offline.",
+    link: "",
+    linkText: ""
+  },
+  {
+    id: "2026-12-16-a",
+    icon: "gift",
+    type: "update",
+    popup: true,
+    date: "16 Dec 2026",
+    title: "New: Challenge a friend",
+    text: "After any test, tap Challenge a friend and send your score on WhatsApp. Win at least 8 out of 10 challenges to earn a special reward.",
+    link: "",
+    linkText: ""
+  },
+  {
     id: "2026-12-14-a",
+    icon: "alert",
     type: "update",
     popup: true,
     premium: true,
     date: "14 Dec 2026",
     title: "Notice to free users",
-    text: "free users will soon be limited to 20 questions a day instead of 30. Premium users have unlimited access.",
+    text: "From today, free users can answer 20 questions a day instead of 30. Premium users have unlimited questions.",
     link: "",
     linkText: ""
   },
   {
     id: "2026-12-11-a",
+    icon: "book",
     type: "update",
     popup: true,
     premium: true,
@@ -41,6 +68,7 @@ window.GST_NOTICES = [
   },
   {
     id: "2026-12-05-b",
+    icon: "star",
     type: "update",
     popup: false,
     date: "5 Dec 2026",

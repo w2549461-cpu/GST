@@ -316,18 +316,33 @@ ol.best{list-style:none;padding:0;border:1px solid var(--line);border-radius:var
 .who .bell-n[hidden]{display:none}
 a.btn:not(.primary){color:var(--ink);text-decoration:none}
 .bell-n{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:#C0392B;color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center;line-height:1;border:2px solid #fff}
-#dlg-notice>:not(.grab){margin-left:20px;margin-right:20px}
-#dlg-notice{padding-bottom:20px}
-#dlg-notice h2{margin-top:6px;font-size:20px}
-#nt-list{max-height:60vh;overflow:auto}
-.nt{padding:16px 0;border-bottom:1px solid var(--line)}
-.nt.new{border-left:4px solid #FF5901;padding-left:12px}
-.nt-top{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-size:13px;color:var(--muted)}
-.nt-tag{display:inline-block;padding:3px 9px;border-radius:4px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--soft2);color:var(--ink)}
+#dlg-notice{padding-bottom:0}
+.nt-head{display:flex;align-items:center;gap:12px;padding:6px 20px 14px;flex:none}
+.nt-head h2{font-size:21px;margin:0;flex:1}
+.nt-count{font-size:12px;font-weight:700;letter-spacing:.04em;padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--tt);border:1px solid var(--tl)}
+.nt-x{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;flex:none}
+.nt-x:hover{background:var(--soft2)}
+.nt-x svg{width:18px;height:18px}
+#nt-list:focus{outline:none}
+#nt-list{flex:1;overflow:auto;padding:2px 16px calc(18px + env(safe-area-inset-bottom,0px));background:var(--soft);border-top:1px solid var(--line);overscroll-behavior:contain}
+.nt-sec{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:18px 4px 10px}
+.nt-sec:first-child{margin-top:16px}
+.nt{position:relative;display:flex;gap:14px;padding:16px;margin-bottom:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 2px rgba(16,26,46,.04)}
+.nt.new{border-color:var(--tl);box-shadow:0 4px 14px rgba(255,89,1,.10)}
+.nt.new::after{content:"";position:absolute;top:16px;right:16px;width:9px;height:9px;border-radius:50%;background:#FF5901}
+.nt-ic{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--green-t);color:var(--gfg)}
+.nt.new .nt-ic{background:var(--tint);color:var(--gold-text)}
+.nt-ic svg{width:22px;height:22px}
+.nt-body{min-width:0;flex:1}
+.nt-top{display:flex;align-items:center;gap:8px;margin-bottom:6px;font-size:12.5px;color:var(--muted);padding-right:18px}
+.nt-tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--soft2);color:var(--ink)}
 .nt-tag.ad{background:var(--tint);color:var(--tt);border:1px solid var(--tl)}
-.nt h3{font-size:17px;line-height:1.4;margin-bottom:6px}
-.nt p{font-size:15px;line-height:1.65;color:#35425C;margin-bottom:12px}
-.nt .btn{min-height:42px}
+.nt h3{font-size:16.5px;line-height:1.35;margin-bottom:6px}
+.nt p{font-size:14.5px;line-height:1.6;color:var(--muted);margin-bottom:0}
+.nt .btn{min-height:42px;margin-top:12px;border-radius:10px;padding:0 18px;font-size:14.5px}
+.nt-empty{display:grid;justify-items:center;gap:8px;text-align:center;padding:44px 20px;color:var(--muted)}
+.nt-empty .nt-ic{width:56px;height:56px;border-radius:50%}
+.nt-empty b{color:var(--ink);font-family:var(--display);font-size:17px}
 .streak{display:flex;align-items:center;gap:14px;margin:0 0 16px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
 .streak-ic{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--tint);color:#FF5901}
 .streak-ic svg{width:22px;height:22px}
@@ -506,7 +521,7 @@ body.has-tabs footer{padding-bottom:110px}
   .cchip[aria-checked=true]::after{animation:gpop .3s cubic-bezier(.34,1.56,.64,1)}
   dialog[open]:not(.sheet){animation:pop .22s ease}
   dialog[open]::backdrop{animation:fadeIn .25s ease}
-  .nt.new{animation:rise .45s ease both}
+  .nt{animation:rise .4s ease both}
 }
 
 /* timer */
@@ -522,6 +537,46 @@ body.has-tabs footer{padding-bottom:110px}
  .cf{position:fixed;top:0;width:9px;height:14px;z-index:300;pointer-events:none;animation:cf var(--d) ease-in forwards}
 }
 @media(prefers-reduced-motion:reduce){.cf{display:none}}
+.chalres{margin-top:10px;font-weight:600}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 24px}
+.tiles>div{display:contents}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;gap:3px;align-content:start;min-width:0}
+.tile.wide{grid-column:1/-1}
+.tile .tn{font-family:var(--display);font-size:26px;font-weight:800;line-height:1.15;display:flex;align-items:center;gap:8px}
+.tile .tn svg{width:22px;height:22px;color:var(--gold);flex:none}
+.tile .tn small{font-size:15px;font-weight:700;color:var(--muted)}
+.tile .tl{font-size:13px;line-height:1.45;color:var(--muted);font-weight:600}
+.tile .btn{margin-top:10px;min-height:42px}
+#v-home .head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;margin-top:4px;padding:8px 13px;background:var(--surface);border:1px solid var(--line);border-radius:999px;font-weight:700;font-size:13.5px;white-space:nowrap;color:var(--ink)}
+.chip svg{width:17px;height:17px;color:var(--gold)}
+.chcard{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 16px}
+.ch-top{display:flex;gap:14px;align-items:flex-start}
+.ch-ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--tint);display:grid;place-items:center}
+.ch-ic svg{width:24px;height:24px;color:var(--gold)}
+.ch-top b{display:block;font-family:var(--display);font-size:18px;line-height:1.25;margin-bottom:3px}
+.ch-top span span,.ch-top div>span{display:block;font-size:14.5px;line-height:1.5;color:var(--muted)}
+.ch-cells{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:16px 0 8px}
+.ch-cells i{height:10px;border-radius:5px;background:var(--soft2)}
+.ch-cells i.w{background:var(--gold)}.ch-cells i.l{background:var(--muted);opacity:.45}
+.ch-meta{display:flex;justify-content:space-between;font-size:13.5px;color:var(--muted);font-weight:600}
+.ch-meta b{color:var(--ink)}
+.ch-how{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.55;color:var(--muted)}
+.chcard .btn{margin-top:14px;width:100%}
+.chanbig{display:flex;align-items:center;gap:14px;margin:0 0 22px;padding:18px;background:#001F47;border-radius:18px;color:#fff;text-decoration:none}
+.cb-ic{flex:none;width:48px;height:48px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;color:var(--gold)}
+.cb-ic svg{width:24px;height:24px}
+.cb-t{flex:1;min-width:0}.cb-t b{display:block;font-family:var(--display);font-size:17px;line-height:1.25;margin-bottom:3px}
+.cb-t small{display:block;font-size:13.5px;line-height:1.45;color:#C3CFE3}
+.cb-go{flex:none;background:var(--gold);color:#001F47;font-weight:800;font-size:14px;padding:10px 18px;border-radius:999px}
+#home-chan{margin-top:0}
+.chanrow{display:flex;align-items:center;gap:12px;margin:0 0 14px;padding:13px 16px;background:var(--surface);border:1px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none}
+.chanrow svg{width:22px;height:22px;color:var(--gold);flex:none}
+.chanrow b{flex:1;font-size:15px;min-width:0}
+.chanrow small{color:var(--gfg);font-weight:700;font-size:14px}
+.prem-teaser{display:flex!important;flex-direction:row!important;align-items:center;gap:12px;padding:14px 16px!important}
+.prem-teaser .pt-t{flex:1;min-width:0}
+.prem-teaser .btn{width:auto!important;flex:none;min-height:42px;padding:8px 18px}
 /* focus card */
 #focus:not(:empty){margin:0 0 22px}
 .fc{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:var(--r);padding:18px 20px}
@@ -612,9 +667,9 @@ html[data-theme=dark] .opt.ok .t,html[data-theme=dark] .ro.right span{color:var(
 
     <!-- HOME -->
     <section class="view" id="v-home" tabindex="-1" aria-labelledby="home-h" hidden>
-      <div class="head"><div><h1 id="home-h"></h1><p>Start when you are ready.</p></div></div>
+      <div class="head"><div><h1 id="home-h"></h1><p>Start when you are ready.</p></div><div id="home-streak"></div></div>
       <div id="resume"></div>
-      <div id="home-streak"></div>
+      <div id="home-chal"></div>
       <div id="home-chan"></div>
       <div id="course-area"></div>
       <div id="home-prem"></div>
@@ -708,7 +763,7 @@ html[data-theme=dark] .opt.ok .t,html[data-theme=dark] .ro.right span{color:var(
   <div class="grab" aria-hidden="true"></div>
   <div class="menu-list">
     <button class="menu-i" id="mn-share" type="button">Share this site</button>
-    <button class="menu-i" id="install" type="button" hidden>Install app</button>
+    <button class="menu-i" id="install" type="button">Download app</button>
     <button class="menu-i" id="mn-theme" type="button">Dark mode</button>
     <button class="menu-i danger" id="signout" type="button">Log out</button>
   </div>
@@ -717,9 +772,8 @@ html[data-theme=dark] .opt.ok .t,html[data-theme=dark] .ro.right span{color:var(
 
 <dialog id="dlg-notice" class="sheet" aria-labelledby="nt-h">
   <div class="grab" aria-hidden="true"></div>
-  <h2 id="nt-h">Notifications</h2>
-  <div id="nt-list"></div>
-  <div class="row" style="margin-top:14px"><button class="btn" id="nt-close" type="button">Close</button></div>
+  <div class="nt-head"><h2 id="nt-h">Notifications</h2><span class="nt-count" id="nt-count" hidden></span><button class="nt-x" id="nt-close" type="button" aria-label="Close notifications"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg></button></div>
+  <div id="nt-list" tabindex="-1" autofocus></div>
 </dialog>
 
 <dialog id="dlg-chan" aria-labelledby="ch-h">
@@ -759,10 +813,24 @@ html[data-theme=dark] .opt.ok .t,html[data-theme=dark] .ro.right span{color:var(
   <button class="btn quiet" id="up-code" type="button" style="margin-top:10px">I already have a code</button>
 </dialog>
 
+<dialog id="dlg-dl" aria-labelledby="dl-h">
+  <h2 id="dl-h">Download OAU CBT</h2>
+  <p id="dl-p"></p>
+  <ol class="rules" id="dl-steps"></ol>
+  <p class="note" id="dl-note" style="margin:0 0 16px"></p>
+  <div class="row"><button class="btn primary" id="dl-ok" type="button">Got it</button></div>
+</dialog>
+
 <dialog id="dlg-out" aria-labelledby="out-h">
   <h2 id="out-h">Are you sure you want to log out?</h2>
   <p id="out-p"></p>
   <div class="row"><button class="btn" id="out-no" type="button">Stay signed in</button><button class="btn primary" id="out-yes" type="button">Yes, log out</button></div>
+</dialog>
+
+<dialog id="dlg-chal" aria-labelledby="cx-h">
+  <h2 id="cx-h">You have been challenged</h2>
+  <p id="cx-t"></p>
+  <div class="row"><button class="btn" id="cx-no" type="button">Not now</button><button class="btn primary" id="cx-go" type="button">Accept challenge</button></div>
 </dialog>
 
 <dialog id="dlg-ready" aria-labelledby="rd-h">
@@ -843,7 +911,7 @@ function submitAuth(){
   if(first){first.focus();return}
   user={name,phone:cleanPhone(phone),faculty,department:dept};store.set("gst.user",user);
   logSignup(user);
-  gate(()=>home());
+  gate(()=>{home();openChal()});
 }
 // sends the sign-in details to your Google Form. It never blocks or slows down sign-in.
 function logSignup(u){
@@ -882,7 +950,7 @@ function renderChanCard(){
   const el=$("#home-chan"),url=CFG.whatsappUrl;
   if(!url){el.innerHTML="";return}
   const joined=store.get("gst.chanJoin",false);
-  el.innerHTML=`<section class="chan" aria-label="Official channel"><span class="chan-ic" aria-hidden="true"><i><svg viewBox="0 0 24 24"><path d="M3 10v4h3l5 4V6L6 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1c2.9.9 5 3.5 5 6.7s-2.1 5.8-5 6.7v2.1c4-.9 7-4.5 7-8.8s-3-7.9-7-8.8z" fill="currentColor"/></svg></i></span><div class="chan-body"><b>Official GST and LIB channel</b><span>Updates on GST and LIB tests, exams and study materials. All students are expected to be in the channel.</span><a class="btn ${joined?"":"primary"}" href="${esc(url)}" target="_blank" rel="noopener" id="chan-open">${joined?"Open channel":"Join channel"} &rarr;</a></div></section>`;
+  el.innerHTML=`<a class="chanbig" href="${esc(url)}" target="_blank" rel="noopener" id="chan-open"><span class="cb-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l5 4V6L6 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1c2.9.9 5 3.5 5 6.7s-2.1 5.8-5 6.7v2.1c4-.9 7-4.5 7-8.8s-3-7.9-7-8.8z" fill="currentColor"/></svg></span><span class="cb-t"><b>Official GST and LIB channel</b><small>Updates on tests, exams and study materials. Every student should join.</small></span><span class="cb-go">${joined?"Open":"Join"}</span></a>`;
   $("#chan-open").onclick=()=>store.set("gst.chanJoin",true);
 }
 const IC={
@@ -901,11 +969,11 @@ function quotaCard(){
 function renderPremTeaser(){
   const el=$("#home-prem");
   if(isPremium()){el.innerHTML="";return}
-  el.innerHTML=`<section class="prem-teaser"><span class="pt-ic">${CROWN}</span><div class="pt-t"><b>Go Premium</b><span>Most likely questions for your courses, detailed explanations, no daily limit and revision sessions.</span></div><button class="btn primary" id="pt-go" type="button">See Premium</button></section>`;
+  el.innerHTML=`<section class="prem-teaser"><span class="pt-ic">${CROWN}</span><div class="pt-t"><b>Go Premium</b><span>Unlimited questions, explanations and revision.</span></div><button class="btn primary" id="pt-go" type="button">See</button></section>`;
   $("#pt-go").onclick=()=>tab("premium");
 }
 function home(){
-  renderChanCard();renderStreak();updateBell();maybePopNotice();
+  renderChanCard();renderStreak();renderChalCard();updateBell();maybePopNotice();
   const first=user.name.split(" ")[0];
   $("#home-h").textContent="Welcome, "+first;
   const rs=$("#resume");
@@ -957,12 +1025,12 @@ function renderProfile(){
     <button class="pf-row" id="pf-notice" type="button"><span>Notifications</span><small>${n?n+" new":"All read"}</small></button>
     ${url?`<a class="pf-row" id="pf-chan" href="${esc(url)}" target="_blank" rel="noopener"><span>Official GST and LIB channel</span><small>Open</small></a>`:""}
     <button class="pf-row" id="pf-share" type="button"><span>Share this site</span><small>Invite friends</small></button>
-    ${dip?`<button class="pf-row" id="pf-install" type="button"><span>Install app</span><small>Add to home screen</small></button>`:""}
-    <button class="pf-row danger" id="pf-out" type="button"><span>Log out</span></button></div><p class="note" style="text-align:center;margin-top:18px">App version 35</p>`;
+    ${isStandalone()?"":`<button class="pf-row" id="pf-install" type="button"><span>Download app</span><small>Add to home screen</small></button>`}
+    <button class="pf-row danger" id="pf-out" type="button"><span>Log out</span></button></div><p class="note" style="text-align:center;margin-top:18px">App version 40</p>`;
   $("#pf-notice").onclick=()=>{openNotices();setTimeout(renderProfile,0)};
   if(url)$("#pf-chan").onclick=()=>store.set("gst.chanJoin",true);
-  $("#pf-share").onclick=()=>doShare("Practise GST 111 with OAU CBT: "+shareLink());
-  if(dip)$("#pf-install").onclick=()=>$("#install").click();
+  $("#pf-share").onclick=()=>doShare("Practise GST and LIB with OAU CBT: "+shareLink());
+  if(!isStandalone())$("#pf-install").onclick=()=>$("#install").click();
   $("#pf-out").onclick=()=>$("#signout").click();
   stopTick();show("profile");
 }
@@ -976,7 +1044,7 @@ $("#pm-back").onclick=()=>tab("home");
 $("#menu-btn").onclick=()=>$("#dlg-menu").showModal();
 $("#mn-close").onclick=()=>$("#dlg-menu").close();
 $("#dlg-menu").addEventListener("click",e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
-$("#mn-share").onclick=()=>{$("#dlg-menu").close();doShare("Practise GST 111 with OAU CBT: "+shareLink())};
+$("#mn-share").onclick=()=>{$("#dlg-menu").close();doShare("Practise GST and LIB with OAU CBT: "+shareLink())};
 
 /* ---------- premium ---------- */
 const CROWN='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18v2H3zM3 7l4.5 4L12 4l4.5 7L21 7l-2 9H5z" fill="currentColor"/></svg>';
@@ -1040,7 +1108,7 @@ function applyLibrary(d){
   const at=COURSES.reduce((n,x,i)=>x.premium?i+1:n,0);
   COURSES.splice(at,0,c);
 }
-function dropAllPremium(){dropCourses();store.del("gst.lib.data")}
+function dropAllPremium(){dropCourses();store.del("gst.lib.data");try{syncOffline()}catch(e){}}
 function sha256(ascii){
   const rrot=(v,a)=>(v>>>a)|(v<<(32-a)),mp=Math.pow,mw=mp(2,32);let result="";
   const words=[],bits=ascii.length*8;
@@ -1119,7 +1187,7 @@ async function redeem(){
   if(!codeOk(h)){bad("code","That code is not valid. Check it and try again.");return}
   bad("code","");const go=$("#pr-go");go.disabled=true;go.textContent="Unlocking";
   store.set("gst.premium",{token:"local",h,group:CFG.premiumGroupUrl||""});
-  try{await loadPremium()}finally{go.disabled=false;go.textContent="Unlock Premium"}
+  try{await loadPremium()}finally{go.disabled=false;go.textContent="Unlock Premium";syncOffline()}
   $("#dlg-prem").close();home();
 }
 $("#in-code").addEventListener("input",e=>{const v=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,12);e.target.value=v.replace(/(.{4})(?=.)/g,"$1-")});
@@ -1130,7 +1198,7 @@ $("#dlg-prem").addEventListener("click",e=>{if(e.target===e.currentTarget)e.curr
 $("#prem-link").onclick=()=>tab("premium");
 
 /* ---------- setup sheet ---------- */
-const SIZES=[5,10,20,40,60,100],FREE_SIZES=[10,20,30];let SU=null;
+const SIZES=[5,10,20,40,60,100],FREE_SIZES=[10,20];let SU=null;
 function openSetup(code){
   const c=COURSES.find(x=>x.code===code);if(!c)return;
   SU={c,topic:"",mode:"exam",count:0,tab:"setup"};
@@ -1230,11 +1298,7 @@ async function doShare(text){
   window.open("https://wa.me/?text="+encodeURIComponent(text),"_blank","noopener");
 }
 function renderStreak(){
-  const el=$("#home-streak"),n=streakNow(),s=store.get("gst.streak",null),done=!!s&&s.last===dayKey();
-  const t=n>0?`<b>${n}-day streak</b><span>${done?"You have practised today. Come back tomorrow to keep it going.":"Finish a test today to keep your streak alive."}</span>`
-    :`<b>Start your study streak</b><span>Finish a test every day and watch the number grow.</span>`;
-  el.innerHTML=`<section class="streak" aria-label="Study streak"><span class="streak-ic">${FLAME}</span><div class="streak-t">${t}</div><button class="btn" id="home-share" type="button">Share</button></section>`;
-  $("#home-share").onclick=()=>doShare("I am practising GST and LIB on OAU CBT"+(n>0?" and I am on a "+n+"-day streak":"")+". Try it: "+shareLink());
+  const n=streakNow();$("#home-streak").innerHTML=`<span class="chip" aria-label="Study streak">${FLAME}${n>0?n+"-day streak":"No streak yet"}</span>`;
 }
 
 /* ---------- notifications ---------- */
@@ -1242,12 +1306,37 @@ const safeUrl=u=>/^https?:\/\//i.test(String(u||""))?String(u):"";
 const notices=()=>(window.GST_NOTICES||[]).filter(n=>n&&n.id&&n.title);
 function unseenCount(){const seen=store.get("gst.seen",[]);return notices().filter(n=>!seen.includes(n.id)).length}
 function updateBell(){const c=unseenCount(),b=$("#bell-n");b.hidden=!c;b.textContent=c>9?"9+":String(c);$("#bell").classList.toggle("ring",c>0)}
+const NT_IC={
+  megaphone:'<path d="M3 10v4a1 1 0 0 0 1 1h2l5 4V5L6 9H4a1 1 0 0 0-1 1zm13.5 2a4 4 0 0 0-2-3.5v7a4 4 0 0 0 2-3.5zM14.5 4.2v2.1a6.5 6.5 0 0 1 0 11.4v2.1a8.5 8.5 0 0 0 0-15.6z"/>',
+  gift:'<path d="M20 7h-2.2A3 3 0 0 0 12 5.6 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3h18V8a1 1 0 0 0-1-1zM9 7a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm6 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2zM4 13v6a1 1 0 0 0 1 1h6v-7zm9 0v7h6a1 1 0 0 0 1-1v-6z"/>',
+  book:'<path d="M5 3h12a2 2 0 0 1 2 2v14a1 1 0 0 1-1 1H6a2 2 0 0 1-2-2V4a1 1 0 0 1 1-1zm1 14.5V19h11V5H6z"/>',
+  star:'<path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/>',
+  alert:'<path d="M12 3l10 18H2L12 3zm-1 7v5h2v-5h-2zm0 7v2h2v-2h-2z"/>',
+  tag:'<path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7zM7.5 8a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/>',
+  download:'<path d="M12 3a1 1 0 0 1 1 1v8.6l2.8-2.8 1.4 1.4-5.2 5.2-5.2-5.2 1.4-1.4 2.8 2.8V4a1 1 0 0 1 1-1zM5 19h14v2H5z"/>',
+  bell:'<path d="M12 22a2.4 2.4 0 0 0 2.4-2.4H9.6A2.4 2.4 0 0 0 12 22zm7-6.2V11a7 7 0 0 0-5.2-6.8V3.2a1.8 1.8 0 0 0-3.6 0v1A7 7 0 0 0 5 11v4.8L3.2 17.6V19h17.6v-1.4L19 15.8z"/>'
+};
+const ntIcon=(k,cls)=>`<span class="nt-ic${cls?" "+cls:""}" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">${NT_IC[k]||NT_IC.megaphone}</svg></span>`;
+function ntWhen(d){
+  const t=Date.parse(String(d||"").replace(/(\d+)\s+(\w{3})\w*\s+(\d{4})/,"$1 $2 $3 12:00"));
+  if(isNaN(t))return esc(d||"");
+  const n=new Date(),days=Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-new Date(new Date(t).getFullYear(),new Date(t).getMonth(),new Date(t).getDate()))/864e5);
+  if(days<=0)return"Today";if(days===1)return"Yesterday";if(days<7)return days+" days ago";return esc(d);
+}
+function ntCard(n,fresh,seenPremium){
+  const u=safeUrl(n.link),ad=n.type==="ad";
+  const act=(n.premium&&!isPremium())?(buyHref()?`<a class="btn primary" href="${esc(buyHref())}" target="_blank" rel="noopener">Get Premium</a>`:""):u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${esc(n.linkText||"Open")}</a>`:"";
+  return`<article class="nt${fresh?" new":""}">${ntIcon(n.icon||(ad?"tag":"megaphone"))}<div class="nt-body"><div class="nt-top"><span class="nt-tag${ad?" ad":""}">${ad?"Sponsored":"Update"}</span><time>${ntWhen(n.date)}</time></div><h3>${esc(n.title)}</h3>${n.text?`<p>${esc(n.text)}</p>`:""}${act}</div></article>`;
+}
 function openNotices(){
   const seen=store.get("gst.seen",[]),list=notices();
-  $("#nt-list").innerHTML=list.length?list.map(n=>{
-    const u=safeUrl(n.link),fresh=!seen.includes(n.id),ad=n.type==="ad";
-    return`<article class="nt${fresh?" new":""}"><div class="nt-top"><span class="nt-tag${ad?" ad":""}">${ad?"Sponsored":"Update"}</span><time>${esc(n.date||"")}</time></div><h3>${esc(n.title)}</h3>${n.text?`<p>${esc(n.text)}</p>`:""}${(n.premium&&!isPremium())?(buyHref()?`<a class="btn primary" href="${esc(buyHref())}" target="_blank" rel="noopener">Get Premium</a>`:""):u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${esc(n.linkText||"Open")}</a>`:""}</article>`}).join("")
-    :'<p class="note" style="padding:18px 0">No notifications yet.</p>';
+  const fresh=list.filter(n=>!seen.includes(n.id)),old=list.filter(n=>seen.includes(n.id));
+  const cnt=$("#nt-count");cnt.hidden=!fresh.length;cnt.textContent=fresh.length+" new";
+  let h="";
+  if(fresh.length)h+=`<div class="nt-sec">New</div>`+fresh.map(n=>ntCard(n,true)).join("");
+  if(old.length)h+=`<div class="nt-sec">${fresh.length?"Earlier":"All notifications"}</div>`+old.map(n=>ntCard(n,false)).join("");
+  if(!list.length)h=`<div class="nt-empty">${ntIcon("bell")}<b>You are all caught up</b><span>New updates from us will appear here.</span></div>`;
+  $("#nt-list").innerHTML=h;$("#nt-list").scrollTop=0;
   store.set("gst.seen",Array.from(new Set(seen.concat(list.map(n=>n.id)))).slice(-100));
   updateBell();
   if(!$("#dlg-notice").open)$("#dlg-notice").showModal();
@@ -1347,6 +1436,43 @@ function answerP(d){
 $("#p-exit").onclick=home;
 
 /* ---------- test ---------- */
+/* ---------- challenge a friend ---------- */
+const hsh=s=>{let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return(h>>>0).toString(36)};
+const qh=q=>hsh(q.q);
+const b64e=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+const b64d=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,"+").replace(/_/g,"/")))));
+const myKey=()=>hsh("k:"+(user?user.phone:""));
+const chalId=c=>hsh(c.k+"|"+c.s+"|"+c.h.join(""));
+const chalLink=r=>shareLink()+"#c="+b64e({c:r.code,h:r.items.map(x=>x.h),n:r.name.split(" ")[0],s:r.score,t:r.total,k:myKey()});
+const chalGet=()=>store.get("gst.chal",{list:[]});
+function readChal(){try{const m=/^#c=([\w-]+)$/.exec(location.hash);if(!m)return;const c=b64d(m[1]);
+  if(c&&typeof c.c==="string"&&Array.isArray(c.h)&&c.h.length>=3&&c.h.length<=40&&typeof c.s==="number"&&typeof c.t==="number"){store.set("gst.pending",c)}
+  history.replaceState(null,"",location.pathname+location.search)}catch(e){}}
+function recChal(ch,me,win){const d=chalGet(),id=chalId(ch);if(d.list.some(x=>x.id===id))return;d.list.push({id,n:String(ch.n||"A friend").slice(0,30),me,them:ch.s,t:ch.t,win,at:Date.now()});store.set("gst.chal",d)}
+function openChal(){
+  const c=store.get("gst.pending",null);if(!c||!user)return false;store.del("gst.pending");
+  const co=COURSES.find(x=>x.code===c.c&&!x.premium),idx=co?c.h.map(k=>co.questions.findIndex(q=>qh(q)===k)):[];
+  const own=c.k===myKey(),done=chalGet().list.some(x=>x.id===chalId(c));
+  const ok=!!co&&!idx.some(i=>i<0)&&!own&&!done&&!S;
+  $("#cx-h").textContent=ok?"You have been challenged":"Challenge";
+  $("#cx-t").textContent=!co||idx.some(i=>i<0)?"This challenge is no longer available. You can practise any course instead.":own?"This is your own challenge. Send the link to a friend instead.":done?"You have already taken this challenge.":S?"You have a test in progress. Finish it first, then open the link again.":String(c.n||"A friend")+" scored "+c.s+"/"+c.t+" in "+c.c+". Can you beat that score?";
+  $("#cx-go").hidden=!ok;$("#cx-no").textContent=ok?"Not now":"Close";
+  $("#cx-go").onclick=()=>{$("#dlg-chal").close();const now=Date.now(),items=idx.map(qi=>({qi,order:shuffle(co.questions[qi].options.map((_,i)=>i))}));
+    S={code:co.code,topic:"",items,ans:{},flag:{},pos:0,start:now,end:now+items.length*CFG.secondsPerQuestion*1000,chal:c};store.set("gst.session",S);openTest()};
+  $("#dlg-chal").showModal();return true}
+$("#cx-no").onclick=()=>$("#dlg-chal").close();
+function renderChalCard(){
+  const el=$("#home-chal");if(!el)return;const L=chalGet().list.slice(0,10),w=L.filter(x=>x.win).length,n=L.length;
+  const won=n>=10&&w>=8,over=n>=10&&w<8;
+  const title=won?"You earned the special reward":over?"Round complete":"Challenge a friend";
+  const sub=won?`You won ${w} of 10 challenges. Tap Claim reward to collect it.`:over?`You won ${w} of 10 and needed 8. Start a new round and try again.`:"Win at least 8 out of 10 challenges to earn a special reward.";
+  const cells=Array.from({length:10},(_,k)=>`<i class="${L[k]?(L[k].win?"w":"l"):""}"></i>`).join("");
+  const b=won?`<button class="btn primary" id="chal-claim" type="button">Claim reward</button>`:over?`<button class="btn" id="chal-new" type="button">New round</button>`:"";
+  el.innerHTML=`<section class="chcard" aria-label="Challenge a friend"><div class="ch-top"><span class="ch-ic">${CROWN}</span><div><b>${title}</b><span>${sub}</span></div></div><div class="ch-cells" role="img" aria-label="${w} won out of ${n} challenges taken">${cells}</div><div class="ch-meta"><span><b>${w}</b> won</span><span>${n} of 10 taken</span></div>${won||over?"":`<p class="ch-how">After any GST or LIB test, tap <b>Challenge a friend</b> and send your score on WhatsApp. Your friend takes the same questions and tries to beat you.</p>`}${b}</section>`;
+  if($("#chal-new"))$("#chal-new").onclick=()=>{store.set("gst.chal",{list:[]});renderChalCard()};
+  if($("#chal-claim"))$("#chal-claim").onclick=()=>{const num=String(CFG.premiumWhatsApp||"").replace(/\D/g,"");if(!num)return;
+    const lines=L.map((x,i)=>(i+1)+") "+x.n+": me "+x.me+", them "+x.them+(x.win?" (won)":x.me===x.them?" (tie)":" (lost)")).join("; ");
+    window.open("https://wa.me/"+num+"?text="+encodeURIComponent("Good day, I won the OAU CBT friend challenge. I won "+w+" of 10 challenges and I am claiming my special reward. Name: "+user.name+". Phone: "+user.phone+". Results: "+lines),"_blank","noopener")}}
 function begin(code,topic,count){
   const c=COURSES.find(x=>x.code===code);if(!c)return;
   const idx=c.questions.map((_,i)=>i).filter(i=>!topic||c.questions[i].topic===topic);
@@ -1422,9 +1548,9 @@ function finish(auto){
   const items=S.items.map((it,i)=>{
     const q=c.questions[it.qi],right=it.order.indexOf(q.answer),you=S.ans[i];
     if(you===right)score++;markMissed(S.code,q,you===right);
-    return{q:q.q,topic:q.topic||"",opts:it.order.map(oi=>q.options[oi]),right,you,explain:q.explain||""};
+    return{q:q.q,h:qh(q),topic:q.topic||"",opts:it.order.map(oi=>q.options[oi]),right,you,explain:q.explain||""};
   });
-  R={name:user.name,topic:S.topic||"",count:S.items.length,code:S.code,title:c.title,items,score,total:items.length,used,auto};
+  R={name:user.name,topic:S.topic||"",count:S.items.length,code:S.code,title:c.title,items,score,total:items.length,used,auto,canChal:!c.premium};if(S.chal){const ch=S.chal,win=score>ch.s;R.chal={n:ch.n,s:ch.s,win,tie:score===ch.s};recChal(ch,score,win)}
   const h=store.get("gst.history",[]);h.unshift({code:R.code,score,total:R.total,at:Date.now()});store.set("gst.history",h.slice(0,20));
   S=null;store.del("gst.session");filter="all";R.streak=bumpStreak();renderResult();show("result");
   afterComplete("result");
@@ -1437,13 +1563,14 @@ function renderResult(){
   $("#score").className="score"+(pass?"":" low");
   $("#score").innerHTML=`<div class="big" aria-label="${R.score} out of ${R.total}">${R.score}<small>/${R.total}</small></div>
     <div><h1 id="r-h">${pct}%. ${msg}</h1><p>${esc(R.name)}, ${esc(R.code)}. Finished in ${mins} min ${secs} sec${R.auto?" (time ran out)":""}. ${sub}</p>
-    <div class="row"><button class="btn primary" id="again" type="button">Try again</button><button class="btn" id="share" type="button">Share score</button><button class="btn" id="back" type="button">Back to courses</button></div>${R.streak?`<p class="streakline">${R.streak}-day study streak</p>`:""}</div>`;
+    <div class="row"><button class="btn primary" id="again" type="button">Try again</button><button class="btn" id="share" type="button">Share score</button>${R.canChal?`<button class="btn" id="chal-send" type="button">Challenge a friend</button>`:""}<button class="btn" id="back" type="button">Back to courses</button></div>${R.chal?`<p class="chalres"><b>${R.chal.win?"You won!":R.chal.tie?"It is a tie.":"You lost this one."}</b> You ${R.score}, ${esc(R.chal.n)} ${R.chal.s}.</p>`:""}${R.streak?`<p class="streakline">${R.streak}-day study streak</p>`:""}</div>`;
   {const m={};R.items.forEach(x=>{const t=x.topic||"General",o=m[t]||(m[t]={t,n:0,w:0});o.n++;if(x.you!==x.right)o.w++});
    const L=Object.values(m).filter(o=>o.w).sort((a,b)=>b.w/b.n-a.w/a.n||b.w-a.w).slice(0,3);
    if(!P){$("#focus").innerHTML=`<section class="fc"><h2>${CROWN} Revise these next</h2><p>Premium shows your weakest topics after every test, so you know exactly what to study.</p><button class="btn" id="fc-go" type="button">See Premium</button></section>`;$("#fc-go").onclick=()=>openPrem()}else
    $("#focus").innerHTML=L.length?`<section class="fc"><h2>Revise these next</h2><p>Your weakest areas in this attempt.</p><ul>${L.map(o=>`<li><span>${esc(o.t)}<small>${o.w} of ${o.n} missed</small></span><i><b style="width:${Math.round(o.w/o.n*100)}%"></b></i></li>`).join("")}</ul></section>`:`<section class="fc"><h2>Nothing to revise</h2><p>You got every question right. Try another course or a new topic to keep sharp.</p></section>`}
   if(P&&pct>=70&&!R.cf){R.cf=1;confetti()}
   {const bg=$("#score .big");if(bg&&bg.firstChild&&R.score>0)countTo(bg.firstChild,R.score,900)}
+  if($("#chal-send"))$("#chal-send").onclick=()=>doShare("I scored "+R.score+"/"+R.total+" in "+R.code+" on OAU CBT. Beat my score if you can: "+chalLink(R));
   $("#share").onclick=()=>doShare("I scored "+R.score+"/"+R.total+" ("+pct+"%) in "+R.code+" on OAU CBT. Try it yourself: "+shareLink());
   $("#again").onclick=()=>{const c=COURSES.find(x=>x.code===R.code);if(c)ready("exam",c,R.topic,R.count,()=>begin(R.code,R.topic,R.count));else home()};$("#back").onclick=home;
   $$("#tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===filter));
@@ -1463,15 +1590,37 @@ const pcache=store.get("gst.prem.data",null);if(pcache&&store.get("gst.premium",
 const lcache=store.get("gst.lib.data",null);if(lcache&&store.get("gst.premium",null))applyLibrary(lcache);
 if(user&&!(user.faculty&&user.department)){$("#in-name").value=user.name||"";$("#in-phone").value=user.phone||"";user=null}
 let dip=null;
-window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();dip=e;$("#install").hidden=false});
-window.addEventListener("appinstalled",()=>{$("#install").hidden=true});
-$("#install").onclick=async()=>{if(!dip)return;dip.prompt();try{await dip.userChoice}catch(e){}dip=null;$("#install").hidden=true};
+const isStandalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+function syncInstall(){$("#install").hidden=isStandalone()}
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();dip=e});
+window.addEventListener("appinstalled",()=>{dip=null;syncInstall()});
+function showDownloadHelp(){
+  $("#dl-p").textContent=isIOS()?"Add OAU CBT to your Home Screen from Safari.":"Add OAU CBT to your phone from your browser.";
+  $("#dl-steps").innerHTML=isIOS()
+    ?"<li>Open this site in Safari.</li><li>Tap the Share button.</li><li>Choose Add to Home Screen, then tap Add.</li>"
+    :"<li>Tap the three dots in your browser, usually at the top right.</li><li>Choose Install app or Add to Home screen.</li><li>Tap Install.</li>";
+  $("#dl-note").textContent=isPremium()?"Premium is active, so the app also works offline once it has opened online at least once.":"Offline use is for Premium students. Free students need internet to use the app.";
+  $("#dlg-dl").showModal();
+}
+$("#install").onclick=async()=>{
+  $("#dlg-menu").close();
+  if(dip){dip.prompt();try{await dip.userChoice}catch(e){}dip=null;return}
+  showDownloadHelp();
+};
+$("#dl-ok").onclick=()=>$("#dlg-dl").close();
+$("#dlg-dl").addEventListener("click",e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
+syncInstall();
+/* offline is for Premium only: tell the service worker whether this phone is Premium */
+function syncOffline(){try{if(!window.caches)return;const k=new URL("premium-flag",location.href).href;caches.open("gst-flag").then(c=>isPremium()?c.put(k,new Response("1")):c.delete(k)).catch(()=>{})}catch(e){}}
+syncOffline();
 function themeUi(){const P=isPremium();if(!P)document.documentElement.removeAttribute("data-theme");$("#mn-theme").hidden=!P;const d=document.documentElement.getAttribute("data-theme")==="dark";$("#mn-theme").textContent=d?"Switch to light mode":"Switch to dark mode";const m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?"#00122B":"#001F47"}
 $("#mn-theme").onclick=()=>{const d=document.documentElement.getAttribute("data-theme")==="dark";if(d)document.documentElement.removeAttribute("data-theme");else document.documentElement.setAttribute("data-theme","dark");try{localStorage.setItem("gst.theme",d?"light":"dark")}catch(e){}themeUi()};
 themeUi();$("#menu-btn").addEventListener("click",themeUi);
 if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register("sw.js").catch(()=>{});
-if(user){home();gate(()=>{})}else show("auth");
-loadPremium().then(()=>{if(user&&!$("#v-home").hidden&&!document.querySelector("dialog[open]"))home()});
+readChal();addEventListener("hashchange",()=>{readChal();if(user){renderChalCard();openChal()}});
+if(user){home();gate(()=>{openChal()})}else show("auth");
+loadPremium().then(()=>{syncOffline();if(user&&!$("#v-home").hidden&&!document.querySelector("dialog[open]"))home()});
 })();
 </script>
 <script>
