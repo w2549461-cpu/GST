@@ -68,3 +68,7 @@ PENDING TASKS (the owner asked for these)
 - Three-dot menu (and Profile tab) now has "Download app" for everyone. It uses the browser install prompt, or shows short steps on iPhone and other browsers.
 - Offline use is Premium only: the page saves a flag in the "gst-flag" cache and sw.js checks it. Free phones always load from the network and see an "You are offline" page without internet. Logging out clears the flag. Service worker cache name is gst-cbt-v40.
 - notices.js: new notice "Download the OAU CBT app" (id 2026-12-16-b).
+
+## Version 41
+- Challenge a friend links are now short: #d=gst111.4.10.Ada.KEY.<4 characters per question>. About 66 characters after the site address, down from about 209. Old long links (#c=...) still work. If a short ID would clash with another question in the course, the site falls back to the old long link automatically.
+- How it works: only the person who ACCEPTS a challenge and scores higher than the sender gets a win. Wins are saved on that person's phone (10 challenges per round, 8 wins to claim). The sender gets no win from sending.

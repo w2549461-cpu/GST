@@ -1026,7 +1026,7 @@ function renderProfile(){
     ${url?`<a class="pf-row" id="pf-chan" href="${esc(url)}" target="_blank" rel="noopener"><span>Official GST and LIB channel</span><small>Open</small></a>`:""}
     <button class="pf-row" id="pf-share" type="button"><span>Share this site</span><small>Invite friends</small></button>
     ${isStandalone()?"":`<button class="pf-row" id="pf-install" type="button"><span>Download app</span><small>Add to home screen</small></button>`}
-    <button class="pf-row danger" id="pf-out" type="button"><span>Log out</span></button></div><p class="note" style="text-align:center;margin-top:18px">App version 40</p>`;
+    <button class="pf-row danger" id="pf-out" type="button"><span>Log out</span></button></div><p class="note" style="text-align:center;margin-top:18px">App version 41</p>`;
   $("#pf-notice").onclick=()=>{openNotices();setTimeout(renderProfile,0)};
   if(url)$("#pf-chan").onclick=()=>store.set("gst.chanJoin",true);
   $("#pf-share").onclick=()=>doShare("Practise GST and LIB with OAU CBT: "+shareLink());
@@ -1443,15 +1443,33 @@ const b64e=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/
 const b64d=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,"+").replace(/_/g,"/")))));
 const myKey=()=>hsh("k:"+(user?user.phone:""));
 const chalId=c=>hsh(c.k+"|"+c.s+"|"+c.h.join(""));
-const chalLink=r=>shareLink()+"#c="+b64e({c:r.code,h:r.items.map(x=>x.h),n:r.name.split(" ")[0],s:r.score,t:r.total,k:myKey()});
+const h4=q=>{const n=parseInt(hsh(q.q),36)%1679616;return n.toString(36).padStart(4,"0")};
+const ccode=c=>String(c).toLowerCase().replace(/\s+/g,"");
+function chalLink(r){
+  const co=COURSES.find(x=>x.code===r.code),first=r.name.split(" ")[0];
+  if(co){
+    const all=co.questions.map(h4),pick=r.items.map(x=>x.h4||"");
+    const ok=r.items.every(x=>x.h4&&all.filter(a=>a===x.h4).length===1);
+    if(ok){
+      const nm=encodeURIComponent(first.replace(/[^\w\u00C0-\u024F]/g,"")||"A friend");
+      return shareLink()+"#d="+[ccode(r.code),r.score,r.total,nm,myKey(),pick.join("")].join(".");
+    }
+  }
+  return shareLink()+"#c="+b64e({c:r.code,h:r.items.map(x=>x.h),n:first,s:r.score,t:r.total,k:myKey()});
+}
 const chalGet=()=>store.get("gst.chal",{list:[]});
-function readChal(){try{const m=/^#c=([\w-]+)$/.exec(location.hash);if(!m)return;const c=b64d(m[1]);
+function readShort(h){
+  const m=/^#d=([\w.%-]+)$/.exec(h);if(!m)return null;const p=m[1].split(".");if(p.length!==6)return null;
+  const co=COURSES.find(x=>!x.premium&&ccode(x.code)===p[0]);if(!co||p[5].length%4)return null;
+  const hs=p[5].match(/.{4}/g)||[];let nm="A friend";try{nm=decodeURIComponent(p[3])||nm}catch(e){}
+  return{c:co.code,h:hs,n:nm,s:+p[1],t:+p[2],k:p[4]}}
+function readChal(){try{const m=/^#c=([\w-]+)$/.exec(location.hash);const sc=readShort(location.hash);if(!m&&!sc)return;const c=sc||b64d(m[1]);
   if(c&&typeof c.c==="string"&&Array.isArray(c.h)&&c.h.length>=3&&c.h.length<=40&&typeof c.s==="number"&&typeof c.t==="number"){store.set("gst.pending",c)}
   history.replaceState(null,"",location.pathname+location.search)}catch(e){}}
 function recChal(ch,me,win){const d=chalGet(),id=chalId(ch);if(d.list.some(x=>x.id===id))return;d.list.push({id,n:String(ch.n||"A friend").slice(0,30),me,them:ch.s,t:ch.t,win,at:Date.now()});store.set("gst.chal",d)}
 function openChal(){
   const c=store.get("gst.pending",null);if(!c||!user)return false;store.del("gst.pending");
-  const co=COURSES.find(x=>x.code===c.c&&!x.premium),idx=co?c.h.map(k=>co.questions.findIndex(q=>qh(q)===k)):[];
+  const co=COURSES.find(x=>x.code===c.c&&!x.premium),idx=co?c.h.map(k=>co.questions.findIndex(q=>(k.length===4&&h4(q)===k)||qh(q)===k)):[];
   const own=c.k===myKey(),done=chalGet().list.some(x=>x.id===chalId(c));
   const ok=!!co&&!idx.some(i=>i<0)&&!own&&!done&&!S;
   $("#cx-h").textContent=ok?"You have been challenged":"Challenge";
@@ -1548,7 +1566,7 @@ function finish(auto){
   const items=S.items.map((it,i)=>{
     const q=c.questions[it.qi],right=it.order.indexOf(q.answer),you=S.ans[i];
     if(you===right)score++;markMissed(S.code,q,you===right);
-    return{q:q.q,h:qh(q),topic:q.topic||"",opts:it.order.map(oi=>q.options[oi]),right,you,explain:q.explain||""};
+    return{q:q.q,h:qh(q),h4:h4(q),topic:q.topic||"",opts:it.order.map(oi=>q.options[oi]),right,you,explain:q.explain||""};
   });
   R={name:user.name,topic:S.topic||"",count:S.items.length,code:S.code,title:c.title,items,score,total:items.length,used,auto,canChal:!c.premium};if(S.chal){const ch=S.chal,win=score>ch.s;R.chal={n:ch.n,s:ch.s,win,tie:score===ch.s};recChal(ch,score,win)}
   const h=store.get("gst.history",[]);h.unshift({code:R.code,score,total:R.total,at:Date.now()});store.set("gst.history",h.slice(0,20));
