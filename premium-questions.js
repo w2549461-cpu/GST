@@ -1585,6 +1585,531 @@ window.GST_PREMIUM = {
       options: ["silence", "understanding", "confusion", "isolation"],
       answer: 1,
       explain: "Clear communication helps people understand each other and reach shared goals."
+    },
+    {
+      q: "In Received Pronunciation (Standard British English), how many total speech sounds (phonemes) are there?",
+      topic: "Pronunciation",
+      options: ["44 (20 vowels and 24 consonants)", "48 (24 vowels and 24 consonants)", "36 (12 vowels and 24 consonants)", "26 (5 vowels and 21 consonants)"],
+      answer: 0,
+      explain: "RP has 44 phonemes: 20 vowels and 24 consonants."
+    },
+    {
+      q: "The 20 English vowel sounds are subdivided into:",
+      topic: "Pronunciation",
+      options: ["12 monophthongs and 8 diphthongs", "14 monophthongs and 6 diphthongs", "8 monophthongs and 12 diphthongs", "10 monophthongs and 10 diphthongs"],
+      answer: 0,
+      explain: "English has 12 monophthongs (pure vowels) and 8 diphthongs (gliding vowels)."
+    },
+    {
+      q: "Which of the following words contains the long vowel sound /i:/?",
+      topic: "Pronunciation",
+      options: ["Sit", "Pin", "Ship", "Sheep"],
+      answer: 3,
+      explain: "\"Sheep\" has the long /i:/ sound. Sit, pin and ship have the short /ɪ/."
+    },
+    {
+      q: "Choose the word that has the same vowel sound as the \"ea\" in \"bead\" (/i:/):",
+      topic: "Pronunciation",
+      options: ["Dead", "Key", "Bread", "Head"],
+      answer: 1,
+      explain: "\"Key\" is pronounced /ki:/. Dead, bread and head have /e/."
+    },
+    {
+      q: "Which of the following words contains the diphthong /aɪ/?",
+      topic: "Pronunciation",
+      options: ["Bay", "Cow", "Buy", "Boy"],
+      answer: 2,
+      explain: "\"Buy\" has /aɪ/. Bay has /eɪ/, cow has /aʊ/ and boy has /ɔɪ/."
+    },
+    {
+      q: "Which word begins with the voiceless dental fricative /θ/?",
+      topic: "Pronunciation",
+      options: ["They", "Think", "That", "This"],
+      answer: 1,
+      explain: "\"Think\" starts with voiceless /θ/. They, that and this start with voiced /ð/."
+    },
+    {
+      q: "Identify the word that contains the voiced palato-alveolar fricative /ʒ/:",
+      topic: "Pronunciation",
+      options: ["Sugar", "Church", "Nation", "Vision"],
+      answer: 3,
+      explain: "\"Vision\" has /ʒ/. Sugar and nation have /ʃ/, and church has /tʃ/."
+    },
+    {
+      q: "Which of the following sets consists exclusively of voiceless consonant sounds?",
+      topic: "Pronunciation",
+      options: ["/p, t, k, f/", "/b, d, g, v/", "/z, v, d, g/", "/m, n, l, r/"],
+      answer: 0,
+      explain: "/p, t, k, f/ are all voiceless. The other sets contain voiced sounds."
+    },
+    {
+      q: "Which word contains a silent \"p\" when pronounced correctly?",
+      topic: "Pronunciation",
+      options: ["Paper", "Apple", "Captain", "Psychology"],
+      answer: 3,
+      explain: "In \"psychology\" the p is silent, so it starts with /s/."
+    },
+    {
+      q: "Identify the word in which the letter \"b\" is silent:",
+      topic: "Pronunciation",
+      options: ["Number", "About", "Habit", "Debt"],
+      answer: 3,
+      explain: "In \"debt\" the b is silent, pronounced /det/."
+    },
+    {
+      q: "Which option shows the correct primary word stress (marked with ˈ before the stressed syllable) for the noun versus the verb form of \"record\"?",
+      topic: "Pronunciation",
+      options: ["Noun: ˈre-cord / Verb: ˈre-cord", "Noun: ˈre-cord / Verb: re-ˈcord", "Noun: re-ˈcord / Verb: ˈre-cord", "Noun: re-ˈcord / Verb: re-ˈcord"],
+      answer: 1,
+      explain: "Two-syllable words that are both noun and verb often stress the first syllable as a noun (ˈrecord) and the second as a verb (reˈcord)."
+    },
+    {
+      q: "Choose the option with the correct primary stress (marked with ˈ before the stressed syllable) for the word \"education\":",
+      topic: "Pronunciation",
+      options: ["ˈe-du-ca-tion", "e-du-ca-ˈtion", "e-du-ˈca-tion", "e-ˈdu-ca-tion"],
+      answer: 2,
+      explain: "Words ending in -tion are stressed on the syllable before the ending: e-du-ˈca-tion."
+    },
+    {
+      q: "Choose the option with the correct primary stress (marked with ˈ before the stressed syllable) for the word \"democracy\":",
+      topic: "Pronunciation",
+      options: ["de-mo-cra-ˈcy", "de-mo-ˈcra-cy", "de-ˈmo-cra-cy", "ˈde-mo-cra-cy"],
+      answer: 2,
+      explain: "Words ending in -cy are stressed on the third syllable from the end: de-ˈmo-cra-cy."
+    },
+    {
+      q: "Which of the following groups belongs entirely to the open (lexical/content) word classes?",
+      topic: "Word Classes",
+      options: ["Verbs, Prepositions, Interjections, Adverbs", "Nouns, Pronouns, Adjectives, Articles", "Nouns, Verbs, Adjectives, Adverbs", "Pronouns, Prepositions, Conjunctions, Determiners"],
+      answer: 2,
+      explain: "The open classes, which accept new words, are nouns, verbs, adjectives and adverbs."
+    },
+    {
+      q: "What type of noun is the word \"committee\" in \"The committee meets every Monday\"?",
+      topic: "Word Classes",
+      options: ["Collective noun", "Abstract noun", "Proper noun", "Uncountable noun"],
+      answer: 0,
+      explain: "A committee is a group of people, so it is a collective noun."
+    },
+    {
+      q: "In the sentence \"The students prepared themselves for the examination\", the word \"themselves\" is a:",
+      topic: "Word Classes",
+      options: ["Indefinite pronoun", "Relative pronoun", "Demonstrative pronoun", "Reflexive pronoun"],
+      answer: 3,
+      explain: "\"Themselves\" refers back to the subject \"the students\", so it is a reflexive pronoun."
+    },
+    {
+      q: "Identify the word class of the word \"fast\" in the sentence \"He ran fast to catch the shuttle bus.\"",
+      topic: "Word Classes",
+      options: ["Verb", "Noun", "Adverb", "Adjective"],
+      answer: 2,
+      explain: "Here \"fast\" tells how he ran, so it is an adverb."
+    },
+    {
+      q: "Which of the following sentences contains an intransitive verb?",
+      topic: "Word Classes",
+      options: ["The baby slept peacefully.", "The lecturer marked the scripts.", "She bought a textbook yesterday.", "They built a new laboratory."],
+      answer: 0,
+      explain: "\"Slept\" takes no object. Marked, bought and built each take an object."
+    },
+    {
+      q: "Which option correctly shows the standard English order of adjectives before a noun?",
+      topic: "Word Classes",
+      options: ["A wooden small brown old box", "A small old brown wooden box", "A brown old wooden small box", "An old wooden small brown box"],
+      answer: 1,
+      explain: "The usual order is size, age, colour, material: a small old brown wooden box."
+    },
+    {
+      q: "Which conjunction pair is an example of correlative conjunctions?",
+      topic: "Word Classes",
+      options: ["Neither ... nor", "And ... but", "However ... therefore", "Because ... although"],
+      answer: 0,
+      explain: "Correlative conjunctions work in pairs, such as neither ... nor."
+    },
+    {
+      q: "What is the headword of the noun phrase \"the three brilliant biochemistry students from Ile-Ife\"?",
+      topic: "Phrases and Groups",
+      options: ["students", "Ile-Ife", "biochemistry", "brilliant"],
+      answer: 0,
+      explain: "The headword is the main noun the other words describe. Here it is \"students\"."
+    },
+    {
+      q: "Identify the grammatical type of the phrase in quotation marks: \"Running every morning\" improves cardiovascular health.",
+      topic: "Phrases and Groups",
+      options: ["Adjectival phrase", "Gerund phrase", "Infinitive phrase", "Prepositional phrase"],
+      answer: 1,
+      explain: "\"Running every morning\" is built on the -ing noun \"running\", so it is a gerund phrase."
+    },
+    {
+      q: "In the sentence \"The girl decided 'to study medicine' at OAU\", the quoted phrase is an:",
+      topic: "Phrases and Groups",
+      options: ["Prepositional phrase", "Adverbial phrase", "Appositive phrase", "Infinitive phrase"],
+      answer: 3,
+      explain: "\"To study medicine\" begins with \"to\" plus a base verb, so it is an infinitive phrase."
+    },
+    {
+      q: "Identify the function of the prepositional phrase in quotation marks: The lecture note \"on the wooden table\" belongs to Tunde.",
+      topic: "Phrases and Groups",
+      options: ["Functions as the direct object", "Modifies the verb \"belongs\"", "Functions as an adjectival phrase modifying \"note\"", "Functions as the subject of the sentence"],
+      answer: 2,
+      explain: "\"On the wooden table\" describes which note, so it works as an adjectival phrase."
+    },
+    {
+      q: "Which of the following sentences contains a non-finite verb form?",
+      topic: "Phrases and Groups",
+      options: ["We studied together.", "They arrived early.", "She writes clearly.", "Swimming is good exercise."],
+      answer: 3,
+      explain: "\"Swimming\" is an -ing form with no tense or subject agreement, so it is non-finite."
+    },
+    {
+      q: "Convert to indirect (reported) speech: Chidi said, \"I am revising my notes now.\"",
+      topic: "Reporting",
+      options: ["Chidi said that he was revising his notes then.", "Chidi said that he is revising his notes now.", "Chidi said that I was revising my notes then.", "Chidi said that he revised his notes yesterday."],
+      answer: 0,
+      explain: "In reported speech \"I\" becomes \"he\", the tense moves back (am to was) and \"now\" becomes \"then\"."
+    },
+    {
+      q: "Convert to indirect speech: She asked me, \"Where do you live?\"",
+      topic: "Reporting",
+      options: ["She asked me where do I live.", "She asked me where I lived.", "She asked me where I live.", "She asked me where did I live."],
+      answer: 1,
+      explain: "Reported questions use statement word order and the tense moves back: where I lived."
+    },
+    {
+      q: "Convert to indirect speech: The invigilator told us, \"Stop writing immediately.\"",
+      topic: "Reporting",
+      options: ["The invigilator told us to stop writing immediately.", "The invigilator told us stopped writing immediately.", "The invigilator asked us stopping writing immediately.", "The invigilator told us that stop writing immediately."],
+      answer: 0,
+      explain: "A command is reported with \"told + person + to + verb\"."
+    },
+    {
+      q: "Convert to indirect speech: He said, \"The sun rises in the east.\"",
+      topic: "Reporting",
+      options: ["He said that the sun had risen in the east.", "He said that the sun rose in the east.", "He said that the sun was rising in the east.", "He said that the sun rises in the east."],
+      answer: 3,
+      explain: "A universal truth stays in the present tense when reported."
+    },
+    {
+      q: "Convert to passive voice: \"The senate approved the new academic calendar.\"",
+      topic: "Passive Voice",
+      options: ["The new academic calendar is approved by the senate.", "The new academic calendar was approved by the senate.", "The new academic calendar has been approved by the senate.", "The new academic calendar had approved by the senate."],
+      answer: 1,
+      explain: "The active verb is simple past, so the passive is \"was approved\"."
+    },
+    {
+      q: "Which of the following active sentences CANNOT be converted into the passive voice?",
+      topic: "Passive Voice",
+      options: ["The clerk typed the memo.", "The lecturer laughed loudly.", "The porter locked the gate.", "The students answered the questions."],
+      answer: 1,
+      explain: "Only sentences with an object can be made passive. \"Laughed\" is intransitive and has no object."
+    },
+    {
+      q: "Convert to active voice: \"The laboratory equipment is being inspected by the technicians.\"",
+      topic: "Passive Voice",
+      options: ["The technicians are inspecting the laboratory equipment.", "The technicians inspected the laboratory equipment.", "The technicians have inspected the laboratory equipment.", "The technicians inspect the laboratory equipment."],
+      answer: 0,
+      explain: "\"Is being inspected\" is present continuous passive, so the active form is \"are inspecting\"."
+    },
+    {
+      q: "Identify the tense and aspect of the verb phrase in: \"By next Friday, she will have completed the assignment.\"",
+      topic: "Tense",
+      options: ["Future continuous", "Future perfect", "Simple future", "Present perfect"],
+      answer: 1,
+      explain: "\"Will have + past participle\" is the future perfect."
+    },
+    {
+      q: "Choose the correct verb form: \"Neither the lecturer nor the students ___ present at the venue.\"",
+      topic: "Concord",
+      options: ["is", "were", "was", "has been"],
+      answer: 1,
+      explain: "With neither ... nor, the verb agrees with the nearer subject, \"students\", so it is plural: were."
+    },
+    {
+      q: "Choose the correct verb form: \"The Vice-Chancellor, as well as the Deans, ___ attending the conference.\"",
+      topic: "Concord",
+      options: ["were", "is", "are", "have been"],
+      answer: 1,
+      explain: "\"As well as\" does not make the subject plural. The subject is \"The Vice-Chancellor\", so the verb is singular: is."
+    },
+    {
+      q: "Choose the correct verb form: \"Each of the newly admitted students ___ expected to register online.\"",
+      topic: "Concord",
+      options: ["are", "have", "is", "were"],
+      answer: 2,
+      explain: "\"Each\" is singular, so it takes \"is\"."
+    },
+    {
+      q: "Choose the correct verb form: \"Mathematics ___ my favourite subject in secondary school.\"",
+      topic: "Concord",
+      options: ["have been", "are", "was", "were"],
+      answer: 2,
+      explain: "\"Mathematics\" is singular despite the -s, and the sentence is about the past, so: was."
+    },
+    {
+      q: "Which sentence demonstrates proper tense consistency?",
+      topic: "Tense",
+      options: ["When we arrive at the hall, the test had already started.", "When we arrived at the hall, the test already starts.", "When we had arrived at the hall, the test was starting tomorrow.", "When we arrived at the hall, the test had already started."],
+      answer: 3,
+      explain: "Simple past for the later event (arrived) and past perfect for the earlier one (had started) is consistent."
+    },
+    {
+      q: "Identify the tense and aspect of: \"They have been waiting at the library since morning.\"",
+      topic: "Tense",
+      options: ["Present perfect simple", "Past perfect continuous", "Present continuous", "Present perfect continuous"],
+      answer: 3,
+      explain: "\"Have been + -ing\" is the present perfect continuous."
+    },
+    {
+      q: "In linguistics, \"register\" refers to:",
+      topic: "English Registers",
+      options: ["A variety of language used for a particular purpose, profession, or social setting.", "A record book for signing attendance.", "Incorrect grammar used in informal emails.", "The accent of a non-native speaker."],
+      answer: 0,
+      explain: "A register is the type of language suited to a purpose, profession or setting."
+    },
+    {
+      q: "Which of the following words belongs strictly to the register of law?",
+      topic: "English Registers",
+      options: ["Plaintiff", "Ledger", "Photosynthesis", "Diagnosis"],
+      answer: 0,
+      explain: "\"Plaintiff\" is the person who brings a case to court, so it is legal language."
+    },
+    {
+      q: "Words such as \"prognosis\", \"biopsy\", \"dosage\", and \"triage\" are associated with which register?",
+      topic: "English Registers",
+      options: ["Agricultural register", "Medical register", "Banking register", "Sports register"],
+      answer: 1,
+      explain: "These are all medical terms."
+    },
+    {
+      q: "Which of the following terms is LEAST likely to appear in a banking and finance register?",
+      topic: "English Registers",
+      options: ["Liquidity", "Stethoscope", "Collateral", "Overdraft"],
+      answer: 1,
+      explain: "A stethoscope is a medical instrument. Liquidity, collateral and overdraft are banking terms."
+    },
+    {
+      q: "In register analysis, the dimension that reflects the social relationship between speaker/writer and audience (e.g., formal vs. informal) is called:",
+      topic: "English Registers",
+      options: ["Tenor", "Field", "Dialect", "Mode"],
+      answer: 0,
+      explain: "Tenor is the relationship between the people communicating. Field is the subject and mode is the medium."
+    },
+    {
+      q: "What is the function of the \"topic sentence\" in a well-developed academic paragraph?",
+      topic: "The Paragraph",
+      options: ["It summarizes the entire book in one line.", "It lists all the references at the end of the essay.", "It replaces the need for supporting details.", "It states the central or controlling idea of the paragraph."],
+      answer: 3,
+      explain: "The topic sentence states the main idea that the rest of the paragraph develops."
+    },
+    {
+      q: "A paragraph is said to possess \"unity\" when:",
+      topic: "The Paragraph",
+      options: ["It is written strictly in the passive voice.", "Every sentence has the exact same number of words.", "It contains at least ten transitional words.", "All supporting sentences directly relate to and develop one single main idea."],
+      answer: 3,
+      explain: "Unity means every sentence supports one main idea."
+    },
+    {
+      q: "Which method of paragraph development arranges events strictly in the sequence in which they happened over time?",
+      topic: "The Paragraph",
+      options: ["Classification", "Exemplification", "Chronological order", "Spatial order"],
+      answer: 2,
+      explain: "Chronological order presents events in the order they happened."
+    },
+    {
+      q: "A paragraph explaining the reasons for examination malpractice and its resulting penalties uses which pattern of development?",
+      topic: "The Paragraph",
+      options: ["Spatial order", "Chronological order", "Definition", "Cause and effect"],
+      answer: 3,
+      explain: "Giving reasons and results is the cause and effect pattern."
+    },
+    {
+      q: "Arranging a paragraph's details according to physical location or direction (e.g., left to right, top to bottom) is called:",
+      topic: "The Paragraph",
+      options: ["Order of importance", "Comparison order", "Narrative order", "Spatial order"],
+      answer: 3,
+      explain: "Spatial order organises details by position or direction."
+    },
+    {
+      q: "A paragraph that highlights similarities and differences between online lectures and physical lectures uses:",
+      topic: "The Paragraph",
+      options: ["Illustration", "Classification", "Comparison and contrast", "Process analysis"],
+      answer: 2,
+      explain: "Showing similarities and differences is comparison and contrast."
+    },
+    {
+      q: "Which quality ensures that a paragraph contains sufficient details, examples, and explanations to fully develop its central claim?",
+      topic: "The Paragraph",
+      options: ["Conciseness", "Brevity", "Completeness", "Alliteration"],
+      answer: 2,
+      explain: "Completeness means the paragraph gives enough detail to fully develop its main idea."
+    },
+    {
+      q: "What is the primary difference between cohesion and coherence in writing?",
+      topic: "Cohesion",
+      options: ["Cohesion and coherence are completely identical terms.", "Cohesion applies only to speech; coherence applies only to letters.", "Cohesion involves explicit grammatical and lexical links; coherence involves logical flow and overall sense of ideas.", "Cohesion means using big words; coherence means avoiding punctuation."],
+      answer: 2,
+      explain: "Cohesion is the visible linking of words and sentences. Coherence is the logical sense of the whole text."
+    },
+    {
+      q: "In \"Bola misplaced her textbook. She searched everywhere for it.\", the pronouns \"her\", \"She\", and \"it\" illustrate:",
+      topic: "Cohesion",
+      options: ["Anaphoric reference", "Cataphoric reference", "Exophoric reference", "Homophoric reference"],
+      answer: 0,
+      explain: "Each pronoun points back to something already mentioned, which is anaphoric reference."
+    },
+    {
+      q: "In \"Before he left the hostel, Kunle locked the door.\", the pronoun \"he\" referring forward to \"Kunle\" is an example of:",
+      topic: "Cohesion",
+      options: ["Exophoric reference", "Cataphoric reference", "Anaphoric reference", "Lexical substitution"],
+      answer: 1,
+      explain: "\"He\" points forward to a name that comes later, which is cataphoric reference."
+    },
+    {
+      q: "Identify the relationship signaled by \"nevertheless\" in: \"The paper was challenging; nevertheless, she scored an A.\"",
+      topic: "Cohesion",
+      options: ["Temporal", "Additive", "Adversative", "Causal"],
+      answer: 2,
+      explain: "\"Nevertheless\" shows contrast, which is an adversative relationship."
+    },
+    {
+      q: "Which cohesive device is shown by omitting an understood word in: \"Ada bought two novels, and Tobi bought three [novels].\"?",
+      topic: "Cohesion",
+      options: ["Repetition", "Substitution", "Ellipsis", "Antonymy"],
+      answer: 2,
+      explain: "Leaving out a word the reader can supply is ellipsis."
+    },
+    {
+      q: "Replacing a previously mentioned noun phrase with \"one\" or \"do so\", as in \"I lost my black pen, so I bought a blue one\", illustrates:",
+      topic: "Cohesion",
+      options: ["Substitution", "Anaphora", "Ellipsis", "Hyponymy"],
+      answer: 0,
+      explain: "Replacing a phrase with a word such as \"one\" is substitution."
+    },
+    {
+      q: "Transition words such as \"furthermore\", \"moreover\", and \"in addition\" perform which cohesive function?",
+      topic: "Cohesion",
+      options: ["Additive", "Adversative", "Causal", "Temporal"],
+      answer: 0,
+      explain: "These words add more information, so they are additive."
+    },
+    {
+      q: "\"Consequently\", \"therefore\", and \"as a result\" are examples of which type of transitional markers?",
+      topic: "Cohesion",
+      options: ["Adversative", "Additive", "Causal", "Spatial"],
+      answer: 2,
+      explain: "They show a result or consequence, so they are causal."
+    },
+    {
+      q: "Which of the following is the most gender-inclusive replacement for the word \"chairman\"?",
+      topic: "Language and Gender",
+      options: ["Lord chair", "Headman", "Chairmanly", "Chairperson"],
+      answer: 3,
+      explain: "\"Chairperson\" does not assume the person's gender."
+    },
+    {
+      q: "Which sentence avoids sexist or gender-biased language?",
+      topic: "Language and Gender",
+      options: ["Doctors must listen carefully to their patients.", "A policeman should always defend his community.", "Every doctor must listen carefully to his patients.", "Each businessman must guard his capital."],
+      answer: 0,
+      explain: "It uses a plural subject and \"their\", so no gender is assumed."
+    },
+    {
+      q: "Which request best demonstrates politeness and appropriateness when emailing a university lecturer?",
+      topic: "Varieties of English",
+      options: ["I demand to know the submission date immediately.", "Could you please clarify the submission deadline for the GST 111 essay?", "Send me the deadline right now.", "You haven't told us when the essay is due."],
+      answer: 1,
+      explain: "A polite question with \"could you please\" suits a formal request to a lecturer."
+    },
+    {
+      q: "Replacing a blunt expression like \"he died\" with a milder phrase like \"he passed away\" is known as:",
+      topic: "Meaning in English",
+      options: ["Hyperbole", "Metaphor", "Oxymoron", "Euphemism"],
+      answer: 3,
+      explain: "A euphemism is a softer expression used in place of a blunt or unpleasant one."
+    },
+    {
+      q: "Which of the following best describes the required tone of a formal academic or administrative report?",
+      topic: "The Writing Skill",
+      options: ["Objective, impersonal, and factual", "Emotional, chatty, and humorous", "Sarcastic and argumentative", "Slangy, biased, and speculative"],
+      answer: 0,
+      explain: "Formal reports are objective, impersonal and based on facts."
+    },
+    {
+      q: "The section of a formal investigative report specifying the assignment, scope, and purpose given to a committee is the:",
+      topic: "The Writing Skill",
+      options: ["Appendix", "Terms of reference", "Recommendations", "Salutation"],
+      answer: 1,
+      explain: "The terms of reference state the task, scope and purpose given to the committee."
+    },
+    {
+      q: "Which part of a formal report explains how data, surveys, or interviews were collected?",
+      topic: "The Writing Skill",
+      options: ["Terms of reference", "Methodology", "Title page", "Conclusion"],
+      answer: 1,
+      explain: "The methodology describes how the information was gathered."
+    },
+    {
+      q: "In a formal report, logical deductions drawn directly from the findings are placed under:",
+      topic: "The Writing Skill",
+      options: ["Conclusion", "Introduction", "Distribution list", "Procedure"],
+      answer: 0,
+      explain: "The conclusion states what the findings show."
+    },
+    {
+      q: "Practical courses of action proposed at the end of an investigative report appear in the:",
+      topic: "The Writing Skill",
+      options: ["Methodology", "Terms of reference", "Abstract", "Recommendations"],
+      answer: 3,
+      explain: "Recommendations suggest what should be done."
+    },
+    {
+      q: "How many addresses appear at the top of a standard official (formal) letter?",
+      topic: "The Writing Skill",
+      options: ["Three", "Two", "None", "One"],
+      answer: 1,
+      explain: "A formal letter has two addresses: the writer's and the recipient's."
+    },
+    {
+      q: "In a standard formal letter, when the salutation is \"Dear Sir,\" or \"Dear Madam,\", which complimentary close must be used?",
+      topic: "The Writing Skill",
+      options: ["Yours affectionately,", "Yours faithfully,", "Best wishes,", "Yours sincerely,"],
+      answer: 1,
+      explain: "Use \"Yours faithfully\" when you do not use the person's name."
+    },
+    {
+      q: "When a formal letter opens with a named salutation such as \"Dear Dr. Ogunleye,\", the correct complimentary close is:",
+      topic: "The Writing Skill",
+      options: ["Bye for now,", "With love,", "Yours faithfully,", "Yours sincerely,"],
+      answer: 3,
+      explain: "Use \"Yours sincerely\" when the person is addressed by name."
+    },
+    {
+      q: "Which feature is mandatory in an official letter but absent in an informal letter to a friend?",
+      topic: "The Writing Skill",
+      options: ["Paragraphs", "The writer's address", "A recipient's address and a subject heading (title)", "The date"],
+      answer: 2,
+      explain: "Official letters need the recipient's address and a subject heading. Informal letters do not."
+    },
+    {
+      q: "Where is the writer's signature placed in a formal letter?",
+      topic: "The Writing Skill",
+      options: ["Above the date", "Before the salutation", "Between the complimentary close and the writer's printed full name", "Below the subject heading"],
+      answer: 2,
+      explain: "The signature goes after the complimentary close and above the printed name."
+    },
+    {
+      q: "Which opening sentence is most appropriate for a formal letter of application?",
+      topic: "The Writing Skill",
+      options: ["Kindly note that I am your best choice and should start tomorrow.", "You people should give me the laboratory assistant job please.", "I am writing to apply for the position of Laboratory Assistant advertised on the university portal on 10 December 2026.", "Hey sir, I really need this job badly because things are tough."],
+      answer: 2,
+      explain: "A formal application states its purpose clearly and politely."
+    },
+    {
+      q: "Which statement accurately distinguishes an internal memorandum (memo) from an external official letter?",
+      topic: "The Writing Skill",
+      options: ["A memo must always be handwritten in cursive script.", "A memo requires two full postal addresses and \"Yours faithfully,\".", "A memo is circulated within the same organization and omits full postal addresses and traditional salutations or complimentary closes.", "A memo is sent only to foreign embassies."],
+      answer: 2,
+      explain: "A memo is used inside an organisation and leaves out postal addresses, salutations and closes."
     }
   ]
 };

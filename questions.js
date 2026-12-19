@@ -9,10 +9,10 @@ window.GST_CONFIG = {
   shuffleQuestions: true,
   shuffleOptions: true,
   passMark: 50,             // percent shown as "Passing" on results
-  whatsappUrl: "https://whatsapp.com/channel/0029VbCdz9H6rsQoEQkTTV2J/2246",  // official channel link. Students are invited after finishing a test, and see a Join button on the home screen. Leave empty to turn it off.
+  whatsappUrl: "https://whatsapp.com/channel/0029VbCdz9H6rsQoEQkTTV2J",  // official channel link. Students are invited after finishing a test, and see a Join button on the home screen. Leave empty to turn it off.
   premiumPrice: "₦2,000",   // shown on the Premium card and in the WhatsApp message
   premiumWhatsApp: "2349058237495",       // your WhatsApp number for premium requests: digits only, with country code, e.g. 2348012345678
-  freeDailyQuestions: 30,   // free users can practise this many questions a day (in 10s, 20s or 30s). Premium has no limit. Use 0 to remove the limit.
+  freeDailyQuestions: 20,   // free users can practise this many questions a day (in 10s or 20s). Premium has no limit. Use 0 to remove the limit.
   freeExplanations: false,  // false = detailed explanations are for Premium only. true = free users see them too.
   shareUrl: "",             // your live website link, used in "Share score" messages. Leave empty to use the link the student is on.
   premiumGroupUrl: "",      // paste your premium WhatsApp group invite link here. Students see a Join button after unlocking.
@@ -1985,6 +1985,181 @@ window.GST_COURSES = [
         options: ["hearing needs training and listening does not", "they mean exactly the same", "listening needs attention and understanding, while hearing happens naturally", "listening is only for the deaf"],
         answer: 2,
         explain: "Hearing is natural. Listening is a skill that has to be practised."
+      },
+      {
+        q: "Which of the following is NOT an element of the communication process?",
+        topic: "Rudiments of Communication",
+        options: ["Plagiarism", "Channel", "Feedback", "Sender"],
+        answer: 0,
+        explain: "Sender, message, channel, receiver and feedback make up the communication process. Plagiarism is copying someone's work, not part of the process."
+      },
+      {
+        q: "In the communication process, converting an idea or thought into words, symbols, or gestures is called:",
+        topic: "Rudiments of Communication",
+        options: ["Feedback", "Decoding", "Encoding", "Transmission"],
+        answer: 2,
+        explain: "Encoding is turning an idea into words, symbols or gestures. Decoding is what the receiver does to understand them."
+      },
+      {
+        q: "Which component of communication confirms to the sender that the message has been received and understood?",
+        topic: "Rudiments of Communication",
+        options: ["Feedback", "Context", "Noise", "Medium"],
+        answer: 0,
+        explain: "Feedback is the receiver's response that shows the message was received and understood."
+      },
+      {
+        q: "A student misses a lecturer's key point because a loud generator is running outside the lecture theatre. This interference is classified as:",
+        topic: "Rudiments of Communication",
+        options: ["Semantic noise", "Physiological noise", "Psychological noise", "Physical noise"],
+        answer: 3,
+        explain: "Noise from the surroundings, such as a generator, is physical noise."
+      },
+      {
+        q: "Which of the following pairs consists strictly of the receptive language skills?",
+        topic: "Basic Skills of Communication",
+        options: ["Speaking and Writing", "Listening and Reading", "Listening and Speaking", "Reading and Writing"],
+        answer: 1,
+        explain: "Listening and reading are receptive skills because we take in the message. Speaking and writing are productive."
+      },
+      {
+        q: "The productive (expressive) language skills in English are:",
+        topic: "Basic Skills of Communication",
+        options: ["Reading and Listening", "Speaking and Writing", "Listening and Writing", "Speaking and Reading"],
+        answer: 1,
+        explain: "Speaking and writing are productive skills because we produce the message."
+      },
+      {
+        q: "Which statement correctly distinguishes hearing from listening?",
+        topic: "Listening Skills",
+        options: ["Hearing and listening mean exactly the same thing in academic contexts.", "Hearing involves interpreting meaning, while listening only detects sound waves.", "Hearing is a passive physiological process, while listening is an active mental process.", "Hearing requires concentration, while listening is involuntary."],
+        answer: 2,
+        explain: "Hearing just happens when sound reaches the ear. Listening is a deliberate mental effort to understand."
+      },
+      {
+        q: "When a student listens carefully to a political campaign speech to detect bias, fallacies, and unsupported claims, the student is engaged in:",
+        topic: "Listening Skills",
+        options: ["Critical listening", "Casual listening", "Empathetic listening", "Appreciative listening"],
+        answer: 0,
+        explain: "Critical listening means judging what is said, looking for bias, weak arguments and unsupported claims."
+      },
+      {
+        q: "Listening to music, poetry, or a captivating story primarily for pleasure and enjoyment is known as:",
+        topic: "Listening Skills",
+        options: ["Evaluative listening", "Appreciative listening", "Informational listening", "Discriminative listening"],
+        answer: 1,
+        explain: "Appreciative listening is listening for enjoyment, as with music, poetry or stories."
+      },
+      {
+        q: "A listener who focuses intently on distinguishing different vowel sounds and stress patterns during a phonetics class is practicing:",
+        topic: "Listening Skills",
+        options: ["Therapeutic listening", "Selective reading", "Passive listening", "Discriminative listening"],
+        answer: 3,
+        explain: "Discriminative listening is telling sounds apart, such as vowels and stress patterns."
+      },
+      {
+        q: "Semantic noise occurs during communication when:",
+        topic: "Listening Skills",
+        options: ["The speaker uses unfamiliar jargon or ambiguous words that confuse the receiver.", "The receiver's mobile phone rings continuously.", "The listener feels anxious about an upcoming examination.", "A speaker has a sore throat and cannot project clearly."],
+        answer: 0,
+        explain: "Semantic noise comes from the meaning of words, such as jargon or ambiguity. The other options are physical, psychological or physiological noise."
+      },
+      {
+        q: "Which of the following is an effective strategy for active listening during a university lecture?",
+        topic: "Listening Skills",
+        options: ["Paying attention to discourse markers and signposts like \"however\" and \"in conclusion\".", "Memorizing every word the lecturer utters without questioning.", "Interrupting frequently to argue minor personal opinions.", "Avoiding eye contact to prevent distraction."],
+        answer: 0,
+        explain: "Discourse markers such as \"however\" and \"in conclusion\" show how the lecturer's ideas are organised, so noticing them helps active listening."
+      },
+      {
+        q: "Quickly moving your eyes across a newspaper or textbook chapter just to get the general idea or gist is called:",
+        topic: "Reading",
+        options: ["Critical reading", "Skimming", "Scanning", "Intensive reading"],
+        answer: 1,
+        explain: "Skimming is reading quickly to get the general idea."
+      },
+      {
+        q: "Searching a bus timetable solely to locate the exact departure time for Lagos is an example of:",
+        topic: "Reading",
+        options: ["Extensive reading", "Scanning", "Skimming", "Proofreading"],
+        answer: 1,
+        explain: "Scanning is looking for one specific piece of information, such as a time."
+      },
+      {
+        q: "In the SQ3R study reading method, what does the acronym stand for?",
+        topic: "Reading",
+        options: ["Scan, Question, Read, Record, Repeat", "Study, Query, Read, Recall, Review", "Survey, Question, Read, Recite, Review", "Survey, Quote, Read, Reflect, Revise"],
+        answer: 2,
+        explain: "SQ3R stands for Survey, Question, Read, Recite, Review."
+      },
+      {
+        q: "Reading long texts such as novels or magazines broadly for pleasure and general language fluency is known as:",
+        topic: "Reading",
+        options: ["Intensive reading", "Analytical reading", "Scanning", "Extensive reading"],
+        answer: 3,
+        explain: "Extensive reading is reading long texts for pleasure and fluency."
+      },
+      {
+        q: "Carefully reading a short, dense journal article in order to master every concept, nuance, and supporting detail is termed:",
+        topic: "Reading",
+        options: ["Extensive reading", "Intensive reading", "Skimming", "Recreational reading"],
+        answer: 1,
+        explain: "Intensive reading is slow, careful reading of a short text to understand every detail."
+      },
+      {
+        q: "Moving one's eyes backward repeatedly to re-read words or lines already covered is a poor reading habit called:",
+        topic: "Reading",
+        options: ["Vocalization", "Regression", "Subvocalization", "Fixation"],
+        answer: 1,
+        explain: "Regression is going back over words already read, which slows reading."
+      },
+      {
+        q: "Silently pronouncing words in one's head or throat while reading, which reduces reading speed, is called:",
+        topic: "Reading",
+        options: ["Regression", "Scanning", "Skimming", "Subvocalization"],
+        answer: 3,
+        explain: "Subvocalization is silently saying words while reading, which limits speed."
+      },
+      {
+        q: "Which option correctly explains the difference between note-taking and note-making?",
+        topic: "Note-taking and Note-making",
+        options: ["Note-taking is done from textbooks; note-making is done during live lectures.", "Note-taking requires full sentences; note-making uses only symbols.", "Note-taking records information from live spoken sources; note-making synthesizes ideas from written sources.", "Note-taking is done only after an exam; note-making is done during an exam."],
+        answer: 2,
+        explain: "Note-taking records what is heard, for example in a lecture. Note-making builds notes from written material."
+      },
+      {
+        q: "Why is writing verbatim (word-for-word) discouraged during university lectures?",
+        topic: "Note-taking and Note-making",
+        options: ["It automatically causes semantic noise.", "It prevents the listener from processing, summarizing, and understanding main ideas in real time.", "Lecturers forbid students from writing full words.", "Verbatim notes cannot be read during examinations."],
+        answer: 1,
+        explain: "Writing every word leaves no time to think, summarise and understand the main ideas."
+      },
+      {
+        q: "In the Cornell note-taking system, the narrow left-hand column is primarily reserved for:",
+        topic: "Note-taking and Note-making",
+        options: ["Drawing decorative borders.", "Listing cue words, keywords, and review questions.", "Recording attendance dates only.", "Writing full textbook quotations."],
+        answer: 1,
+        explain: "The Cornell left column holds cue words, keywords and review questions."
+      },
+      {
+        q: "Which reading habit involves tracing every word across the page with a finger or pen, restricting eye span and reading speed?",
+        topic: "Reading",
+        options: ["Extensive reading", "Head movement", "Surveying", "Finger-pointing"],
+        answer: 3,
+        explain: "Finger-pointing limits eye span and slows reading."
+      },
+      {
+        q: "During the \"Survey\" stage of SQ3R, a reader should mainly examine:",
+        topic: "Reading",
+        options: ["The title, headings, subheadings, charts, and summary paragraphs.", "The pronunciation of every unfamiliar word.", "External critiques before opening the text.", "Every footnote in the entire book."],
+        answer: 0,
+        explain: "Surveying means looking over titles, headings, charts and summaries to get an overview before reading."
+      },
+      {
+        q: "Which abbreviation strategy is recommended when taking fast lecture notes?",
+        topic: "Note-taking and Note-making",
+        options: ["Writing solely in uppercase letters.", "Removing all verbs from every sentence.", "Using standard, consistent abbreviations (e.g., \"e.g.\", \"govt.\") and keeping a key for custom ones.", "Using completely random symbols that have no clear meaning later."],
+        answer: 2,
+        explain: "Consistent abbreviations, with a key for your own, save time and stay readable later."
       }
     ]
   },
