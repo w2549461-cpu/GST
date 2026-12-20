@@ -12,7 +12,7 @@ window.GST_CONFIG = {
   whatsappUrl: "https://whatsapp.com/channel/0029VbCdz9H6rsQoEQkTTV2J",  // official channel link. Students are invited after finishing a test, and see a Join button on the home screen. Leave empty to turn it off.
   premiumPrice: "₦2,000",   // shown on the Premium card and in the WhatsApp message
   premiumWhatsApp: "2349058237495",       // your WhatsApp number for premium requests: digits only, with country code, e.g. 2348012345678
-  freeDailyQuestions: 20,   // free users can practise this many questions a day (in 10s or 20s). Premium has no limit. Use 0 to remove the limit.
+  freeDailyQuestions: 30,   // free users can practise this many questions a day (10, 20 or 30 at a time). Premium has no limit. Use 0 to remove the limit.
   freeExplanations: false,  // false = detailed explanations are for Premium only. true = free users see them too.
   shareUrl: "",             // your live website link, used in "Share score" messages. Leave empty to use the link the student is on.
   premiumGroupUrl: "",      // paste your premium WhatsApp group invite link here. Students see a Join button after unlocking.

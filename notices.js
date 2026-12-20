@@ -43,18 +43,6 @@ window.GST_NOTICES = [
     linkText: ""
   },
   {
-    id: "2026-12-14-a",
-    icon: "alert",
-    type: "update",
-    popup: true,
-    premium: true,
-    date: "14 Dec 2026",
-    title: "Notice to free users",
-    text: "free users will soon be limited to only 20 questions a day instead of 30. Premium users have unlimited questions to practice.",
-    link: "",
-    linkText: ""
-  },
-  {
     id: "2026-12-11-a",
     icon: "book",
     type: "update",

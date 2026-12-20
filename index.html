@@ -807,8 +807,8 @@ html[data-theme=dark] .opt.ok .t,html[data-theme=dark] .ro.right span{color:var(
 
 <dialog id="dlg-upsell" aria-labelledby="up-h">
   <span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18v2H3zM3 7l4.5 4L12 4l4.5 7L21 7l-2 9H5z" fill="currentColor"/></svg>Premium</span>
-  <h2 id="up-h">Unlock Premium</h2>
-  <p>Practise the questions most likely to be set in your test and exam, for just <b id="up-price"></b>, with detailed explanations and no daily limits. Get Premium now, before the offer ends.</p>
+  <h2 id="up-h">Want the questions most likely to come out?</h2>
+  <p>Unlock Premium for <b id="up-price"></b> and practise the questions that matter most, with detailed explanations and no daily limits.</p>
   <div class="row"><a class="btn primary" id="up-buy" target="_blank" rel="noopener">Unlock Premium</a><button class="btn" id="up-later" type="button">Maybe later</button></div>
   <button class="btn quiet" id="up-code" type="button" style="margin-top:10px">I already have a code</button>
 </dialog>
@@ -848,7 +848,7 @@ html[data-theme=dark] .opt.ok .t,html[data-theme=dark] .ro.right span{color:var(
 </dialog>
 
 <dialog id="dlg-prem" aria-labelledby="pr-h">
-  <h2 id="pr-h">Unlock GST 111 Premium</h2>
+  <h2 id="pr-h">Unlock OAU CBT Premium Access</h2>
   <p>Enter the access code you received after payment.</p>
   <label class="field" id="f-code"><span>Access code</span>
     <input id="in-code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="14">
@@ -1026,7 +1026,7 @@ function renderProfile(){
     ${url?`<a class="pf-row" id="pf-chan" href="${esc(url)}" target="_blank" rel="noopener"><span>Official GST and LIB channel</span><small>Open</small></a>`:""}
     <button class="pf-row" id="pf-share" type="button"><span>Share this site</span><small>Invite friends</small></button>
     ${isStandalone()?"":`<button class="pf-row" id="pf-install" type="button"><span>Download app</span><small>Add to home screen</small></button>`}
-    <button class="pf-row danger" id="pf-out" type="button"><span>Log out</span></button></div><p class="note" style="text-align:center;margin-top:18px">App version 41</p>`;
+    <button class="pf-row danger" id="pf-out" type="button"><span>Log out</span></button></div><p class="note" style="text-align:center;margin-top:18px">App version 43</p>`;
   $("#pf-notice").onclick=()=>{openNotices();setTimeout(renderProfile,0)};
   if(url)$("#pf-chan").onclick=()=>store.set("gst.chanJoin",true);
   $("#pf-share").onclick=()=>doShare("Practise GST and LIB with OAU CBT: "+shareLink());
@@ -1377,7 +1377,7 @@ function askChannel(){
 function afterComplete(view){
   const n=store.get("gst.done",0)+1;store.set("gst.done",n);
   if(n===1&&askChannel())return;
-  if(!isPremium())setTimeout(()=>{const v=$("#v-"+view);if(v&&!v.hidden)showUpsell()},2500);
+  if(!isPremium())setTimeout(()=>{const v=$("#v-"+view);if(v&&!v.hidden&&!document.querySelector("dialog[open]")){if(freeLimit()&&dailyLeft()<=0)showLimit();else showUpsell()}},2500);
 }
 $("#ch-join").onclick=()=>{clearInterval(CHT);store.set("gst.chanJoin",true);setTimeout(()=>$("#dlg-chan").close(),200)};
 $("#dlg-chan").addEventListener("cancel",e=>e.preventDefault());
@@ -1600,7 +1600,25 @@ function renderResult(){
     ${x.explain?(canWhy()?`<p class="why">${esc(x.explain)}</p>`:`<p class="why locked">${CROWN}Detailed explanation: Premium only</p>`):""}</article>`).join("")
     :`<div class="empty"><p>${filter==="no"?"No wrong answers. Nice work.":"You skipped nothing."}</p></div>`;
 }
-function confetti(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;const c=["#FF5901","#001F47","#FFB38A","#fff"],w=document.createElement("div");w.setAttribute("aria-hidden","true");for(let i=0;i<34;i++){const s=document.createElement("span");s.className="cf";s.style.cssText="left:"+Math.random()*100+"vw;background:"+c[i%4]+";--x:"+(Math.random()*160-80)+"px;--r:"+(Math.random()*720-360)+"deg;--d:"+(1.8+Math.random()*1.6)+"s;animation-delay:"+Math.random()*.4+"s";w.appendChild(s)}document.body.appendChild(w);setTimeout(()=>w.remove(),4200)}
+function confetti(){
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  const cv=document.createElement("canvas"),W=innerWidth,H=innerHeight,d=Math.min(devicePixelRatio||1,2),x=cv.getContext("2d");
+  if(!x)return;
+  cv.setAttribute("aria-hidden","true");cv.width=W*d;cv.height=H*d;
+  cv.style.cssText="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:99";
+  document.body.appendChild(cv);x.scale(d,d);
+  const cols=["#FF5901","#F5A623","#E5484D","#1F6FEB","#12A150"],ps=[];
+  const burst=(cx,cy)=>{const col=cols[Math.floor(Math.random()*cols.length)],n=34;
+    for(let i=0;i<n;i++){const an=i/n*Math.PI*2,sp=2+Math.random()*2.6;ps.push({x:cx,y:cy,vx:Math.cos(an)*sp,vy:Math.sin(an)*sp,l:1,c:col})}};
+  [[.5,.34,0],[.25,.28,350],[.75,.3,700],[.5,.2,1150]].forEach(([fx,fy,t])=>setTimeout(()=>burst(W*fx,H*fy),t));
+  let last=performance.now(),end=last+3200;
+  (function f(now){
+    const dt=Math.min((now-last)/16.7,3);last=now;x.clearRect(0,0,W,H);
+    ps.forEach(q=>{q.vx*=.985;q.vy=q.vy*.985+.05*dt;q.x+=q.vx*dt;q.y+=q.vy*dt;q.l-=.011*dt;
+      if(q.l>0){x.globalAlpha=Math.max(q.l,0);x.fillStyle=q.c;x.beginPath();x.arc(q.x,q.y,2.8,0,6.283);x.fill()}});
+    if(now<end||ps.some(q=>q.l>0))requestAnimationFrame(f);else cv.remove();
+  })(last);
+}
 $$("#tabs button").forEach(b=>b.onclick=()=>{filter=b.dataset.f;renderResult()});
 
 /* ---------- start ---------- */
