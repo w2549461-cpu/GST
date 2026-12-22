@@ -66,3 +66,14 @@ window.GST_NOTICES = [
     linkText: ""
   }
 ];
+    id: "2026-12-05-b",
+    icon: "star",
+    type: "update",
+    popup: false,
+    date: "5 Dec 2026",
+    title: "New: other general courses are coming",
+    text: "anticipate, courses like MTH, CHM, phy, and Many more questions will be available very soon.",
+    link: "",
+    linkText: ""
+   }
+ ];
