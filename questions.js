@@ -9,7 +9,8 @@ window.GST_CONFIG = {
   shuffleQuestions: true,
   shuffleOptions: true,
   passMark: 50,             // percent shown as "Passing" on results
-  whatsappUrl: "https://whatsapp.com/channel/0029VbCdz9H6rsQoEQkTTV2J/2246",  // official channel link. Students are invited after finishing a test, and see a Join button on the home screen. Leave empty to turn it off.
+  whatsappUrl: "https://whatsapp.com/channel/0029VbCdz9H6rsQoEQkTTV2J",  // official channel link. Students are invited after finishing a test, and see a Join button on the home screen. Leave empty to turn it off.
+  groupUrl: "https://chat.whatsapp.com/DZyIWhTEUMsHkJ5hI2mhN1?s=cl&p=a&iam=2",  // student group link
   premiumPrice: "₦2,000",   // shown on the Premium card and in the WhatsApp message
   premiumWhatsApp: "2349058237495",       // your WhatsApp number for premium requests: digits only, with country code, e.g. 2348012345678
   freeDailyQuestions: 30,   // free users can practise this many questions a day (10, 20 or 30 at a time). Premium has no limit. Use 0 to remove the limit.
@@ -3622,6 +3623,4098 @@ window.GST_COURSES = [
         options: ["The number of pages in the source", "The price of the source", "The colour of the ink used", "What is and is not capitalized, and the punctuation and spaces separating each part"],
         answer: 3,
         explain: "Pay attention to capitalization and to the punctuation and spaces that separate each part."
+      }
+    ]
+  },
+  {
+    code: "MTH 101",
+    title: "",
+    questions: [
+      {
+        q: "Which of the following is a well-defined set?",
+        topic: "Set Theory",
+        options: ["The set of students in a class whose height exceeds 180 cm", "The set of good lecturers in OAU", "The set of tall students in a class", "The set of beautiful cities in Nigeria"],
+        answer: 0,
+        explain: "A set is well-defined when we can decide with certainty whether an object belongs to it. A fixed height limit can be measured, but words like tall, beautiful and good are subjective."
+      },
+      {
+        q: "The set A = {x : x is a natural number and x ≤ 5} in roster form is",
+        topic: "Set Theory",
+        options: ["{1, 2, 3, 4}", "{2, 3, 4, 5}", "{0, 1, 2, 3, 4, 5}", "{1, 2, 3, 4, 5}"],
+        answer: 3,
+        explain: "Natural numbers start from 1, so the natural numbers up to and including 5 are 1, 2, 3, 4 and 5."
+      },
+      {
+        q: "Let A = {1, 2, 3, 4, 5, 6} and B = {4, 5, 6, 7, 8}. Find A ∪ B.",
+        topic: "Set Theory",
+        options: ["{1, 2, 3, 7, 8}", "{4, 5, 6}", "{1, 2, 3, 4, 5, 6, 7}", "{1, 2, 3, 4, 5, 6, 7, 8}"],
+        answer: 3,
+        explain: "The union contains every element that is in A or in B, each listed once."
+      },
+      {
+        q: "Let A = {1, 2, 3, 4, 5, 6} and B = {4, 5, 6, 7, 8}. Find A ∩ B.",
+        topic: "Set Theory",
+        options: ["{1, 2, 3}", "{7, 8}", "{1, 2, 3, 4, 5, 6, 7, 8}", "{4, 5, 6}"],
+        answer: 3,
+        explain: "The intersection contains only the elements that are in both A and B."
+      },
+      {
+        q: "Let A = {1, 2, 3, 4, 5, 6} and B = {4, 5, 6, 7, 8}. Find A \\ B (A minus B).",
+        topic: "Set Theory",
+        options: ["{4, 5, 6}", "{1, 2, 3}", "{7, 8}", "{1, 2, 3, 7, 8}"],
+        answer: 1,
+        explain: "A \\ B contains the elements of A that are not in B."
+      },
+      {
+        q: "Let A = {1, 2, 3, 4, 5, 6} and B = {4, 5, 6, 7, 8}. The symmetric difference A △ B is",
+        topic: "Set Theory",
+        options: ["{4, 5, 6}", "{1, 2, 3, 7, 8}", "{1, 2, 3}", "{1, 2, 3, 4, 5, 6, 7, 8}"],
+        answer: 1,
+        explain: "The symmetric difference contains the elements that are in exactly one of the two sets, that is (A ∪ B) minus (A ∩ B)."
+      },
+      {
+        q: "If the universal set is U = {1, 2, ..., 10} and A = {2, 4, 6, 8, 10}, then the complement A′ is",
+        topic: "Set Theory",
+        options: ["{0, 1, 3, 5, 7, 9}", "{1, 3, 5, 7}", "{2, 4, 6, 8, 10}", "{1, 3, 5, 7, 9}"],
+        answer: 3,
+        explain: "The complement contains the elements of U that are not in A, which are the odd numbers from 1 to 9."
+      },
+      {
+        q: "A set with 5 elements has how many subsets?",
+        topic: "Set Theory",
+        options: ["25", "10", "32", "64"],
+        answer: 2,
+        explain: "A set with n elements has 2ⁿ subsets, so 2⁵ = 32."
+      },
+      {
+        q: "How many proper subsets does a set with 4 elements have?",
+        topic: "Set Theory",
+        options: ["8", "14", "16", "15"],
+        answer: 3,
+        explain: "There are 2⁴ = 16 subsets in all. A proper subset is any subset except the set itself, so 16 − 1 = 15."
+      },
+      {
+        q: "If n(A) = 20, n(B) = 15 and n(A ∩ B) = 6, then n(A ∪ B) equals",
+        topic: "Set Theory",
+        options: ["29", "41", "21", "35"],
+        answer: 0,
+        explain: "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 15 − 6 = 29."
+      },
+      {
+        q: "By De Morgan's law, (A ∪ B)′ equals",
+        topic: "Set Theory",
+        options: ["A′ ∩ B′", "A ∩ B", "A′ ∪ B′", "A ∪ B′"],
+        answer: 0,
+        explain: "De Morgan's law says the complement of a union is the intersection of the complements."
+      },
+      {
+        q: "The law A ∩ A = A is called the",
+        topic: "Set Theory",
+        options: ["Associative law", "Commutative law", "Distributive law", "Idempotent law"],
+        answer: 3,
+        explain: "The idempotent laws state A ∪ A = A and A ∩ A = A."
+      },
+      {
+        q: "The statement A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) is known as the",
+        topic: "Set Theory",
+        options: ["De Morgan's law", "Idempotent law", "Complement law", "Distributive law"],
+        answer: 3,
+        explain: "It shows that union is distributive over intersection."
+      },
+      {
+        q: "For any set A, the intersection A ∩ A′ is equal to",
+        topic: "Set Theory",
+        options: ["The empty set ∅", "A", "A′", "The universal set U"],
+        answer: 0,
+        explain: "By the complement law, a set and its complement have no element in common."
+      },
+      {
+        q: "If A = {1, 2} and B = {a, b, c}, the number of elements in the Cartesian product A × B is",
+        topic: "Set Theory",
+        options: ["5", "8", "6", "9"],
+        answer: 2,
+        explain: "n(A × B) = n(A) × n(B) = 2 × 3 = 6."
+      },
+      {
+        q: "If A = {1, 2} and B = {x}, then A × B is",
+        topic: "Set Theory",
+        options: ["{(x, 1), (x, 2)}", "{1, 2, x}", "{(1, x), (2, x)}", "{(1, 2), (x, x)}"],
+        answer: 2,
+        explain: "A × B is the set of ordered pairs with the first entry from A and the second from B."
+      },
+      {
+        q: "The function f(x) = x² has domain {−2, −1, 0, 1, 2}. Its range is",
+        topic: "Set Theory",
+        options: ["{0, 1, 4}", "{−2, −1, 0, 1, 2}", "{0, 1, 2, 4}", "{1, 4}"],
+        answer: 0,
+        explain: "Squaring the domain values gives 4, 1, 0, 1, 4, so the range is {0, 1, 4}."
+      },
+      {
+        q: "A function that is both injective (one-to-one) and surjective (onto) is called",
+        topic: "Set Theory",
+        options: ["Constant", "Many-to-one", "Periodic", "Bijective"],
+        answer: 3,
+        explain: "A bijective function pairs every element of the domain with exactly one element of the codomain and covers the whole codomain."
+      },
+      {
+        q: "Which of the following functions from R to R is one-to-one?",
+        topic: "Set Theory",
+        options: ["f(x) = 2x + 3", "f(x) = |x|", "f(x) = cos x", "f(x) = x²"],
+        answer: 0,
+        explain: "Different inputs always give different outputs for 2x + 3. The others repeat values, for example f(−1) = f(1) for x² and |x|."
+      },
+      {
+        q: "If f(x) = x + 1 and g(x) = 2x, then (f ∘ g)(x) = f(g(x)) is",
+        topic: "Set Theory",
+        options: ["x + 2", "2x + 2", "3x + 1", "2x + 1"],
+        answer: 3,
+        explain: "Put g(x) = 2x into f: f(2x) = 2x + 1."
+      },
+      {
+        q: "The domain of the real function f(x) = √(x − 3) is",
+        topic: "Set Theory",
+        options: ["x > 3", "All real numbers", "x ≥ 3", "x ≤ 3"],
+        answer: 2,
+        explain: "The expression under the square root must be at least 0, so x − 3 ≥ 0 and x ≥ 3."
+      },
+      {
+        q: "In a class of 40 students, 25 take Mathematics, 20 take Physics and 5 take neither. How many take both subjects?",
+        topic: "Set Theory",
+        options: ["20", "10", "15", "5"],
+        answer: 1,
+        explain: "35 students take at least one subject. Both = 25 + 20 − 35 = 10."
+      },
+      {
+        q: "In the same class (40 students, 25 take Mathematics, 20 take Physics, 5 take neither), how many take Mathematics only?",
+        topic: "Set Theory",
+        options: ["20", "15", "25", "10"],
+        answer: 1,
+        explain: "Mathematics only = 25 − 10 = 15, since 10 students take both subjects."
+      },
+      {
+        q: "Let S = {1, 2, ..., 25}, A the multiples of 2 and C the multiples of 3 in S. Then A ∩ C is",
+        topic: "Set Theory",
+        options: ["{6, 12, 18}", "{6, 12, 18, 24}", "{3, 6, 9, 12, 15, 18, 21, 24}", "{12, 24}"],
+        answer: 1,
+        explain: "A number in both sets is a multiple of 2 and 3, so a multiple of 6."
+      },
+      {
+        q: "Solve the inequality 2x − 3 > 5.",
+        topic: "Inequalities",
+        options: ["x > 8", "x < 4", "x > 1", "x > 4"],
+        answer: 3,
+        explain: "Add 3 to both sides to get 2x > 8, then divide by 2 to get x > 4."
+      },
+      {
+        q: "If x > y and z < 0, then",
+        topic: "Inequalities",
+        options: ["x − z < y − z", "x + z < y + z", "xz < yz", "xz > yz"],
+        answer: 2,
+        explain: "Multiplying both sides of an inequality by a negative number reverses the inequality sign."
+      },
+      {
+        q: "Solve −3x + 6 ≥ 0.",
+        topic: "Inequalities",
+        options: ["x ≤ 2", "x ≥ 2", "x ≥ −2", "x ≤ −2"],
+        answer: 0,
+        explain: "Subtract 6 to get −3x ≥ −6. Dividing by −3 reverses the sign, so x ≤ 2."
+      },
+      {
+        q: "Solve (x − 1)(x − 3) < 0.",
+        topic: "Inequalities",
+        options: ["1 < x < 3", "x < 1 or x > 3", "x > 3", "x < 1"],
+        answer: 0,
+        explain: "The product is negative only between the roots 1 and 3."
+      },
+      {
+        q: "Solve x² − 5x + 6 ≥ 0.",
+        topic: "Inequalities",
+        options: ["x ≤ 2 or x ≥ 3", "2 < x < 3", "2 ≤ x ≤ 3", "x ≤ −3 or x ≥ −2"],
+        answer: 0,
+        explain: "x² − 5x + 6 = (x − 2)(x − 3). It is non-negative outside the roots, including the roots."
+      },
+      {
+        q: "Solve x² < 4.",
+        topic: "Inequalities",
+        options: ["−2 < x < 0", "−2 < x < 2", "x < 2", "x > 2 or x < −2"],
+        answer: 1,
+        explain: "x² < 4 means |x| < 2, so −2 < x < 2."
+      },
+      {
+        q: "The solution of |x| < 3 is",
+        topic: "Inequalities",
+        options: ["x < 3", "0 < x < 3", "x > 3 or x < −3", "−3 < x < 3"],
+        answer: 3,
+        explain: "|a| < r with r positive means −r < a < r."
+      },
+      {
+        q: "The solution of |x − 2| ≥ 5 is",
+        topic: "Inequalities",
+        options: ["−3 < x < 7", "x ≥ 7", "x ≤ −3 or x ≥ 7", "x ≤ −7 or x ≥ 3"],
+        answer: 2,
+        explain: "|a| ≥ r means a ≥ r or a ≤ −r. So x − 2 ≥ 5 or x − 2 ≤ −5, giving x ≥ 7 or x ≤ −3."
+      },
+      {
+        q: "Solve |2x − 1| < 3.",
+        topic: "Inequalities",
+        options: ["−2 < x < 1", "−1 < x < 1", "x < −1 or x > 2", "−1 < x < 2"],
+        answer: 3,
+        explain: "−3 < 2x − 1 < 3. Add 1 to get −2 < 2x < 4, then divide by 2."
+      },
+      {
+        q: "The value of |−7| + |3| is",
+        topic: "Inequalities",
+        options: ["4", "−4", "10", "−10"],
+        answer: 2,
+        explain: "The modulus is the distance from zero: |−7| = 7 and |3| = 3, so the sum is 10."
+      },
+      {
+        q: "Solve (x + 2)/(x − 1) > 0.",
+        topic: "Inequalities",
+        options: ["x > 1", "x < −2 or x > 1", "−2 < x < 1", "x < −2"],
+        answer: 1,
+        explain: "The fraction is positive when numerator and denominator have the same sign, which happens when x < −2 or x > 1."
+      },
+      {
+        q: "For positive numbers a and b, the arithmetic mean–geometric mean inequality states that",
+        topic: "Inequalities",
+        options: ["(a + b)/2 = √(ab) always", "(a + b)/2 ≤ √(ab)", "(a + b)/2 < √(ab)", "(a + b)/2 ≥ √(ab)"],
+        answer: 3,
+        explain: "This follows from (√a − √b)² ≥ 0. Equality holds only when a = b."
+      },
+      {
+        q: "For x > 0, the minimum value of x + 1/x is",
+        topic: "Inequalities",
+        options: ["2", "4", "0", "1"],
+        answer: 0,
+        explain: "By the AM–GM inequality, x + 1/x ≥ 2, with equality when x = 1."
+      },
+      {
+        q: "Which point lies in the region x + 2y < 6?",
+        topic: "Inequalities",
+        options: ["(4, 3)", "(6, 3)", "(1, 4)", "(1, 1)"],
+        answer: 3,
+        explain: "For (1, 1), 1 + 2 = 3 < 6. The other points give 10, 9 and 12."
+      },
+      {
+        q: "If a > b > 0, then",
+        topic: "Inequalities",
+        options: ["a² < b²", "1/a > 1/b", "1/a < 1/b", "−a > −b"],
+        answer: 2,
+        explain: "Taking reciprocals of positive numbers reverses the inequality."
+      },
+      {
+        q: "Solve 3x − 4 ≤ 2x + 1.",
+        topic: "Inequalities",
+        options: ["x ≤ −3", "x ≤ 5", "x ≥ 5", "x ≥ −3"],
+        answer: 1,
+        explain: "Subtract 2x and add 4 to both sides to get x ≤ 5."
+      },
+      {
+        q: "The roots of x² − 5x + 6 = 0 are",
+        topic: "Quadratic Equations",
+        options: ["2 and 3", "1 and 6", "−2 and −3", "−1 and −6"],
+        answer: 0,
+        explain: "x² − 5x + 6 = (x − 2)(x − 3)."
+      },
+      {
+        q: "The discriminant of 2x² − 3x + 1 = 0 is",
+        topic: "Quadratic Equations",
+        options: ["7", "1", "−1", "17"],
+        answer: 1,
+        explain: "D = b² − 4ac = 9 − 8 = 1."
+      },
+      {
+        q: "The roots of x² + 2x + 5 = 0 are",
+        topic: "Quadratic Equations",
+        options: ["Rational and distinct", "Real and equal", "Complex (non-real)", "Real and distinct"],
+        answer: 2,
+        explain: "D = 4 − 20 = −16 < 0, so the roots are non-real complex numbers."
+      },
+      {
+        q: "For what value of k does x² − 6x + k = 0 have equal roots?",
+        topic: "Quadratic Equations",
+        options: ["6", "3", "36", "9"],
+        answer: 3,
+        explain: "Equal roots need D = 36 − 4k = 0, so k = 9."
+      },
+      {
+        q: "The sum and product of the roots of 2x² − 7x + 3 = 0 are",
+        topic: "Quadratic Equations",
+        options: ["Sum 7/2 and product 3/2", "Sum 3/2 and product 7/2", "Sum −7/2 and product 3/2", "Sum 7/2 and product 2/3"],
+        answer: 0,
+        explain: "For ax² + bx + c = 0, the sum is −b/a and the product is c/a."
+      },
+      {
+        q: "A quadratic equation with roots 2 and −3 is",
+        topic: "Quadratic Equations",
+        options: ["x² − 5x − 6 = 0", "x² − x − 6 = 0", "x² + 5x + 6 = 0", "x² + x − 6 = 0"],
+        answer: 3,
+        explain: "(x − 2)(x + 3) = x² + x − 6."
+      },
+      {
+        q: "If α and β are the roots of x² − 4x + 1 = 0, then α² + β² equals",
+        topic: "Quadratic Equations",
+        options: ["15", "18", "16", "14"],
+        answer: 3,
+        explain: "α + β = 4 and αβ = 1, so α² + β² = (α + β)² − 2αβ = 16 − 2 = 14."
+      },
+      {
+        q: "The equation kx² + 4x + 1 = 0 has real roots when",
+        topic: "Quadratic Equations",
+        options: ["k ≤ −4", "k < 4 only", "k ≥ 4", "k ≤ 4 (k ≠ 0)"],
+        answer: 3,
+        explain: "Real roots need D = 16 − 4k ≥ 0, so k ≤ 4. For a quadratic, k ≠ 0."
+      },
+      {
+        q: "The minimum value of x² − 4x + 7 is",
+        topic: "Quadratic Equations",
+        options: ["3", "−3", "7", "4"],
+        answer: 0,
+        explain: "x² − 4x + 7 = (x − 2)² + 3, which is smallest when x = 2."
+      },
+      {
+        q: "The equation (a² − a − 2)x² + (a² − 4)x + (a² − 3a + 2) = 0 has more than two roots when a equals",
+        topic: "Quadratic Equations",
+        options: ["2", "1", "−2", "−1"],
+        answer: 0,
+        explain: "It must be an identity, so all three coefficients are 0. a² − a − 2 = 0 gives a = −1 or 2, a² − 4 = 0 gives a = ±2, a² − 3a + 2 = 0 gives a = 1 or 2. Only a = 2 satisfies all three."
+      },
+      {
+        q: "Which of the following is an irrational number?",
+        topic: "Real Numbers",
+        options: ["√2", "0.75", "√16", "22/7"],
+        answer: 0,
+        explain: "√2 cannot be written as a fraction of two integers. 22/7 and 0.75 are rational, and √16 = 4."
+      },
+      {
+        q: "Which statement is correct?",
+        topic: "Real Numbers",
+        options: ["Every rational number is an integer", "Every integer is a rational number", "π is a rational number", "Every real number is rational"],
+        answer: 1,
+        explain: "The sets are nested as N ⊂ Z ⊂ Q ⊂ R, so every integer is rational. For example 3 = 3/1."
+      },
+      {
+        q: "The recurring decimal 0.272727... as a fraction in its simplest form is",
+        topic: "Real Numbers",
+        options: ["27/90", "3/11", "2/7", "27/100"],
+        answer: 1,
+        explain: "Let x = 0.2727... Then 100x − x = 27, so x = 27/99 = 3/11."
+      },
+      {
+        q: "The ordered property of the real numbers says that for any a and b, exactly one of the following is true:",
+        topic: "Real Numbers",
+        options: ["a < b and a > b", "a < b, a = b or a > b", "a + b = b + a", "a(b + c) = ab + ac"],
+        answer: 1,
+        explain: "Any two real numbers can be compared, and only one of the three relations holds."
+      },
+      {
+        q: "The property that every non-empty subset of R that is bounded above has a least upper bound is called",
+        topic: "Real Numbers",
+        options: ["The closure property", "The completeness property", "The commutative property", "The distributive property"],
+        answer: 1,
+        explain: "The least upper bound (supremum) is what makes the real numbers complete, unlike the rationals."
+      },
+      {
+        q: "The least upper bound of the set S = {x ∈ R : x² < 2} is",
+        topic: "Real Numbers",
+        options: ["2", "1", "√2", "1.5"],
+        answer: 2,
+        explain: "Every element of S is less than √2, and no smaller number is an upper bound. So √2 is the supremum."
+      },
+      {
+        q: "Which of the following inequalities is true?",
+        topic: "Real Numbers",
+        options: ["−1 > 0", "4 > 7", "−7 > −2", "−3 > −5"],
+        answer: 3,
+        explain: "On the number line −3 lies to the right of −5, so −3 is the larger number."
+      },
+      {
+        q: "The set of integers is NOT closed under",
+        topic: "Real Numbers",
+        options: ["Multiplication", "Division", "Addition", "Subtraction"],
+        answer: 1,
+        explain: "The sum, difference and product of integers are integers, but a quotient such as 1 ÷ 2 is not."
+      },
+      {
+        q: "Simplify √50.",
+        topic: "Surds",
+        options: ["10√5", "5√2", "25√2", "2√5"],
+        answer: 1,
+        explain: "√50 = √(25 × 2) = 5√2."
+      },
+      {
+        q: "Simplify √12 + √27.",
+        topic: "Surds",
+        options: ["5√3", "√39", "5√6", "6√3"],
+        answer: 0,
+        explain: "√12 = 2√3 and √27 = 3√3, so the sum is 5√3."
+      },
+      {
+        q: "Rationalise the denominator of 1/√3.",
+        topic: "Surds",
+        options: ["1/3", "3√3", "√3", "√3/3"],
+        answer: 3,
+        explain: "Multiply top and bottom by √3 to get √3/3."
+      },
+      {
+        q: "Rationalise 1/(√5 − 2).",
+        topic: "Surds",
+        options: ["√5 + 4", "(√5 + 2)/9", "√5 + 2", "√5 − 2"],
+        answer: 2,
+        explain: "Multiply by (√5 + 2)/(√5 + 2). The denominator becomes 5 − 4 = 1."
+      },
+      {
+        q: "Simplify (2 + √3)(2 − √3).",
+        topic: "Surds",
+        options: ["7", "1", "4 + √3", "−1"],
+        answer: 1,
+        explain: "This is a difference of two squares: 2² − (√3)² = 4 − 3 = 1."
+      },
+      {
+        q: "Expand (3 + √2)².",
+        topic: "Surds",
+        options: ["9 + 2√2", "11 + 3√2", "11", "11 + 6√2"],
+        answer: 3,
+        explain: "(3 + √2)² = 9 + 6√2 + 2 = 11 + 6√2."
+      },
+      {
+        q: "Simplify √8 × √2.",
+        topic: "Surds",
+        options: ["8", "2", "4", "16"],
+        answer: 2,
+        explain: "√8 × √2 = √16 = 4."
+      },
+      {
+        q: "Simplify 6/√3.",
+        topic: "Surds",
+        options: ["2√6", "3√3", "2√3", "6√3"],
+        answer: 2,
+        explain: "Multiply top and bottom by √3 to get 6√3/3 = 2√3."
+      },
+      {
+        q: "The value of i² is",
+        topic: "Complex Numbers",
+        options: ["−1", "i", "−i", "1"],
+        answer: 0,
+        explain: "The imaginary unit is defined by i = √(−1), so i² = −1."
+      },
+      {
+        q: "The value of i⁷ is",
+        topic: "Complex Numbers",
+        options: ["1", "−1", "i", "−i"],
+        answer: 3,
+        explain: "i⁴ = 1, so i⁷ = i⁴ · i³ = i³ = −i."
+      },
+      {
+        q: "Find (3 + 2i) + (1 − 5i).",
+        topic: "Complex Numbers",
+        options: ["4 + 7i", "2 + 7i", "4 − 3i", "2 − 3i"],
+        answer: 2,
+        explain: "Add the real parts and add the imaginary parts: 3 + 1 = 4 and 2 − 5 = −3."
+      },
+      {
+        q: "Find (2 + 3i)(1 − i).",
+        topic: "Complex Numbers",
+        options: ["5 − i", "−1 + i", "5 + i", "2 + 3i"],
+        answer: 2,
+        explain: "(2 + 3i)(1 − i) = 2 − 2i + 3i − 3i² = 2 + i + 3 = 5 + i."
+      },
+      {
+        q: "The complex conjugate of 3 − 4i is",
+        topic: "Complex Numbers",
+        options: ["4 + 3i", "−3 − 4i", "3 + 4i", "−3 + 4i"],
+        answer: 2,
+        explain: "The conjugate changes the sign of the imaginary part only."
+      },
+      {
+        q: "The modulus of 3 + 4i is",
+        topic: "Complex Numbers",
+        options: ["7", "5", "25", "1"],
+        answer: 1,
+        explain: "|3 + 4i| = √(3² + 4²) = √25 = 5."
+      },
+      {
+        q: "Simplify (1 + i)².",
+        topic: "Complex Numbers",
+        options: ["2i", "2", "−2i", "1 + 2i"],
+        answer: 0,
+        explain: "(1 + i)² = 1 + 2i + i² = 1 + 2i − 1 = 2i."
+      },
+      {
+        q: "Express (2 + i)/(1 − i) in the form a + bi.",
+        topic: "Complex Numbers",
+        options: ["(1 + 3i)/2", "(1 − 3i)/2", "(3 + i)/2", "1 + 3i"],
+        answer: 0,
+        explain: "Multiply top and bottom by the conjugate 1 + i. The numerator is (2 + i)(1 + i) = 1 + 3i and the denominator is 2."
+      },
+      {
+        q: "For z = −5 + 7i, the real part and the imaginary part are",
+        topic: "Complex Numbers",
+        options: ["Real part −5, imaginary part 7i", "Real part −5, imaginary part 7", "Real part 5, imaginary part −7", "Real part 7, imaginary part −5"],
+        answer: 1,
+        explain: "For z = a + bi, the real part is a and the imaginary part is the real number b."
+      },
+      {
+        q: "The argument of z = 1 + i is",
+        topic: "Complex Numbers",
+        options: ["π/3", "π/2", "π/4", "3π/4"],
+        answer: 2,
+        explain: "tan θ = 1/1 = 1 and z is in the first quadrant, so θ = π/4."
+      },
+      {
+        q: "The polar form of 1 + i is",
+        topic: "Complex Numbers",
+        options: ["√2(cos π/4 + i sin π/4)", "cos π/4 + i sin π/4", "2(cos π/4 + i sin π/4)", "√2(cos π/2 + i sin π/2)"],
+        answer: 0,
+        explain: "The modulus is √(1 + 1) = √2 and the argument is π/4."
+      },
+      {
+        q: "The principal argument of z = −1 is",
+        topic: "Complex Numbers",
+        options: ["π/2", "π", "0", "−π/2"],
+        answer: 1,
+        explain: "−1 lies on the negative real axis, at an angle of π from the positive real axis."
+      },
+      {
+        q: "The principal argument of z = −1 − i is",
+        topic: "Complex Numbers",
+        options: ["π/4", "3π/4", "−π/4", "−3π/4"],
+        answer: 3,
+        explain: "The point is in the third quadrant. The reference angle is π/4, so the principal argument is −π + π/4 = −3π/4."
+      },
+      {
+        q: "De Moivre's theorem states that (cos θ + i sin θ)ⁿ equals",
+        topic: "Complex Numbers",
+        options: ["cos θ + i sin nθ", "n cos θ + i n sin θ", "cos nθ + i sin nθ", "cosⁿθ + i sinⁿθ"],
+        answer: 2,
+        explain: "Raising to the power n multiplies the angle by n."
+      },
+      {
+        q: "The value of (1 + i)⁸ is",
+        topic: "Complex Numbers",
+        options: ["16i", "8", "−16", "16"],
+        answer: 3,
+        explain: "(1 + i)² = 2i, so (1 + i)⁸ = (2i)⁴ = 16i⁴ = 16."
+      },
+      {
+        q: "The square roots of −9 are",
+        topic: "Complex Numbers",
+        options: ["±9i", "±3", "3i only", "±3i"],
+        answer: 3,
+        explain: "(3i)² = −9 and (−3i)² = −9."
+      },
+      {
+        q: "The solutions of x² + 4 = 0 are",
+        topic: "Complex Numbers",
+        options: ["x = ±2", "x = ±2i", "x = 2i only", "x = ±4i"],
+        answer: 1,
+        explain: "x² = −4, so x = ±√(−4) = ±2i."
+      },
+      {
+        q: "The solutions of x² − 2x + 5 = 0 are",
+        topic: "Complex Numbers",
+        options: ["2 ± i", "1 ± i", "−1 ± 2i", "1 ± 2i"],
+        answer: 3,
+        explain: "x = (2 ± √(4 − 20))/2 = (2 ± 4i)/2 = 1 ± 2i."
+      },
+      {
+        q: "If z = a + bi, then z · z̄ equals",
+        topic: "Complex Numbers",
+        options: ["a² + b²", "(a + b)²", "a² − b²", "2a"],
+        answer: 0,
+        explain: "(a + bi)(a − bi) = a² − (bi)² = a² + b², which is |z|²."
+      },
+      {
+        q: "The complex number with modulus 2 and argument π/2 is",
+        topic: "Complex Numbers",
+        options: ["2", "2 + 2i", "2i", "−2i"],
+        answer: 2,
+        explain: "2(cos π/2 + i sin π/2) = 2(0 + i) = 2i."
+      },
+      {
+        q: "If (x + 3) + (y − 2)i = 5 + 4i, then",
+        topic: "Complex Numbers",
+        options: ["x = 8 and y = 2", "x = 5 and y = 4", "x = 2 and y = 6", "x = 2 and y = 2"],
+        answer: 2,
+        explain: "Equate real parts: x + 3 = 5, so x = 2. Equate imaginary parts: y − 2 = 4, so y = 6."
+      },
+      {
+        q: "The distance between the points representing z₁ = 1 + 2i and z₂ = 4 + 6i on the Argand diagram is",
+        topic: "Complex Numbers",
+        options: ["7", "25", "5", "√5"],
+        answer: 2,
+        explain: "|z₂ − z₁| = |3 + 4i| = 5."
+      },
+      {
+        q: "Find |(1 + i)(2 − 2i)|.",
+        topic: "Complex Numbers",
+        options: ["8", "2", "4", "2√2"],
+        answer: 2,
+        explain: "|z₁z₂| = |z₁||z₂| = √2 × 2√2 = 4."
+      },
+      {
+        q: "If z = 2 + 3i, then z + z̄ equals",
+        topic: "Complex Numbers",
+        options: ["13", "0", "6i", "4"],
+        answer: 3,
+        explain: "z + z̄ = (2 + 3i) + (2 − 3i) = 4, which is twice the real part."
+      },
+      {
+        q: "The sum of the three cube roots of unity is",
+        topic: "Complex Numbers",
+        options: ["0", "3", "1", "−1"],
+        answer: 0,
+        explain: "The roots 1, ω and ω² satisfy 1 + ω + ω² = 0."
+      },
+      {
+        q: "On the Argand diagram, the point representing −3 + 4i lies in the",
+        topic: "Complex Numbers",
+        options: ["Second quadrant", "First quadrant", "Fourth quadrant", "Third quadrant"],
+        answer: 0,
+        explain: "The real part is negative and the imaginary part is positive, so the point is in the second quadrant."
+      },
+      {
+        q: "The remainder when x³ − 2x² + 3x − 4 is divided by (x − 2) is",
+        topic: "Remainder and Factor Theorems",
+        options: ["−2", "4", "0", "2"],
+        answer: 3,
+        explain: "By the remainder theorem the remainder is f(2) = 8 − 8 + 6 − 4 = 2."
+      },
+      {
+        q: "(x − 1) is a factor of which of the following polynomials?",
+        topic: "Remainder and Factor Theorems",
+        options: ["x³ − 1", "x³ + x + 1", "x² + 1", "x³ + 1"],
+        answer: 0,
+        explain: "By the factor theorem, check f(1) = 0. Only x³ − 1 gives 0 at x = 1."
+      },
+      {
+        q: "If (x + 2) is a factor of x³ + kx² − 4x − 12, then k equals",
+        topic: "Remainder and Factor Theorems",
+        options: ["3", "−3", "6", "12"],
+        answer: 0,
+        explain: "f(−2) = −8 + 4k + 8 − 12 = 4k − 12 = 0, so k = 3."
+      },
+      {
+        q: "The remainder when 2x³ + x² − 5x + 1 is divided by (x + 1) is",
+        topic: "Remainder and Factor Theorems",
+        options: ["3", "5", "−5", "1"],
+        answer: 1,
+        explain: "The remainder is f(−1) = −2 + 1 + 5 + 1 = 5."
+      },
+      {
+        q: "(x − a) is a factor of f(x) if and only if",
+        topic: "Remainder and Factor Theorems",
+        options: ["f(−a) = 0", "f(a) = 1", "f(a) = 0", "f(0) = a"],
+        answer: 2,
+        explain: "This is the factor theorem: a zero remainder when dividing by (x − a)."
+      },
+      {
+        q: "The remainder when a polynomial f(x) is divided by (2x − 1) is",
+        topic: "Remainder and Factor Theorems",
+        options: ["f(2)", "f(1/2)", "f(−1/2)", "f(1)"],
+        answer: 1,
+        explain: "The divisor is zero when x = 1/2, so the remainder is f(1/2)."
+      },
+      {
+        q: "Factorise x³ − 6x² + 11x − 6.",
+        topic: "Remainder and Factor Theorems",
+        options: ["(x + 1)(x + 2)(x + 3)", "(x − 1)(x − 2)(x − 3)", "(x − 1)(x + 2)(x − 3)", "(x − 1)(x − 2)(x + 3)"],
+        answer: 1,
+        explain: "Try x = 1: 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor. Dividing gives x² − 5x + 6 = (x − 2)(x − 3)."
+      },
+      {
+        q: "If (x − 3) is a factor of x² − px + 6, then p equals",
+        topic: "Remainder and Factor Theorems",
+        options: ["−5", "15", "3", "5"],
+        answer: 3,
+        explain: "f(3) = 9 − 3p + 6 = 0, so p = 5."
+      },
+      {
+        q: "The partial fraction form of (3x + 1)/((x − 1)(x + 2)) is",
+        topic: "Partial Fractions",
+        options: ["A/(x − 1) + B/(x + 2)", "(Ax + B)/(x − 1) + C/(x + 2)", "A/(x − 1)² + B/(x + 2)", "A/(x² − 1) + B/(x + 2)"],
+        answer: 0,
+        explain: "Each distinct linear factor in the denominator gets its own constant over that factor."
+      },
+      {
+        q: "Resolve 6x/((x − 1)(x + 2)) into partial fractions.",
+        topic: "Partial Fractions",
+        options: ["2/(x − 1) + 4/(x + 2)", "4/(x − 1) + 2/(x + 2)", "3/(x − 1) + 3/(x + 2)", "2/(x − 1) − 4/(x + 2)"],
+        answer: 0,
+        explain: "Write 6x = A(x + 2) + B(x − 1). Put x = 1 to get 6 = 3A, so A = 2. Put x = −2 to get −12 = −3B, so B = 4."
+      },
+      {
+        q: "When the degree of the numerator is greater than or equal to the degree of the denominator, the first step in forming partial fractions is to",
+        topic: "Partial Fractions",
+        options: ["Carry out a long division", "Put x = 0", "Cross-multiply the fraction", "Factorise the numerator"],
+        answer: 0,
+        explain: "Rule I: divide first to get a quotient plus a proper fraction, then resolve the proper fraction."
+      },
+      {
+        q: "The quotient when x³ + x² + 4x is divided by x² + x − 2 is",
+        topic: "Partial Fractions",
+        options: ["6x", "x", "x + 1", "x²"],
+        answer: 1,
+        explain: "x(x² + x − 2) = x³ + x² − 2x, leaving the remainder 6x."
+      },
+      {
+        q: "To each repeated linear factor (x − a)² in the denominator there correspond partial fractions of the form",
+        topic: "Partial Fractions",
+        options: ["(Ax + B)/(x − a)²", "A/(x − a)² only", "A/(x − a) + B/(x − a)²", "A/(x − a) + B/(x + a)"],
+        answer: 2,
+        explain: "A repeated factor needs one term for each power, up to the highest power."
+      },
+      {
+        q: "An irreducible quadratic factor such as x² + 4 in the denominator corresponds to a partial fraction of the form",
+        topic: "Partial Fractions",
+        options: ["(Ax + B)/(x² + 4)", "A/(x² + 4)", "Ax/(x² + 4)", "A/(x + 2) + B/(x − 2)"],
+        answer: 0,
+        explain: "The numerator over a quadratic factor must be a general linear expression, Ax + B."
+      },
+      {
+        q: "Resolve 1/(x(x + 1)) into partial fractions.",
+        topic: "Partial Fractions",
+        options: ["2/x − 1/(x + 1)", "1/x + 1/(x + 1)", "1/x − 1/(x + 1)", "1/(x + 1) − 1/x"],
+        answer: 2,
+        explain: "1 = A(x + 1) + Bx. Put x = 0 to get A = 1. Put x = −1 to get B = −1."
+      },
+      {
+        q: "Resolve (5x + 3)/((x − 1)(x + 3)) into partial fractions.",
+        topic: "Partial Fractions",
+        options: ["2/(x − 1) − 3/(x + 3)", "3/(x − 1) + 2/(x + 3)", "5/(x − 1) + 3/(x + 3)", "2/(x − 1) + 3/(x + 3)"],
+        answer: 3,
+        explain: "5x + 3 = A(x + 3) + B(x − 1). Put x = 1 to get 8 = 4A, so A = 2. Put x = −3 to get −12 = −4B, so B = 3."
+      },
+      {
+        q: "If (3x + 5)/((x + 1)(x + 2)) = A/(x + 1) + B/(x + 2), then A equals",
+        topic: "Partial Fractions",
+        options: ["3", "2", "1", "−2"],
+        answer: 1,
+        explain: "Multiply through by the denominator and put x = −1: −3 + 5 = A(1), so A = 2. (Also B = 1.)"
+      },
+      {
+        q: "Resolve x/(x − 1)² into partial fractions.",
+        topic: "Partial Fractions",
+        options: ["1/(x − 1) − 1/(x − 1)²", "1/(x − 1)² + 2/(x − 1)", "x/(x − 1) + 1/(x − 1)²", "1/(x − 1) + 1/(x − 1)²"],
+        answer: 3,
+        explain: "x = A(x − 1) + B. Comparing x gives A = 1. Putting x = 1 gives B = 1."
+      },
+      {
+        q: "aᵐ × aⁿ equals",
+        topic: "Indices and Logarithms",
+        options: ["(2a)ᵐ⁺ⁿ", "aᵐⁿ", "aᵐ⁻ⁿ", "aᵐ⁺ⁿ"],
+        answer: 3,
+        explain: "When multiplying powers of the same base, add the indices."
+      },
+      {
+        q: "(aᵐ)ⁿ equals",
+        topic: "Indices and Logarithms",
+        options: ["aᵐⁿ", "aᵐ⁻ⁿ", "aᵐ⁺ⁿ", "aᵐ + aⁿ"],
+        answer: 0,
+        explain: "A power of a power multiplies the indices."
+      },
+      {
+        q: "The value of 64^(4/3) is",
+        topic: "Indices and Logarithms",
+        options: ["192", "256", "4096", "16"],
+        answer: 1,
+        explain: "64^(1/3) = 4, and 4⁴ = 256."
+      },
+      {
+        q: "Simplify (3ᵐ − 3ᵐ⁺¹)/(4 × 3ᵐ − 3ᵐ).",
+        topic: "Indices and Logarithms",
+        options: ["−1/3", "1/3", "2/3", "−2/3"],
+        answer: 3,
+        explain: "Factor out 3ᵐ: 3ᵐ(1 − 3)/(3ᵐ(4 − 1)) = −2/3."
+      },
+      {
+        q: "Solve 2ˣ = 8.",
+        topic: "Indices and Logarithms",
+        options: ["x = 6", "x = 2", "x = 3", "x = 4"],
+        answer: 2,
+        explain: "8 = 2³, so x = 3."
+      },
+      {
+        q: "The value of log₂ 32 is",
+        topic: "Indices and Logarithms",
+        options: ["16", "4", "5", "6"],
+        answer: 2,
+        explain: "2⁵ = 32, so log₂ 32 = 5."
+      },
+      {
+        q: "The value of log₁₀ 0.001 is",
+        topic: "Indices and Logarithms",
+        options: ["−2", "3", "−3", "−1/3"],
+        answer: 2,
+        explain: "0.001 = 10⁻³, so log₁₀ 0.001 = −3."
+      },
+      {
+        q: "log₁₀ 2 + log₁₀ 5 equals",
+        topic: "Indices and Logarithms",
+        options: ["1", "7", "10", "log₁₀ 7"],
+        answer: 0,
+        explain: "By the product rule, log 2 + log 5 = log 10 = 1."
+      },
+      {
+        q: "Which statement is TRUE for logarithms?",
+        topic: "Indices and Logarithms",
+        options: ["logₐ(xy) = logₐ x + logₐ y", "logₐ(x − y) = logₐ x − logₐ y", "logₐ(x + y) = logₐ x + logₐ y", "logₐ(x/y) = (logₐ x)/(logₐ y)"],
+        answer: 0,
+        explain: "There is a product rule and a quotient rule, but no sum or difference rule for logarithms."
+      },
+      {
+        q: "For a > 0 and a ≠ 1, the value of logₐ a is",
+        topic: "Indices and Logarithms",
+        options: ["0", "Undefined", "a", "1"],
+        answer: 3,
+        explain: "By definition, a¹ = a, so logₐ a = 1."
+      },
+      {
+        q: "Using the change of base formula, log₂ 7 correct to 4 decimal places is",
+        topic: "Indices and Logarithms",
+        options: ["2.3219", "0.3562", "3.5000", "2.8074"],
+        answer: 3,
+        explain: "log₂ 7 = log₁₀ 7 / log₁₀ 2 = 0.8451 / 0.3010 ≈ 2.8074."
+      },
+      {
+        q: "Simplify 5^(−3 log₅ 2).",
+        topic: "Indices and Logarithms",
+        options: ["1/8", "1/6", "−6", "8"],
+        answer: 0,
+        explain: "5^(−3 log₅ 2) = 5^(log₅ 2⁻³) = 2⁻³ = 1/8, by the inverse law."
+      },
+      {
+        q: "Solve logₐ(5x − 6) + logₐ(2x + 3) = logₐ(10x² − 3x − 5).",
+        topic: "Indices and Logarithms",
+        options: ["x = 1", "x = 6/13", "x = 13/3", "x = 13/6"],
+        answer: 3,
+        explain: "The left side equals logₐ(10x² + 3x − 18). Equating the arguments gives 10x² − 3x − 5 = 10x² + 3x − 18, so 6x = 13."
+      },
+      {
+        q: "Solve 4ˣ − 6(2ˣ) − 7 = 0.",
+        topic: "Indices and Logarithms",
+        options: ["x = log₇ 2", "x = log₂ 7", "x = 7", "x = 3"],
+        answer: 1,
+        explain: "Let y = 2ˣ, so y² − 6y − 7 = 0 and y = 7 or −1. Since 2ˣ cannot be negative, 2ˣ = 7 and x = log₂ 7."
+      },
+      {
+        q: "Solve (eˣ + e⁻ˣ)/2 = 1.",
+        topic: "Indices and Logarithms",
+        options: ["x = 1", "x = ln 2", "x = e", "x = 0"],
+        answer: 3,
+        explain: "Multiply by eˣ and let y = eˣ: y² − 2y + 1 = 0, so y = 1 and x = 0."
+      },
+      {
+        q: "Solve 3²ˣ + 3ˣ⁺¹ − 4 = 0.",
+        topic: "Indices and Logarithms",
+        options: ["x = −1", "x = log₃ 4", "x = 0", "x = 1"],
+        answer: 2,
+        explain: "Let y = 3ˣ, so y² + 3y − 4 = 0, giving y = 1 or −4. Only y = 1 works, so x = 0."
+      },
+      {
+        q: "Solve (∛2)^(2−x) = 2^(x²).",
+        topic: "Indices and Logarithms",
+        options: ["x = 2/3 or x = −1", "x = 2/3 only", "x = −2 or x = 1/3", "x = 1 or x = −2/3"],
+        answer: 0,
+        explain: "∛2 = 2^(1/3), so (2−x)/3 = x². This gives 3x² + x − 2 = 0, so (3x − 2)(x + 1) = 0."
+      },
+      {
+        q: "The value of (ln 8)/(ln 4) is",
+        topic: "Indices and Logarithms",
+        options: ["1/2", "3/2", "4", "2"],
+        answer: 1,
+        explain: "ln 8 = 3 ln 2 and ln 4 = 2 ln 2, so the ratio is 3/2. It is not equal to ln 2."
+      },
+      {
+        q: "The 10th term of the arithmetic progression 3, 7, 11, ... is",
+        topic: "Sequences and Series",
+        options: ["43", "40", "39", "35"],
+        answer: 2,
+        explain: "aₙ = a + (n − 1)d = 3 + 9 × 4 = 39."
+      },
+      {
+        q: "The sum of the first 20 terms of the arithmetic progression 2, 5, 8, ... is",
+        topic: "Sequences and Series",
+        options: ["610", "590", "1220", "620"],
+        answer: 0,
+        explain: "Sₙ = (n/2)[2a + (n − 1)d] = 10[4 + 57] = 610."
+      },
+      {
+        q: "The 5th term of the geometric progression 2, 6, 18, ... is",
+        topic: "Sequences and Series",
+        options: ["486", "162", "32", "54"],
+        answer: 1,
+        explain: "aₙ = arⁿ⁻¹ = 2 × 3⁴ = 162."
+      },
+      {
+        q: "The sum to infinity of 1 + 1/2 + 1/4 + 1/8 + ... is",
+        topic: "Sequences and Series",
+        options: ["4", "2", "It does not exist", "3/2"],
+        answer: 1,
+        explain: "For |r| < 1, S∞ = a/(1 − r) = 1/(1 − 1/2) = 2."
+      },
+      {
+        q: "1 + 2 + 3 + ... + n equals",
+        topic: "Sequences and Series",
+        options: ["n(n + 1)/2", "n²/2", "n(n − 1)/2", "n(n + 1)"],
+        answer: 0,
+        explain: "This is the sum of an arithmetic progression with a = 1 and d = 1."
+      },
+      {
+        q: "The common ratio of the geometric progression 81, 27, 9, ... is",
+        topic: "Sequences and Series",
+        options: ["1/3", "−3", "3", "1/9"],
+        answer: 0,
+        explain: "27/81 = 1/3."
+      },
+      {
+        q: "The geometric mean of 4 and 9 is",
+        topic: "Sequences and Series",
+        options: ["36", "13", "6.5", "6"],
+        answer: 3,
+        explain: "√(4 × 9) = √36 = 6."
+      },
+      {
+        q: "The sum of the first 5 terms of the geometric progression 3, 6, 12, ... is",
+        topic: "Sequences and Series",
+        options: ["96", "90", "93", "48"],
+        answer: 2,
+        explain: "Sₙ = a(rⁿ − 1)/(r − 1) = 3(2⁵ − 1)/1 = 93."
+      },
+      {
+        q: "Three numbers in arithmetic progression have sum 15 and product 105. The numbers are",
+        topic: "Sequences and Series",
+        options: ["2, 5, 8", "3, 5, 7", "4, 5, 6", "1, 5, 9"],
+        answer: 1,
+        explain: "Let the numbers be 5 − d, 5, 5 + d. Then 5(25 − d²) = 105, so d = 2."
+      },
+      {
+        q: "The sum 1² + 2² + 3² + ... + n² equals",
+        topic: "Sequences and Series",
+        options: ["n²(n + 1)²/4", "n(n + 1)/2", "n(n + 1)(2n + 1)/6", "n(n + 1)(2n + 1)/3"],
+        answer: 2,
+        explain: "This is the standard formula for the sum of the first n squares."
+      },
+      {
+        q: "The two main steps in a proof by mathematical induction are",
+        topic: "Mathematical Induction",
+        options: ["Verify the statement for many values of n by trial", "Prove the statement for n = 1 and n = 2 only", "Prove the statement for n = 1, then show that its truth for n = k implies its truth for n = k + 1", "Prove the statement for n = k + 1 without any assumption"],
+        answer: 2,
+        explain: "Induction needs a base case and an inductive step. Checking several cases is not a proof."
+      },
+      {
+        q: "When proving 1 + 4 + 7 + ... + (3n − 2) = n(3n − 1)/2, both sides equal what when n = 1?",
+        topic: "Mathematical Induction",
+        options: ["2", "3", "1", "0"],
+        answer: 2,
+        explain: "LHS = 3(1) − 2 = 1 and RHS = 1 × 2/2 = 1."
+      },
+      {
+        q: "In proving 1² + 2² + ... + n² = n(n + 1)(2n + 1)/6 by induction, the right-hand side for n = k + 1 is",
+        topic: "Mathematical Induction",
+        options: ["(k + 2)(k + 3)(2k + 5)/6", "(k + 1)(k + 1)(2k + 1)/6", "(k + 1)(k + 2)(2k + 3)/6", "(k + 1)(k)(2k + 1)/6"],
+        answer: 2,
+        explain: "Replace n by k + 1 everywhere: (k + 1)((k + 1) + 1)(2(k + 1) + 1)/6."
+      },
+      {
+        q: "For every positive integer n, the number n³ + 2n is divisible by",
+        topic: "Mathematical Induction",
+        options: ["2", "3", "5", "4"],
+        answer: 1,
+        explain: "n = 1 gives 3, n = 2 gives 12 and n = 3 gives 33. Induction shows 3 always divides it."
+      },
+      {
+        q: "For every positive integer n, the number 6ⁿ − 1 is divisible by",
+        topic: "Mathematical Induction",
+        options: ["5", "7", "3", "6"],
+        answer: 0,
+        explain: "6ⁿ − 1 = (6 − 1)(6ⁿ⁻¹ + ... + 1), so 5 always divides it. For n = 1 it equals 5."
+      },
+      {
+        q: "The sum 1³ + 2³ + 3³ equals (using n²(n + 1)²/4 with n = 3)",
+        topic: "Mathematical Induction",
+        options: ["18", "36", "27", "14"],
+        answer: 1,
+        explain: "1 + 8 + 27 = 36, and 9 × 16/4 = 36."
+      },
+      {
+        q: "In an induction proof, the assumption that the statement is true for n = k is called",
+        topic: "Mathematical Induction",
+        options: ["The contradiction", "The conclusion", "The base case", "The induction hypothesis"],
+        answer: 3,
+        explain: "We assume the case n = k, then use it to prove the case n = k + 1."
+      },
+      {
+        q: "By induction, the sum 1 + 3 + 5 + ... + (2n − 1) equals",
+        topic: "Mathematical Induction",
+        options: ["2n²", "n²", "n(n + 1)", "n² + 1"],
+        answer: 1,
+        explain: "For n = 1 the sum is 1 = 1². Adding (2k + 1) to k² gives (k + 1)²."
+      },
+      {
+        q: "There are 5 routes from station A to B and 4 routes from B to C. The number of ways of going from A to C through B is",
+        topic: "Permutation and Combination",
+        options: ["9", "25", "20", "1"],
+        answer: 2,
+        explain: "By the rule of product, 5 × 4 = 20."
+      },
+      {
+        q: "A hall has 12 gates. In how many ways can a man enter through one gate and leave through a different gate?",
+        topic: "Permutation and Combination",
+        options: ["23", "24", "144", "132"],
+        answer: 3,
+        explain: "There are 12 ways to enter and then 11 different gates to leave, so 12 × 11 = 132."
+      },
+      {
+        q: "The value of ⁵P₂ is",
+        topic: "Permutation and Combination",
+        options: ["20", "32", "25", "10"],
+        answer: 0,
+        explain: "⁵P₂ = 5!/3! = 5 × 4 = 20."
+      },
+      {
+        q: "The value of ⁶C₂ is",
+        topic: "Permutation and Combination",
+        options: ["12", "30", "15", "36"],
+        answer: 2,
+        explain: "⁶C₂ = 6!/(2! 4!) = (6 × 5)/2 = 15."
+      },
+      {
+        q: "The number of different arrangements of the letters of the word BOOK is",
+        topic: "Permutation and Combination",
+        options: ["8", "12", "6", "24"],
+        answer: 1,
+        explain: "There are 4 letters with O repeated twice, so the number of arrangements is 4!/2! = 12."
+      },
+      {
+        q: "In how many ways can 5 students be arranged in a row?",
+        topic: "Permutation and Combination",
+        options: ["24", "25", "120", "60"],
+        answer: 2,
+        explain: "5! = 5 × 4 × 3 × 2 × 1 = 120."
+      },
+      {
+        q: "In how many ways can a committee of 3 be chosen from 8 people?",
+        topic: "Permutation and Combination",
+        options: ["24", "112", "56", "336"],
+        answer: 2,
+        explain: "Order does not matter, so use ⁸C₃ = 8!/(3! 5!) = 56."
+      },
+      {
+        q: "The value of ⁹C₇ is",
+        topic: "Permutation and Combination",
+        options: ["63", "18", "72", "36"],
+        answer: 3,
+        explain: "ⁿCᵣ = ⁿCₙ₋ᵣ, so ⁹C₇ = ⁹C₂ = (9 × 8)/2 = 36."
+      },
+      {
+        q: "In how many ways can 5 people be seated around a circular table?",
+        topic: "Permutation and Combination",
+        options: ["60", "120", "12", "24"],
+        answer: 3,
+        explain: "For circular arrangements of n people the number is (n − 1)! = 4! = 24."
+      },
+      {
+        q: "How many 3-digit numbers can be formed from the digits 1, 2, 3, 4, 5 if no digit is repeated?",
+        topic: "Permutation and Combination",
+        options: ["60", "120", "125", "10"],
+        answer: 0,
+        explain: "⁵P₃ = 5 × 4 × 3 = 60."
+      },
+      {
+        q: "The number of arrangements of the letters of the word MATHEMATICS is",
+        topic: "Permutation and Combination",
+        options: ["9979200", "4989600", "19958400", "39916800"],
+        answer: 1,
+        explain: "There are 11 letters with M, A and T each appearing twice. The number is 11!/(2! 2! 2!) = 4989600."
+      },
+      {
+        q: "If ⁿC₂ = 45, then n equals",
+        topic: "Permutation and Combination",
+        options: ["15", "9", "10", "11"],
+        answer: 2,
+        explain: "n(n − 1)/2 = 45 gives n² − n − 90 = 0, so (n − 10)(n + 9) = 0 and n = 10."
+      },
+      {
+        q: "A committee of 4 is to be chosen from 5 men and 4 women with exactly 2 women. The number of ways is",
+        topic: "Permutation and Combination",
+        options: ["30", "40", "60", "126"],
+        answer: 2,
+        explain: "Choose 2 women from 4 and 2 men from 5: ⁴C₂ × ⁵C₂ = 6 × 10 = 60."
+      },
+      {
+        q: "The value of 0! is",
+        topic: "Permutation and Combination",
+        options: ["Infinity", "1", "0", "Undefined"],
+        answer: 1,
+        explain: "By definition 0! = 1."
+      },
+      {
+        q: "The coefficient of x² in the expansion of (1 + x)⁵ is",
+        topic: "Binomial Theorem",
+        options: ["20", "5", "10", "15"],
+        answer: 2,
+        explain: "The coefficient is ⁵C₂ = 10."
+      },
+      {
+        q: "The expansion of (a + b)ⁿ has how many terms?",
+        topic: "Binomial Theorem",
+        options: ["n − 1", "n", "n + 1", "2n"],
+        answer: 2,
+        explain: "The powers of b run from 0 to n, which gives n + 1 terms."
+      },
+      {
+        q: "The general term (the (r + 1)th term) in the expansion of (a + b)ⁿ is",
+        topic: "Binomial Theorem",
+        options: ["ⁿCᵣ aʳ bⁿ⁺ʳ", "ⁿCᵣ₊₁ aⁿ⁻ʳ bʳ", "ⁿCᵣ aⁿ⁺ʳ bʳ", "ⁿCᵣ aⁿ⁻ʳ bʳ"],
+        answer: 3,
+        explain: "Term r + 1 has ⁿCᵣ as its coefficient, with the power of a falling and the power of b rising."
+      },
+      {
+        q: "The coefficient of x³ in (1 + 2x)⁵ is",
+        topic: "Binomial Theorem",
+        options: ["160", "10", "40", "80"],
+        answer: 3,
+        explain: "The term is ⁵C₃ (2x)³ = 10 × 8x³ = 80x³."
+      },
+      {
+        q: "Expand (2x − 1)³.",
+        topic: "Binomial Theorem",
+        options: ["2x³ − 3x² + 3x − 1", "8x³ + 12x² + 6x + 1", "8x³ − 6x² + 3x − 1", "8x³ − 12x² + 6x − 1"],
+        answer: 3,
+        explain: "Using the binomial theorem, (2x − 1)³ = 8x³ − 3(4x²) + 3(2x) − 1."
+      },
+      {
+        q: "The sum of all the binomial coefficients in the expansion of (1 + x)⁶ is",
+        topic: "Binomial Theorem",
+        options: ["64", "32", "36", "128"],
+        answer: 0,
+        explain: "Put x = 1: the sum of the coefficients is 2ⁿ = 2⁶ = 64."
+      },
+      {
+        q: "The term independent of x in the expansion of (x + 1/x)⁴ is",
+        topic: "Binomial Theorem",
+        options: ["6", "1", "8", "4"],
+        answer: 0,
+        explain: "The general term is ⁴Cᵣ x⁴⁻ʳ x⁻ʳ = ⁴Cᵣ x⁴⁻²ʳ. It is independent of x when r = 2, giving ⁴C₂ = 6."
+      },
+      {
+        q: "The middle term in the expansion of (1 + x)⁶ is",
+        topic: "Binomial Theorem",
+        options: ["15x³", "20x²", "6x³", "20x³"],
+        answer: 3,
+        explain: "There are 7 terms, so the middle one is the 4th term, ⁶C₃ x³ = 20x³."
+      },
+      {
+        q: "Using the binomial expansion, (1.01)⁴ is approximately, to 4 decimal places,",
+        topic: "Binomial Theorem",
+        options: ["1.0610", "1.0406", "1.0400", "1.0404"],
+        answer: 1,
+        explain: "(1 + 0.01)⁴ = 1 + 4(0.01) + 6(0.01)² + ... = 1 + 0.04 + 0.0006 + ... ≈ 1.0406."
+      },
+      {
+        q: "If A = [1 2; 3 4] and B = [0 1; 1 0], then A + B is",
+        topic: "Matrices and Determinants",
+        options: ["[1 3; 4 4]", "[1 1; 2 4]", "[1 3; 4 5]", "[0 2; 3 0]"],
+        answer: 0,
+        explain: "Add the corresponding entries of the two matrices."
+      },
+      {
+        q: "If A = [1 2; 3 4], then 2A is",
+        topic: "Matrices and Determinants",
+        options: ["[1 4; 9 16]", "[2 4; 6 8]", "[3 4; 5 6]", "[2 2; 6 8]"],
+        answer: 1,
+        explain: "Multiplying a matrix by a scalar multiplies every entry by that scalar."
+      },
+      {
+        q: "If A = [1 2; 3 4] and B = [0 1; 1 0], then AB is",
+        topic: "Matrices and Determinants",
+        options: ["[1 3; 4 4]", "[2 1; 4 3]", "[0 2; 3 0]", "[3 4; 1 2]"],
+        answer: 1,
+        explain: "Row 1 of A times the columns of B gives 1(0) + 2(1) = 2 and 1(1) + 2(0) = 1. Row 2 gives 4 and 3."
+      },
+      {
+        q: "For the matrices A = [1 2; 3 4] and B = [0 1; 1 0], which statement is true?",
+        topic: "Matrices and Determinants",
+        options: ["AB ≠ BA", "AB is undefined", "BA is undefined", "AB = BA"],
+        answer: 0,
+        explain: "Here AB = [2 1; 4 3] but BA = [3 4; 1 2]. In general matrix multiplication is not commutative."
+      },
+      {
+        q: "The transpose of a 2 × 3 matrix is a",
+        topic: "Matrices and Determinants",
+        options: ["3 × 3 matrix", "3 × 2 matrix", "2 × 3 matrix", "2 × 2 matrix"],
+        answer: 1,
+        explain: "Transposing swaps rows and columns, so the dimensions swap."
+      },
+      {
+        q: "If A is a 2 × 3 matrix and B is a 3 × 4 matrix, the product AB is a",
+        topic: "Matrices and Determinants",
+        options: ["3 × 3 matrix", "6 × 12 matrix", "2 × 4 matrix", "4 × 2 matrix"],
+        answer: 2,
+        explain: "The inner dimensions (3 and 3) match, and the product has the outer dimensions 2 × 4."
+      },
+      {
+        q: "If A is a square matrix and I is the identity matrix of the same order, then AI equals",
+        topic: "Matrices and Determinants",
+        options: ["A⁻¹", "I", "A", "0"],
+        answer: 2,
+        explain: "The identity matrix leaves any matrix of matching size unchanged under multiplication."
+      },
+      {
+        q: "The rank of the matrix [1 2 3; 2 3 4; 3 5 7] is",
+        topic: "Matrices and Determinants",
+        options: ["0", "3", "1", "2"],
+        answer: 3,
+        explain: "Its determinant is 0, so the rank is less than 3. The 2 × 2 minor with rows and columns 1 and 2 is −1, which is not zero, so the rank is 2."
+      },
+      {
+        q: "A square matrix A is singular if",
+        topic: "Matrices and Determinants",
+        options: ["A = I", "|A| = 0", "|A| = 1", "|A| ≠ 0"],
+        answer: 1,
+        explain: "A singular matrix has a zero determinant, so it has no inverse."
+      },
+      {
+        q: "The inverse of the matrix [2 1; 5 3] is",
+        topic: "Matrices and Determinants",
+        options: ["[2 −1; −5 3]", "[3 −1; −5 2]", "[3 1; 5 2]", "[−3 1; 5 −2]"],
+        answer: 1,
+        explain: "The determinant is 6 − 5 = 1. Swap the diagonal entries and change the signs of the others."
+      },
+      {
+        q: "A matrix A is symmetric if",
+        topic: "Matrices and Determinants",
+        options: ["Aᵀ = A", "Aᵀ = −A", "A⁻¹ = A", "A² = A"],
+        answer: 0,
+        explain: "A symmetric matrix equals its own transpose."
+      },
+      {
+        q: "The determinant of [3 2; 1 4] is",
+        topic: "Matrices and Determinants",
+        options: ["10", "5", "14", "−10"],
+        answer: 0,
+        explain: "3(4) − 2(1) = 12 − 2 = 10."
+      },
+      {
+        q: "The determinant of [1 2 3; 0 1 4; 0 0 2] is",
+        topic: "Matrices and Determinants",
+        options: ["1", "2", "0", "6"],
+        answer: 1,
+        explain: "For a triangular matrix the determinant is the product of the diagonal entries: 1 × 1 × 2 = 2."
+      },
+      {
+        q: "If two rows of a determinant are identical, its value is",
+        topic: "Matrices and Determinants",
+        options: ["0", "2", "1", "Undefined"],
+        answer: 0,
+        explain: "Subtracting one identical row from the other gives a row of zeros, so the determinant is 0."
+      },
+      {
+        q: "The determinant of [2 0 −2; 1 −1 3; 3 1 −1] is",
+        topic: "Matrices and Determinants",
+        options: ["12", "−12", "8", "−8"],
+        answer: 1,
+        explain: "Expanding along the first row: 2[(−1)(−1) − 3(1)] − 0 + (−2)[1(1) − (−1)(3)] = 2(−2) − 2(4) = −12."
+      },
+      {
+        q: "If |A| = 3 and |B| = −2, then |AB| equals",
+        topic: "Matrices and Determinants",
+        options: ["−6", "1", "6", "−5"],
+        answer: 0,
+        explain: "The determinant of a product is the product of the determinants: 3 × (−2) = −6."
+      },
+      {
+        q: "Interchanging two rows of a determinant",
+        topic: "Matrices and Determinants",
+        options: ["Makes its value zero", "Leaves its value unchanged", "Multiplies its value by −1", "Doubles its value"],
+        answer: 2,
+        explain: "A row interchange changes the sign of the determinant."
+      },
+      {
+        q: "Solving 2x₁ − 2x₃ = 24, x₁ − x₂ + 3x₃ = −12, 3x₁ + x₂ − x₃ = 6 gives (x₁, x₂, x₃) =",
+        topic: "Matrices and Determinants",
+        options: ["(3, 12, 9)", "(3, −12, −9)", "(−3, −12, −9)", "(12, 3, −9)"],
+        answer: 1,
+        explain: "Use x = A⁻¹b with the inverse of the coefficient matrix. Check in the first equation: 2(3) − 2(−9) = 24."
+      },
+      {
+        q: "The solution of x₁ − x₃ = 3, 2x₁ + x₂ + x₃ = 6, −2x₁ − x₃ = −3 is (x₁, x₂, x₃) =",
+        topic: "Matrices and Determinants",
+        options: ["(2, 3, −1)", "(3, 2, −1)", "(−2, 3, 1)", "(2, −3, 1)"],
+        answer: 0,
+        explain: "Substitute (2, 3, −1): 2 + 1 = 3, 4 + 3 − 1 = 6 and −4 + 1 = −3. All three equations hold."
+      },
+      {
+        q: "Two linear equations in x and y whose graphs are parallel lines have",
+        topic: "Matrices and Determinants",
+        options: ["A unique solution", "Infinitely many solutions", "No solution", "Exactly two solutions"],
+        answer: 2,
+        explain: "Parallel lines never meet, so there is no common point and the system is inconsistent."
+      },
+      {
+        q: "The vectors [1, 2] and [2, 4] are",
+        topic: "Matrices and Determinants",
+        options: ["Linearly independent", "Zero vectors", "Perpendicular", "Linearly dependent"],
+        answer: 3,
+        explain: "[2, 4] = 2[1, 2], so a combination 2[1, 2] − [2, 4] = 0 exists with not all coefficients zero."
+      },
+      {
+        q: "The value of cos 60° + sin 30° is",
+        topic: "Trigonometry",
+        options: ["2", "√3/2", "1", "1/2"],
+        answer: 2,
+        explain: "cos 60° = 1/2 and sin 30° = 1/2."
+      },
+      {
+        q: "Which of the following is a trigonometric identity?",
+        topic: "Trigonometry",
+        options: ["sin θ + cos θ = 1", "1 + tan²θ = cosec²θ", "1 + cot²θ = sec²θ", "1 + tan²θ = sec²θ"],
+        answer: 3,
+        explain: "Dividing sin²θ + cos²θ = 1 by cos²θ gives tan²θ + 1 = sec²θ."
+      },
+      {
+        q: "135° expressed in radians is",
+        topic: "Trigonometry",
+        options: ["5π/6", "3π/4", "π/4", "2π/3"],
+        answer: 1,
+        explain: "135° = 135 × π/180 = 3π/4."
+      },
+      {
+        q: "sin(A + B) equals",
+        topic: "Trigonometry",
+        options: ["cos A cos B − sin A sin B", "sin A cos B + cos A sin B", "sin A cos B − cos A sin B", "sin A sin B + cos A cos B"],
+        answer: 1,
+        explain: "This is the addition formula for sine."
+      },
+      {
+        q: "The solutions of sin θ = 1/2 for 0° ≤ θ ≤ 360° are",
+        topic: "Trigonometry",
+        options: ["60° and 120°", "30° and 210°", "30° and 150°", "150° and 330°"],
+        answer: 2,
+        explain: "Sine is positive in the first and second quadrants, so θ = 30° or 180° − 30° = 150°."
+      },
+      {
+        q: "The value of tan 45° + tan 135° is",
+        topic: "Trigonometry",
+        options: ["2", "0", "1", "−2"],
+        answer: 1,
+        explain: "tan 45° = 1 and tan 135° = −1."
+      },
+      {
+        q: "cos 2θ is equal to",
+        topic: "Trigonometry",
+        options: ["2sin²θ − 1", "2cos θ − 1", "cos²θ + sin²θ", "2cos²θ − 1"],
+        answer: 3,
+        explain: "From cos 2θ = cos²θ − sin²θ and sin²θ = 1 − cos²θ we get 2cos²θ − 1."
+      },
+      {
+        q: "If sin θ = 3/5 and θ is acute, then cos θ equals",
+        topic: "Trigonometry",
+        options: ["4/5", "3/4", "5/4", "2/5"],
+        answer: 0,
+        explain: "cos²θ = 1 − 9/25 = 16/25, and cos θ is positive for an acute angle."
+      },
+      {
+        q: "The period of y = sin x is",
+        topic: "Trigonometry",
+        options: ["π/2", "2π", "4π", "π"],
+        answer: 1,
+        explain: "The sine graph repeats itself every 2π radians."
+      },
+      {
+        q: "The exact value of sin 75° is",
+        topic: "Trigonometry",
+        options: ["√3/2", "(√6 − √2)/4", "(√6 + √2)/4", "(√3 + 1)/2"],
+        answer: 2,
+        explain: "sin(45° + 30°) = sin 45° cos 30° + cos 45° sin 30° = (√6 + √2)/4."
+      },
+      {
+        "q": "Which statement about the set {∅} is correct?",
+        "topic": "Set Theory",
+        "options": [
+          "It has exactly one element",
+          "It is the empty set",
+          "It has no subsets",
+          "It has exactly two elements"
+        ],
+        "answer": 0,
+        "explain": "{∅} contains one element, namely the empty set."
+      },
+      {
+        "q": "Two sets are equivalent when they",
+        "topic": "Set Theory",
+        "options": [
+          "have exactly the same elements",
+          "have the same number of elements",
+          "have no common element",
+          "are both infinite"
+        ],
+        "answer": 1,
+        "explain": "Equivalent means same cardinality; equal means same elements."
+      },
+      {
+        "q": "In a survey of 100 students, 45 read A, 40 read B, 30 read C, 15 read A and B, 10 read A and C, 12 read B and C, and 5 read all three. How many read none?",
+        "topic": "Set Theory",
+        "options": [
+          "83",
+          "12",
+          "17",
+          "22"
+        ],
+        "answer": 2,
+        "explain": "At least one = 45+40+30−15−10−12+5 = 83, so none = 17."
+      },
+      {
+        "q": "100 students: n(A)=45, n(B)=40, n(C)=30, n(A∩B)=15, n(A∩C)=10, n(B∩C)=12, n(A∩B∩C)=5. How many read exactly one?",
+        "topic": "Set Theory",
+        "options": [
+          "61",
+          "22",
+          "83",
+          "56"
+        ],
+        "answer": 3,
+        "explain": "Only A = 25, only B = 18, only C = 13, total 56."
+      },
+      {
+        "q": "Everyone in a group of 60 likes tea (35), coffee (30) or juice (25). Tea and coffee 15, tea and juice 10, coffee and juice 8. How many like all three?",
+        "topic": "Set Theory",
+        "options": [
+          "3",
+          "5",
+          "7",
+          "0"
+        ],
+        "answer": 0,
+        "explain": "60 = 35+30+25−15−10−8+x, so x = 3."
+      },
+      {
+        "q": "If n(U)=50, n(A′)=28, n(B′)=30 and n((A∩B)′)=42, then n(A∪B) is",
+        "topic": "Set Theory",
+        "options": [
+          "42",
+          "34",
+          "8",
+          "16"
+        ],
+        "answer": 1,
+        "explain": "n(A)=22, n(B)=20, n(A∩B)=8, so n(A∪B)=34."
+      },
+      {
+        "q": "If A = {x ∈ Z : |x| < 4} and B = {x ∈ Z : −1 ≤ x ≤ 5}, then A △ B is",
+        "topic": "Set Theory",
+        "options": [
+          "{−1, 0, 1, 2, 3}",
+          "{−4, −3, −2, 4, 5}",
+          "{−3, −2, 4, 5}",
+          "{−3, −2}"
+        ],
+        "answer": 2,
+        "explain": "A\\B = {−3,−2} and B\\A = {4,5}."
+      },
+      {
+        "q": "The inverse of f(x) = 3x − 5 is",
+        "topic": "Set Theory",
+        "options": [
+          "(x − 5)/3",
+          "3x + 5",
+          "1/(3x − 5)",
+          "(x + 5)/3"
+        ],
+        "answer": 3,
+        "explain": "Solve y = 3x − 5 for x: x = (y+5)/3."
+      },
+      {
+        "q": "If f(x) = 2x + 1 and g(x) = x², then (g ∘ f)(x) is",
+        "topic": "Set Theory",
+        "options": [
+          "4x² + 4x + 1",
+          "2x² + 1",
+          "4x² + 1",
+          "2x³ + x²"
+        ],
+        "answer": 0,
+        "explain": "g(f(x)) = (2x+1)²."
+      },
+      {
+        "q": "Solve −3 < 5 − 3x ≤ 11.",
+        "topic": "Inequalities",
+        "options": [
+          "−2 < x ≤ 8/3",
+          "−2 ≤ x < 8/3",
+          "x < −2",
+          "−8/3 < x ≤ 2"
+        ],
+        "answer": 1,
+        "explain": "The first part gives x < 8/3 and the second x ≥ −2."
+      },
+      {
+        "q": "Find x satisfying both 2(3 − x) > 9 and (x+1)/2 + (2x−1)/3 ≥ 1.",
+        "topic": "Inequalities",
+        "options": [
+          "x < −3/2",
+          "x ≥ 5/7",
+          "No value of x",
+          "−3/2 < x ≤ 5/7"
+        ],
+        "answer": 2,
+        "explain": "x < −3/2 and x ≥ 5/7 cannot both hold."
+      },
+      {
+        "q": "Solve (2x + 1)/(x + 2) > 1/2.",
+        "topic": "Inequalities",
+        "options": [
+          "−2 < x < 0",
+          "x > −2",
+          "x < 0 or x > 2",
+          "x < −2 or x > 0"
+        ],
+        "answer": 3,
+        "explain": "Multiplying by 2(x+2)² gives 3x(x+2) > 0."
+      },
+      {
+        "q": "Solve (x − 1)/(x − 2) > (x − 2)/(x − 3).",
+        "topic": "Inequalities",
+        "options": [
+          "2 < x < 3",
+          "x < 2 or x > 3",
+          "x > 3",
+          "1 < x < 2"
+        ],
+        "answer": 0,
+        "explain": "The difference is −1/((x−2)(x−3)), positive only when 2 < x < 3."
+      },
+      {
+        "q": "Solve (x + 2)/(x − 3) < (x + 4)/(x − 2).",
+        "topic": "Inequalities",
+        "options": [
+          "x < 2 or 3 < x < 8",
+          "2 < x < 3 or x > 8",
+          "3 < x < 8",
+          "x > 8 only"
+        ],
+        "answer": 1,
+        "explain": "It reduces to (8−x)/((x−2)(x−3)) < 0."
+      },
+      {
+        "q": "Solve 1 ≤ log₂(x² + x + 2) ≤ 2.",
+        "topic": "Inequalities",
+        "options": [
+          "−2 ≤ x ≤ 1",
+          "−1 ≤ x ≤ 0",
+          "−2 ≤ x ≤ −1 or 0 ≤ x ≤ 1",
+          "x ≤ −2 or x ≥ 1"
+        ],
+        "answer": 2,
+        "explain": "2 ≤ x²+x+2 ≤ 4 needs x(x+1) ≥ 0 and (x+2)(x−1) ≤ 0."
+      },
+      {
+        "q": "Which x satisfy 2x² − 7x + 9 < x² − 2x + 3?",
+        "topic": "Inequalities",
+        "options": [
+          "x < 2 or x > 3",
+          "−3 < x < −2",
+          "1 < x < 6",
+          "2 < x < 3"
+        ],
+        "answer": 3,
+        "explain": "x² − 5x + 6 < 0."
+      },
+      {
+        "q": "Solve (2x − 1)/(x + 3) < 2/3.",
+        "topic": "Inequalities",
+        "options": [
+          "−3 < x < 9/4",
+          "x < −3 or x > 9/4",
+          "x < 9/4",
+          "−9/4 < x < 3"
+        ],
+        "answer": 0,
+        "explain": "It reduces to (4x−9)/(x+3) < 0."
+      },
+      {
+        "q": "Solve (2x² − 3x − 5)/(x² + 2x + 6) < 1/2.",
+        "topic": "Inequalities",
+        "options": [
+          "x < −4/3 or x > 4",
+          "−4/3 < x < 4",
+          "−4 < x < 4/3",
+          "−1 < x < 5/2"
+        ],
+        "answer": 1,
+        "explain": "The denominator is positive, giving 3x² − 8x − 16 < 0."
+      },
+      {
+        "q": "Solve −5 ≤ x/3 − 1 ≤ 1.",
+        "topic": "Inequalities",
+        "options": [
+          "−18 ≤ x ≤ 0",
+          "−4 ≤ x ≤ 2",
+          "−12 ≤ x ≤ 6",
+          "−6 ≤ x ≤ 12"
+        ],
+        "answer": 2,
+        "explain": "Add 1, then multiply by 3."
+      },
+      {
+        "q": "The difference of the roots of a quadratic is 3 and their product is 4. The equation can be",
+        "topic": "Quadratic Equations",
+        "options": [
+          "x² − 3x + 4 = 0",
+          "x² − 4x + 3 = 0",
+          "x² − 7x + 4 = 0",
+          "x² − 5x + 4 = 0"
+        ],
+        "answer": 3,
+        "explain": "(α+β)² = 9 + 16 = 25, so α+β = ±5."
+      },
+      {
+        "q": "If the roots of x² − bx + c = 0 are consecutive integers, then b² − 4c equals",
+        "topic": "Quadratic Equations",
+        "options": [
+          "1",
+          "0",
+          "2",
+          "4"
+        ],
+        "answer": 0,
+        "explain": "b² − 4c is the square of the difference of the roots."
+      },
+      {
+        "q": "How many positive integers a make the roots of 6x² − 11x + a = 0 rational?",
+        "topic": "Quadratic Equations",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "explain": "121 − 24a is a perfect square for a = 3, 4, 5."
+      },
+      {
+        "q": "Find the values of k if x² − 5x + 6 = 0 and x² + 2kx − 3 = 0 have exactly one common root.",
+        "topic": "Quadratic Equations",
+        "options": [
+          "1/4 or 1",
+          "−1/2 or −2",
+          "−1/4 or −1",
+          "0 or −1"
+        ],
+        "answer": 2,
+        "explain": "Substitute x = 2 and x = 3 into the second equation."
+      },
+      {
+        "q": "For which integer k is x² − 2(3k − 1)x + 8k² − 7 > 0 for all real x?",
+        "topic": "Quadratic Equations",
+        "options": [
+          "2",
+          "4",
+          "1",
+          "3"
+        ],
+        "answer": 3,
+        "explain": "D < 0 gives (k−2)(k−4) < 0."
+      },
+      {
+        "q": "The range of (x² − x − 1)/(x² + x + 1) for real x is",
+        "topic": "Quadratic Equations",
+        "options": [
+          "[−1, 5/3]",
+          "[−5/3, 1]",
+          "(−∞, −1]",
+          "[1, 5/3]"
+        ],
+        "answer": 0,
+        "explain": "D ≥ 0 gives (y+1)(5−3y) ≥ 0."
+      },
+      {
+        "q": "Both roots of x² − 2kx + k² + k − 5 = 0 are less than 5 when",
+        "topic": "Quadratic Equations",
+        "options": [
+          "k > 5",
+          "k < 4",
+          "4 < k < 5",
+          "k ≤ 6"
+        ],
+        "answer": 1,
+        "explain": "Need D ≥ 0, k < 5 and f(5) > 0, giving k < 4."
+      },
+      {
+        "q": "Exactly one root of 4x² − 4(a − 2)x + a − 2 = 0 lies in (0, 1/2) when",
+        "topic": "Quadratic Equations",
+        "options": [
+          "2 < a < 3",
+          "a < 3",
+          "a < 2 or a > 3",
+          "a > 2"
+        ],
+        "answer": 2,
+        "explain": "f(0)·f(1/2) = (a−2)(3−a) < 0."
+      },
+      {
+        "q": "If 1 is a root of 3x² + mx − 2 = 0 and m(x² + 6x) − n = 0 has equal roots, then n is",
+        "topic": "Quadratic Equations",
+        "options": [
+          "−9",
+          "6",
+          "36",
+          "9"
+        ],
+        "answer": 3,
+        "explain": "m = −1, so x² + 6x + n = 0 and 36 = 4n."
+      },
+      {
+        "q": "The roots of 3x² + kx − 1 = 0 are a and b, with 1/a² + 1/b² = 15. Then 6(a³ + b³)² equals",
+        "topic": "Quadratic Equations",
+        "options": [
+          "24",
+          "4",
+          "12",
+          "36"
+        ],
+        "answer": 0,
+        "explain": "k² = 9, a+b = ∓1, a³+b³ = ±2."
+      },
+      {
+        "q": "Let p > q be the roots of x² − 6x − 2 = 0 and aₙ = pⁿ − qⁿ. Then (a₁₀ − 2a₈)/(2a₉) equals",
+        "topic": "Quadratic Equations",
+        "options": [
+          "6",
+          "3",
+          "2",
+          "1"
+        ],
+        "answer": 1,
+        "explain": "a₁₀ − 6a₉ − 2a₈ = 0."
+      },
+      {
+        "q": "The sum 1/(3·5) + 1/(5·7) + ... + 1/((2n+1)(2n+3)) equals",
+        "topic": "Mathematical Induction",
+        "options": [
+          "n/(2n + 3)",
+          "n/(3(2n + 1))",
+          "n/(3(2n + 3))",
+          "(n + 1)/(5(2n + 3))"
+        ],
+        "answer": 2,
+        "explain": "At n = 1 it gives 1/15, and induction confirms it."
+      },
+      {
+        "q": "Find z if (z + 3)² = −1.",
+        "topic": "Complex Numbers",
+        "options": [
+          "3 ± i",
+          "±i − 1",
+          "−1 ± 3i",
+          "−3 ± i"
+        ],
+        "answer": 3,
+        "explain": "z + 3 = ±i."
+      },
+      {
+        "q": "The modulus of 3 + (5/2)i is",
+        "topic": "Complex Numbers",
+        "options": [
+          "√61/2",
+          "11/2",
+          "√34/2",
+          "61/4"
+        ],
+        "answer": 0,
+        "explain": "√(9 + 25/4) = √61/2."
+      },
+      {
+        "q": "The principal argument of −1 + i is",
+        "topic": "Complex Numbers",
+        "options": [
+          "−π/4",
+          "3π/4",
+          "π/4",
+          "−3π/4"
+        ],
+        "answer": 1,
+        "explain": "The point is in the second quadrant."
+      },
+      {
+        "q": "The principal argument of (1/2 + (√3/2)i)/(−1 − i) is",
+        "topic": "Complex Numbers",
+        "options": [
+          "13π/12",
+          "−5π/12",
+          "−11π/12",
+          "π/12"
+        ],
+        "answer": 2,
+        "explain": "π/3 − (−3π/4) = 13π/12; subtract 2π."
+      },
+      {
+        "q": "Simplify (−1 − i)(2 + 8i).",
+        "topic": "Complex Numbers",
+        "options": [
+          "−10 − 10i",
+          "6 + 10i",
+          "−10 + 6i",
+          "6 − 10i"
+        ],
+        "answer": 3,
+        "explain": "Expand and use i² = −1."
+      },
+      {
+        "q": "Solve x − 3y + z = −1, 2x + y − 4z = −1, 6x − 7y + 8z = 7.",
+        "topic": "Matrices and Determinants",
+        "options": [
+          "x = 1, y = 1, z = 1",
+          "x = 2, y = 1, z = 0",
+          "x = 1, y = 0, z = −2",
+          "x = −1, y = 0, z = 0"
+        ],
+        "answer": 0,
+        "explain": "Row reduction gives z = 1, then y = 1 and x = 1."
+      },
+      {
+        "q": "Solve x + y + z = 4, 2x + 5y − 2z = 3, x − 7y − 7z = 5.",
+        "topic": "Matrices and Determinants",
+        "options": [
+          "(33/8, 11/14, −37/56)",
+          "(33/8, −11/14, 37/56)",
+          "(31/8, −11/14, 51/56)",
+          "(4, −1, 1)"
+        ],
+        "answer": 1,
+        "explain": "Elimination gives y + z = −1/8 and 3y − 4z = −5."
+      },
+      {
+        "q": "The system 2x − 5y + 7z = 6, x − 3y + 4z = 3, 3x − 8y + 11z = 11 has",
+        "topic": "Matrices and Determinants",
+        "options": [
+          "exactly one solution",
+          "exactly two solutions",
+          "no solution",
+          "infinitely many solutions"
+        ],
+        "answer": 2,
+        "explain": "The first two add to 3x − 8y + 11z = 9, contradicting 11."
+      },
+      {
+        "q": "Solve x + 2y + z = 2, 3x + y − 2z = 1, 4x − 3y − z = 3, 2x + 4y + 2z = 4.",
+        "topic": "Matrices and Determinants",
+        "options": [
+          "x = 0, y = 1, z = 0",
+          "x = 2, y = 0, z = 0",
+          "No solution",
+          "x = 1, y = 0, z = 1"
+        ],
+        "answer": 3,
+        "explain": "The fourth is twice the first; the others give (1, 0, 1)."
+      },
+      {
+        "q": "If A = [3, 1, −4] and B = [2, 2, −3], then 2A − 5B is",
+        "topic": "Matrices and Determinants",
+        "options": [
+          "[−4, −8, 7]",
+          "[16, 12, −23]",
+          "[−4, 8, −7]",
+          "[1, −1, −1]"
+        ],
+        "answer": 0,
+        "explain": "[6,2,−8] − [10,10,−15] = [−4,−8,7]."
+      },
+      {
+        "q": "A system of linear equations that has at least one solution is called",
+        "topic": "Matrices and Determinants",
+        "options": [
+          "inconsistent",
+          "consistent",
+          "singular",
+          "equivalent"
+        ],
+        "answer": 1,
+        "explain": "A system with no solution is inconsistent."
+      },
+      {
+        "q": "A set has 32 subsets. How many elements does it have?",
+        "topic": "Set Theory",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "16"
+        ],
+        "answer": 0,
+        "explain": "2ⁿ = 32 gives n = 5."
+      },
+      {
+        "q": "If n(A) = 3 and n(B) = 4, the number of relations from A to B is",
+        "topic": "Set Theory",
+        "options": [
+          "12",
+          "4096",
+          "64",
+          "81"
+        ],
+        "answer": 1,
+        "explain": "A × B has 12 elements, so it has 2¹² subsets."
+      },
+      {
+        "q": "The function f: R → R given by f(x) = x³ is",
+        "topic": "Set Theory",
+        "options": [
+          "one-to-one but not onto",
+          "onto but not one-to-one",
+          "bijective",
+          "neither one-to-one nor onto"
+        ],
+        "answer": 2,
+        "explain": "Every real number has exactly one real cube root."
+      },
+      {
+        "q": "If n(A) = 30, n(A∩B) = 12, n(A∩C) = 9 and n(A∩B∩C) = 4, then the number in A only is",
+        "topic": "Set Theory",
+        "options": [
+          "9",
+          "5",
+          "17",
+          "13"
+        ],
+        "answer": 3,
+        "explain": "30 − 12 − 9 + 4 = 13."
+      },
+      {
+        "q": "The inverse of f(x) = (2x + 1)/(x − 3), x ≠ 3, is",
+        "topic": "Set Theory",
+        "options": [
+          "(3x + 1)/(x − 2)",
+          "(x − 3)/(2x + 1)",
+          "(3x − 1)/(x + 2)",
+          "(2x − 1)/(x + 3)"
+        ],
+        "answer": 0,
+        "explain": "Solve y(x − 3) = 2x + 1 for x."
+      },
+      {
+        "q": "Solve |3x + 2| ≤ 7.",
+        "topic": "Inequalities",
+        "options": [
+          "−5/3 ≤ x ≤ 3",
+          "−3 ≤ x ≤ 5/3",
+          "x ≤ −3 or x ≥ 5/3",
+          "−3 ≤ x ≤ 3"
+        ],
+        "answer": 1,
+        "explain": "−7 ≤ 3x + 2 ≤ 7."
+      },
+      {
+        "q": "Solve x² − 4x − 5 < 0.",
+        "topic": "Inequalities",
+        "options": [
+          "x < −1 or x > 5",
+          "−5 < x < 1",
+          "−1 < x < 5",
+          "1 < x < 5"
+        ],
+        "answer": 2,
+        "explain": "(x − 5)(x + 1) < 0."
+      },
+      {
+        "q": "Solve (x − 4)/(x + 1) ≤ 0.",
+        "topic": "Inequalities",
+        "options": [
+          "−1 ≤ x ≤ 4",
+          "x < −1 or x ≥ 4",
+          "−4 ≤ x < 1",
+          "−1 < x ≤ 4"
+        ],
+        "answer": 3,
+        "explain": "The sign is negative between −1 and 4, and x cannot be −1."
+      },
+      {
+        "q": "Solve x(x − 2)(x + 3) > 0.",
+        "topic": "Inequalities",
+        "options": [
+          "−3 < x < 0 or x > 2",
+          "x < −3 or 0 < x < 2",
+          "−2 < x < 0 or x > 3",
+          "x > 2 only"
+        ],
+        "answer": 0,
+        "explain": "Test the sign between the roots −3, 0 and 2."
+      },
+      {
+        "q": "Solve |x + 1| > |x − 3|.",
+        "topic": "Inequalities",
+        "options": [
+          "x < 1",
+          "x > 1",
+          "x > 3",
+          "x > −1"
+        ],
+        "answer": 1,
+        "explain": "Squaring gives 8x > 8."
+      },
+      {
+        "q": "The roots of x² − 5x + 6 = 0 are α and β. The equation with roots 2α and 2β is",
+        "topic": "Quadratic Equations",
+        "options": [
+          "x² − 10x + 12 = 0",
+          "x² − 5x + 24 = 0",
+          "x² − 10x + 24 = 0",
+          "x² + 10x + 24 = 0"
+        ],
+        "answer": 2,
+        "explain": "The new sum is 10 and the new product is 24."
+      },
+      {
+        "q": "If α and β are the roots of 3x² − 6x + 2 = 0, then 1/α + 1/β equals",
+        "topic": "Quadratic Equations",
+        "options": [
+          "2",
+          "1/3",
+          "−3",
+          "3"
+        ],
+        "answer": 3,
+        "explain": "(α+β)/(αβ) = 2 ÷ (2/3) = 3."
+      },
+      {
+        "q": "If α and β are the roots of x² − 3x + 1 = 0, then α³ + β³ equals",
+        "topic": "Quadratic Equations",
+        "options": [
+          "18",
+          "27",
+          "24",
+          "36"
+        ],
+        "answer": 0,
+        "explain": "(α+β)³ − 3αβ(α+β) = 27 − 9."
+      },
+      {
+        "q": "The maximum value of 5 + 4x − x² is",
+        "topic": "Quadratic Equations",
+        "options": [
+          "5",
+          "9",
+          "2",
+          "13"
+        ],
+        "answer": 1,
+        "explain": "It equals 9 − (x − 2)²."
+      },
+      {
+        "q": "x² + kx + 9 = 0 has no real roots when",
+        "topic": "Quadratic Equations",
+        "options": [
+          "k > 6",
+          "k < −6",
+          "−6 < k < 6",
+          "k = 6"
+        ],
+        "answer": 2,
+        "explain": "k² − 36 < 0."
+      },
+      {
+        "q": "The vertex of the parabola y = x² − 5x − 6 is",
+        "topic": "Quadratic Equations",
+        "options": [
+          "(−5/2, −49/4)",
+          "(5/2, 49/4)",
+          "(5, −6)",
+          "(5/2, −49/4)"
+        ],
+        "answer": 3,
+        "explain": "The vertex is at x = −b/2a = 5/2."
+      },
+      {
+        "q": "The recurring decimal 0.1666... equals",
+        "topic": "Real Numbers",
+        "options": [
+          "1/6",
+          "16/99",
+          "1/16",
+          "5/33"
+        ],
+        "answer": 0,
+        "explain": "If x = 0.1666..., then 90x = 15."
+      },
+      {
+        "q": "The sum of a rational number and an irrational number is always",
+        "topic": "Real Numbers",
+        "options": [
+          "rational",
+          "irrational",
+          "an integer",
+          "zero"
+        ],
+        "answer": 1,
+        "explain": "Otherwise the irrational number would be a difference of two rationals."
+      },
+      {
+        "q": "Simplify √75 − √48 + √27.",
+        "topic": "Surds",
+        "options": [
+          "2√3",
+          "6√3",
+          "4√3",
+          "3√6"
+        ],
+        "answer": 2,
+        "explain": "5√3 − 4√3 + 3√3."
+      },
+      {
+        "q": "Simplify (√3 + 1)/(√3 − 1).",
+        "topic": "Surds",
+        "options": [
+          "2 − √3",
+          "4 + 2√3",
+          "√3",
+          "2 + √3"
+        ],
+        "answer": 3,
+        "explain": "Multiply top and bottom by √3 + 1."
+      },
+      {
+        "q": "The positive square root of 7 + 4√3 is",
+        "topic": "Surds",
+        "options": [
+          "2 + √3",
+          "√7 + 2",
+          "4 + √3",
+          "1 + 2√3"
+        ],
+        "answer": 0,
+        "explain": "(2 + √3)² = 7 + 4√3."
+      },
+      {
+        "q": "Solve √(x + 5) = x − 1.",
+        "topic": "Surds",
+        "options": [
+          "x = −1 only",
+          "x = 4 only",
+          "x = 4 or x = −1",
+          "x = 5"
+        ],
+        "answer": 1,
+        "explain": "x² − 3x − 4 = 0, but x = −1 does not satisfy the original equation."
+      },
+      {
+        "q": "The value of i²⁰²⁶ is",
+        "topic": "Complex Numbers",
+        "options": [
+          "1",
+          "i",
+          "−1",
+          "−i"
+        ],
+        "answer": 2,
+        "explain": "2026 leaves remainder 2 when divided by 4."
+      },
+      {
+        "q": "Express (3 + 4i)/(1 − 2i) in the form a + bi.",
+        "topic": "Complex Numbers",
+        "options": [
+          "1 − 2i",
+          "11/5 − 2i/5",
+          "−1 − 2i",
+          "−1 + 2i"
+        ],
+        "answer": 3,
+        "explain": "Multiply by (1 + 2i)/(1 + 2i)."
+      },
+      {
+        "q": "Find |(3 − 4i)/(1 + i)|.",
+        "topic": "Complex Numbers",
+        "options": [
+          "5/√2",
+          "5√2",
+          "5",
+          "7/2"
+        ],
+        "answer": 0,
+        "explain": "The modulus is |3 − 4i| ÷ |1 + i|."
+      },
+      {
+        "q": "The value of (cos 30° + i sin 30°)⁶ is",
+        "topic": "Complex Numbers",
+        "options": [
+          "1",
+          "−1",
+          "i",
+          "−i"
+        ],
+        "answer": 1,
+        "explain": "De Moivre gives cos 180° + i sin 180°."
+      },
+      {
+        "q": "The principal argument of −√3 + i is",
+        "topic": "Complex Numbers",
+        "options": [
+          "−π/6",
+          "2π/3",
+          "5π/6",
+          "π/6"
+        ],
+        "answer": 2,
+        "explain": "Second quadrant with reference angle π/6."
+      },
+      {
+        "q": "The locus |z − 2| = 3 on the Argand diagram is a circle with",
+        "topic": "Complex Numbers",
+        "options": [
+          "centre (−2, 0), radius 3",
+          "centre (0, 2), radius 3",
+          "centre (2, 0), radius 9",
+          "centre (2, 0), radius 3"
+        ],
+        "answer": 3,
+        "explain": "|z − a| = r is a circle with centre a and radius r."
+      },
+      {
+        "q": "The remainder when x⁴ + 1 is divided by (x + 1) is",
+        "topic": "Remainder and Factor Theorems",
+        "options": [
+          "2",
+          "0",
+          "1",
+          "−2"
+        ],
+        "answer": 0,
+        "explain": "f(−1) = 2."
+      },
+      {
+        "q": "x³ + ax + b is divisible by both (x − 1) and (x + 2). Then (a, b) is",
+        "topic": "Remainder and Factor Theorems",
+        "options": [
+          "(3, −4)",
+          "(−3, 2)",
+          "(−2, 1)",
+          "(2, −3)"
+        ],
+        "answer": 1,
+        "explain": "Solve 1 + a + b = 0 and −8 − 2a + b = 0."
+      },
+      {
+        "q": "The roots of x³ − 7x + 6 = 0 are",
+        "topic": "Remainder and Factor Theorems",
+        "options": [
+          "−1, −2, 3",
+          "1, −2, 3",
+          "1, 2, −3",
+          "1, 2, 3"
+        ],
+        "answer": 2,
+        "explain": "Each of 1, 2 and −3 makes the expression zero."
+      },
+      {
+        "q": "The remainder when 4x² − 2x + 3 is divided by (2x − 1) is",
+        "topic": "Remainder and Factor Theorems",
+        "options": [
+          "5",
+          "2",
+          "0",
+          "3"
+        ],
+        "answer": 3,
+        "explain": "f(1/2) = 1 − 1 + 3."
+      },
+      {
+        "q": "Resolve (2x + 3)/(x + 1)² into partial fractions.",
+        "topic": "Partial Fractions",
+        "options": [
+          "2/(x+1) + 1/(x+1)²",
+          "1/(x+1) + 2/(x+1)²",
+          "2/(x+1) + 3/(x+1)²",
+          "3/(x+1) − 1/(x+1)²"
+        ],
+        "answer": 0,
+        "explain": "2x + 3 = 2(x + 1) + 1."
+      },
+      {
+        "q": "Resolve 1/(x² − 4) into partial fractions.",
+        "topic": "Partial Fractions",
+        "options": [
+          "1/(4(x+2)) − 1/(4(x−2))",
+          "1/(4(x−2)) − 1/(4(x+2))",
+          "1/(2(x−2)) − 1/(2(x+2))",
+          "1/(x−2) − 1/(x+2)"
+        ],
+        "answer": 1,
+        "explain": "Cover-up gives 1/4 and −1/4."
+      },
+      {
+        "q": "Resolve (x + 7)/((x − 2)(x + 1)) into partial fractions.",
+        "topic": "Partial Fractions",
+        "options": [
+          "2/(x−2) − 3/(x+1)",
+          "3/(x+1) − 2/(x−2)",
+          "3/(x−2) − 2/(x+1)",
+          "3/(x−2) + 2/(x+1)"
+        ],
+        "answer": 2,
+        "explain": "Put x = 2 and x = −1 in the cover-up method."
+      },
+      {
+        "q": "Evaluate 27^(−2/3).",
+        "topic": "Indices and Logarithms",
+        "options": [
+          "9",
+          "−18",
+          "1/18",
+          "1/9"
+        ],
+        "answer": 3,
+        "explain": "The cube root of 27 is 3, and 3⁻² = 1/9."
+      },
+      {
+        "q": "Solve 9^(x+1) = 27^x.",
+        "topic": "Indices and Logarithms",
+        "options": [
+          "x = 2",
+          "x = 1",
+          "x = 3",
+          "x = −2"
+        ],
+        "answer": 0,
+        "explain": "2x + 2 = 3x."
+      },
+      {
+        "q": "The value of log₃ 81 − log₃ 9 is",
+        "topic": "Indices and Logarithms",
+        "options": [
+          "9",
+          "2",
+          "4",
+          "72"
+        ],
+        "answer": 1,
+        "explain": "4 − 2 = 2."
+      },
+      {
+        "q": "Solve log₁₀ x + log₁₀ (x − 3) = 1.",
+        "topic": "Indices and Logarithms",
+        "options": [
+          "x = −2",
+          "x = 5 or x = −2",
+          "x = 5",
+          "x = 13/2"
+        ],
+        "answer": 2,
+        "explain": "x(x − 3) = 10, and x must exceed 3."
+      },
+      {
+        "q": "Given log 2 = 0.3010 and log 3 = 0.4771, log 12 is",
+        "topic": "Indices and Logarithms",
+        "options": [
+          "0.7781",
+          "1.2552",
+          "0.1436",
+          "1.0791"
+        ],
+        "answer": 3,
+        "explain": "log 12 = 2 log 2 + log 3."
+      },
+      {
+        "q": "The 3rd term of an AP is 11 and the 7th term is 27. The first term is",
+        "topic": "Sequences and Series",
+        "options": [
+          "3",
+          "4",
+          "7",
+          "1"
+        ],
+        "answer": 0,
+        "explain": "4d = 16, so d = 4 and a = 11 − 8."
+      },
+      {
+        "q": "How many terms are in the AP 5, 9, 13, ..., 101?",
+        "topic": "Sequences and Series",
+        "options": [
+          "24",
+          "25",
+          "26",
+          "23"
+        ],
+        "answer": 1,
+        "explain": "101 = 5 + 4(n − 1)."
+      },
+      {
+        "q": "The sum to infinity of 6 − 2 + 2/3 − ... is",
+        "topic": "Sequences and Series",
+        "options": [
+          "9",
+          "4",
+          "9/2",
+          "18"
+        ],
+        "answer": 2,
+        "explain": "a = 6 and r = −1/3."
+      },
+      {
+        "q": "If the sum of the first n terms of a series is n² + 2n, its nth term is",
+        "topic": "Sequences and Series",
+        "options": [
+          "2n + 2",
+          "n + 2",
+          "2n − 1",
+          "2n + 1"
+        ],
+        "answer": 3,
+        "explain": "Subtract S(n−1) from S(n)."
+      },
+      {
+        "q": "The 2nd term of a GP is 6 and the 5th term is 48. The first term is",
+        "topic": "Sequences and Series",
+        "options": [
+          "3",
+          "2",
+          "12",
+          "4"
+        ],
+        "answer": 0,
+        "explain": "r³ = 8, so r = 2."
+      },
+      {
+        "q": "For every positive integer n, 7ⁿ − 1 is always divisible by",
+        "topic": "Mathematical Induction",
+        "options": [
+          "4",
+          "6",
+          "5",
+          "7"
+        ],
+        "answer": 1,
+        "explain": "7 − 1 is a factor of 7ⁿ − 1."
+      },
+      {
+        "q": "For every positive integer n, the product n(n + 1)(n + 2) is divisible by",
+        "topic": "Mathematical Induction",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "12"
+        ],
+        "answer": 2,
+        "explain": "Three consecutive integers include a multiple of 2 and of 3."
+      },
+      {
+        "q": "The number of arrangements of the letters of the word LEVEL is",
+        "topic": "Permutation and Combination",
+        "options": [
+          "60",
+          "120",
+          "20",
+          "30"
+        ],
+        "answer": 3,
+        "explain": "5!/(2! 2!) = 30."
+      },
+      {
+        "q": "Ten people each shake hands once with every other person. The number of handshakes is",
+        "topic": "Permutation and Combination",
+        "options": [
+          "45",
+          "90",
+          "100",
+          "20"
+        ],
+        "answer": 0,
+        "explain": "¹⁰C₂ = 45."
+      },
+      {
+        "q": "The number of diagonals of an octagon is",
+        "topic": "Permutation and Combination",
+        "options": [
+          "28",
+          "20",
+          "16",
+          "24"
+        ],
+        "answer": 1,
+        "explain": "⁸C₂ − 8 = 20."
+      },
+      {
+        "q": "In how many ways can 5 people stand in a row if two particular people must be together?",
+        "topic": "Permutation and Combination",
+        "options": [
+          "24",
+          "120",
+          "48",
+          "72"
+        ],
+        "answer": 2,
+        "explain": "2 × 4! = 48."
+      },
+      {
+        "q": "The coefficient of x² in (2 − x)⁴ is",
+        "topic": "Binomial Theorem",
+        "options": [
+          "−24",
+          "6",
+          "16",
+          "24"
+        ],
+        "answer": 3,
+        "explain": "⁴C₂ × 2² = 24."
+      },
+      {
+        "q": "The term independent of x in (x² + 1/x)⁶ is",
+        "topic": "Binomial Theorem",
+        "options": [
+          "15",
+          "20",
+          "6",
+          "1"
+        ],
+        "answer": 0,
+        "explain": "It needs 12 − 3r = 0, so r = 4."
+      },
+      {
+        "q": "The coefficient of x³ in (1 − x)⁵ is",
+        "topic": "Binomial Theorem",
+        "options": [
+          "10",
+          "−10",
+          "−5",
+          "5"
+        ],
+        "answer": 1,
+        "explain": "⁵C₃ × (−1)³."
+      },
+      {
+        "q": "For what value of k is the matrix [2 3; 4 k] singular?",
+        "topic": "Matrices and Determinants",
+        "options": [
+          "−6",
+          "8/3",
+          "6",
+          "12"
+        ],
+        "answer": 2,
+        "explain": "2k − 12 = 0."
+      },
+      {
+        "q": "The inverse of [4 7; 2 6] is",
+        "topic": "Matrices and Determinants",
+        "options": [
+          "(1/10)[4 −7; −2 6]",
+          "(1/10)[6 7; 2 4]",
+          "(1/38)[6 −7; −2 4]",
+          "(1/10)[6 −7; −2 4]"
+        ],
+        "answer": 3,
+        "explain": "The determinant is 24 − 14 = 10."
+      },
+      {
+        "q": "The transpose of a product, (AB)ᵀ, equals",
+        "topic": "Matrices and Determinants",
+        "options": [
+          "BᵀAᵀ",
+          "AᵀBᵀ",
+          "BA",
+          "AB"
+        ],
+        "answer": 0,
+        "explain": "Transposing reverses the order."
+      },
+      {
+        "q": "The exact value of tan 15° is",
+        "topic": "Trigonometry",
+        "options": [
+          "2 + √3",
+          "2 − √3",
+          "√3 − 1",
+          "1/√3"
+        ],
+        "answer": 1,
+        "explain": "Use tan(45° − 30°)."
+      },
+      {
+        "q": "The period of y = tan x is",
+        "topic": "Trigonometry",
+        "options": [
+          "2π",
+          "π/2",
+          "π",
+          "4π"
+        ],
+        "answer": 2,
+        "explain": "tan(x + π) = tan x."
+      },
+      {
+        "q": "If tan θ = 5/12 and θ is acute, then sin θ is",
+        "topic": "Trigonometry",
+        "options": [
+          "12/13",
+          "5/12",
+          "13/5",
+          "5/13"
+        ],
+        "answer": 3,
+        "explain": "The hypotenuse is 13."
+      }
+    ]
+  },
+  {
+    code: "CHM 101",
+    title: "",
+    questions: [
+      {
+        q: "Which of the following best defines chemistry?",
+        topic: "Matter and Bonding",
+        options: ["The study of the structure of the earth", "The study of living organisms and their environment", "The study of energy without considering matter", "The study of matter, its properties and the changes it undergoes"],
+        answer: 3,
+        explain: "Chemistry deals with matter, what it is made of, how it behaves and how it changes."
+      },
+      {
+        q: "A student records the mass of a substance as 0.004560 g. How many significant figures does the measurement contain?",
+        topic: "Measurement and Errors",
+        options: ["5", "6", "3", "4"],
+        answer: 3,
+        explain: "Leading zeros are not significant. The significant figures are 4, 5, 6 and the final 0, which gives 4."
+      },
+      {
+        q: "Which of the following is an example of an intensive property of matter?",
+        topic: "Matter and Bonding",
+        options: ["Density", "Volume", "Mass", "Length"],
+        answer: 0,
+        explain: "An intensive property does not depend on the amount of matter. Density is the same for a small or large sample of the same substance."
+      },
+      {
+        q: "The experiment that established the existence of the atomic nucleus through the scattering of alpha particles was conducted by",
+        topic: "Atomic Structure",
+        options: ["J.J. Thomson", "John Dalton", "Niels Bohr", "Ernest Rutherford"],
+        answer: 3,
+        explain: "In the gold foil experiment, a few alpha particles bounced back, showing a small, dense, positively charged nucleus."
+      },
+      {
+        q: "Which of the following statements about isotopes is correct?",
+        topic: "Atomic Structure",
+        options: ["They have the same atomic number but different mass numbers.", "They have the same number of neutrons but different protons.", "They have different atomic numbers but the same mass numbers.", "They have different numbers of electrons and protons in neutral atoms."],
+        answer: 0,
+        explain: "Isotopes are atoms of the same element, so they have the same number of protons, but different numbers of neutrons."
+      },
+      {
+        q: "Calculate the density of a substance having a mass of 72 g and a volume of 24 cm³.",
+        topic: "Measurement and Errors",
+        options: ["3 g/cm³", "2 g/cm³", "4 g/cm³", "6 g/cm³"],
+        answer: 0,
+        explain: "Density = mass ÷ volume = 72 ÷ 24 = 3 g/cm³."
+      },
+      {
+        q: "Which of the following quantum numbers determines the orientation of an orbital in space?",
+        topic: "Atomic Structure",
+        options: ["Spin quantum number", "Azimuthal quantum number", "Principal quantum number", "Magnetic quantum number"],
+        answer: 3,
+        explain: "The magnetic quantum number (mₗ) gives the orientation of the orbital. The azimuthal number gives its shape."
+      },
+      {
+        q: "Which principle states that no two electrons in an atom can have identical values for all four quantum numbers?",
+        topic: "Atomic Structure",
+        options: ["Hund's rule", "Aufbau principle", "Pauli exclusion principle", "Heisenberg uncertainty principle"],
+        answer: 2,
+        explain: "Pauli's principle means an orbital holds at most two electrons, with opposite spins."
+      },
+      {
+        q: "The electronic configuration of an element with atomic number 17 is",
+        topic: "Periodicity",
+        options: ["1s² 2s² 2p⁵ 3s² 3p⁶", "1s² 2s² 2p⁶ 3s² 3p⁵", "1s² 2s² 2p⁶ 3s¹ 3p⁶", "1s² 2s² 2p⁶ 3s² 3p³"],
+        answer: 1,
+        explain: "Seventeen electrons fill 1s² (2), 2s² (4), 2p⁶ (10), 3s² (12) and 3p⁵ (17)."
+      },
+      {
+        q: "Which of the following elements has the highest electronegativity?",
+        topic: "Periodicity",
+        options: ["Nitrogen", "Chlorine", "Oxygen", "Fluorine"],
+        answer: 3,
+        explain: "Fluorine is the most electronegative element, followed by oxygen."
+      },
+      {
+        q: "Which of the following is a heterogeneous mixture?",
+        topic: "Matter and Bonding",
+        options: ["Air", "Salt solution", "Sand and water", "Sugar solution"],
+        answer: 2,
+        explain: "In sand and water the components are visibly separate. The others are uniform throughout."
+      },
+      {
+        q: "A compound contains 40% carbon, 6.67% hydrogen and 53.33% oxygen by mass. What is its empirical formula?",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["C₂H₄O", "CHO", "C₂H₂O₂", "CH₂O"],
+        answer: 3,
+        explain: "Divide by atomic masses: C 40/12 = 3.33, H 6.67/1 = 6.67, O 53.33/16 = 3.33. The ratio is 1 : 2 : 1."
+      },
+      {
+        q: "Which of the following statements correctly describes a precipitation reaction?",
+        topic: "Chemical Reactions",
+        options: ["A reaction involving the complete decomposition of a compound", "A reaction in which an insoluble substance forms when two solutions are mixed", "A reaction in which a gas is always produced", "A reaction in which only water is produced"],
+        answer: 1,
+        explain: "A precipitation reaction forms an insoluble solid, the precipitate, from solutions of soluble substances."
+      },
+      {
+        q: "How many moles are present in 18 g of water? (H = 1, O = 16)",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["1.5 mol", "2.0 mol", "0.5 mol", "1.0 mol"],
+        answer: 3,
+        explain: "The molar mass of H₂O is 18 g/mol, so 18 ÷ 18 = 1.0 mol."
+      },
+      {
+        q: "Which of the following is the correct SI unit of pressure?",
+        topic: "Gases and Intermolecular Forces",
+        options: ["Pascal", "Newton", "Joule", "Watt"],
+        answer: 0,
+        explain: "Pressure is force per unit area, measured in pascals (N/m²)."
+      },
+      {
+        q: "What is the oxidation number of sulphur in H₂SO₄?",
+        topic: "Redox and Electrochemistry",
+        options: ["+2", "+6", "−2", "+4"],
+        answer: 1,
+        explain: "2(+1) + S + 4(−2) = 0, so S = +6."
+      },
+      {
+        q: "Which of the following is NOT a characteristic of gases?",
+        topic: "Gases and Intermolecular Forces",
+        options: ["They are highly compressible.", "They fill the container in which they are placed.", "They have no fixed volume.", "They have a fixed shape."],
+        answer: 3,
+        explain: "Gases take the shape of their container and have no fixed shape."
+      },
+      {
+        q: "A measurement is said to be precise when",
+        topic: "Measurement and Errors",
+        options: ["It is very close to the accepted true value.", "It is obtained using an expensive instrument.", "It contains no experimental error.", "Repeated measurements are close to one another."],
+        answer: 3,
+        explain: "Precision is about agreement between repeated readings. Closeness to the true value is accuracy."
+      },
+      {
+        q: "Which of the following is the correct electronic configuration of copper (atomic number 29)?",
+        topic: "Periodicity",
+        options: ["[Ar] 4s¹ 3d¹⁰", "[Ar] 4s² 3d¹⁰", "[Ar] 4s⁰ 3d⁹", "[Ar] 4s² 3d⁹"],
+        answer: 0,
+        explain: "A completely filled 3d subshell is extra stable, so one 4s electron moves to 3d. Copper is [Ar] 4s¹ 3d¹⁰."
+      },
+      {
+        q: "How many molecules are present in 2 moles of a substance? (Avogadro's constant = 6.022 × 10²³ mol⁻¹)",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["3.011 × 10²³", "6.022 × 10²³", "1.806 × 10²⁴", "1.204 × 10²⁴"],
+        answer: 3,
+        explain: "Number of molecules = moles × Avogadro's constant = 2 × 6.022 × 10²³ = 1.204 × 10²⁴."
+      },
+      {
+        q: "Which of the following is a systematic error?",
+        topic: "Measurement and Errors",
+        options: ["Slight variations in repeated readings", "Unpredictable differences in experimental readings", "An incorrectly calibrated balance", "Random fluctuations during measurement"],
+        answer: 2,
+        explain: "A systematic error shifts every reading in the same direction, as a badly calibrated instrument does."
+      },
+      {
+        q: "What is the maximum number of electrons that can occupy the third principal energy level?",
+        topic: "Atomic Structure",
+        options: ["18", "32", "10", "8"],
+        answer: 0,
+        explain: "The maximum is 2n² = 2 × 3² = 18."
+      },
+      {
+        q: "Which of the following has the strongest intermolecular attraction?",
+        topic: "Gases and Intermolecular Forces",
+        options: ["H₂", "Ne", "CH₄", "HF"],
+        answer: 3,
+        explain: "HF forms hydrogen bonds. CH₄, H₂ and Ne have only weak dispersion forces."
+      },
+      {
+        q: "The number of significant figures in 100.50 is",
+        topic: "Measurement and Errors",
+        options: ["5", "3", "6", "4"],
+        answer: 0,
+        explain: "Zeros between non-zero digits and trailing zeros after a decimal point are significant, so all five digits count."
+      },
+      {
+        q: "Which scientist proposed that the atomic number, rather than atomic mass, determines the position of an element in the periodic table?",
+        topic: "Periodicity",
+        options: ["Robert Millikan", "John Dalton", "Henry Moseley", "Ernest Rutherford"],
+        answer: 2,
+        explain: "Moseley's X-ray work showed that elements should be arranged by atomic number."
+      },
+      {
+        q: "What volume of 0.20 M HCl is required to completely neutralize 50 mL of 0.10 M NaOH?",
+        topic: "Acids, Bases and Equilibrium",
+        options: ["25 mL", "100 mL", "50 mL", "12.5 mL"],
+        answer: 0,
+        explain: "Moles of NaOH = 0.10 × 0.050 = 0.0050 mol. HCl reacts 1 : 1, so volume = 0.0050 ÷ 0.20 = 0.025 L = 25 mL."
+      },
+      {
+        q: "Which of the following is an example of an extensive property?",
+        topic: "Matter and Bonding",
+        options: ["Temperature", "Mass", "Boiling point", "Density"],
+        answer: 1,
+        explain: "An extensive property depends on the amount of matter. Mass doubles when the amount doubles."
+      },
+      {
+        q: "The bond formed by the transfer of electrons from one atom to another is known as",
+        topic: "Matter and Bonding",
+        options: ["Covalent bond", "Ionic bond", "Hydrogen bond", "Metallic bond"],
+        answer: 1,
+        explain: "Electron transfer creates oppositely charged ions that attract, which is an ionic bond."
+      },
+      {
+        q: "Which of the following has the largest atomic radius?",
+        topic: "Periodicity",
+        options: ["K", "Li", "Rb", "Na"],
+        answer: 2,
+        explain: "Atomic radius increases down a group, and Rb is lowest in Group 1 here."
+      },
+      {
+        q: "A reaction that absorbs heat from its surroundings is described as",
+        topic: "Thermochemistry and Thermodynamics",
+        options: ["Catalytic", "Exothermic", "Endothermic", "Spontaneous"],
+        answer: 2,
+        explain: "Endothermic reactions take in heat, so ΔH is positive."
+      },
+      {
+        q: "What is the empirical formula of a compound containing 0.2 mol of carbon, 0.4 mol of hydrogen and 0.1 mol of oxygen?",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["CH₂O", "C₂H₄O", "C₂H₂O", "CH₄O"],
+        answer: 1,
+        explain: "Divide by the smallest number, 0.1: C 2, H 4, O 1."
+      },
+      {
+        q: "Which of the following gases occupies the greatest volume at the same temperature and pressure?",
+        topic: "Gases and Intermolecular Forces",
+        options: ["1 mole of oxygen", "All occupy equal volumes", "1 mole of nitrogen", "1 mole of carbon dioxide"],
+        answer: 1,
+        explain: "By Avogadro's law, equal moles of any gas occupy the same volume at the same temperature and pressure."
+      },
+      {
+        q: "According to Boyle's law, at constant temperature, the volume of a fixed mass of gas is",
+        topic: "Gases and Intermolecular Forces",
+        options: ["Directly proportional to its pressure", "Directly proportional to its temperature", "Inversely proportional to its pressure", "Independent of pressure"],
+        answer: 2,
+        explain: "Boyle's law: PV = constant, so if pressure rises the volume falls."
+      },
+      {
+        q: "Which of the following is the correct expression for Gibbs free energy change at constant temperature?",
+        topic: "Thermochemistry and Thermodynamics",
+        options: ["ΔG = ΔH + TΔS", "ΔG = ΔS − TΔH", "ΔG = TΔH − ΔS", "ΔG = ΔH − TΔS"],
+        answer: 3,
+        explain: "The Gibbs free energy change combines the enthalpy and entropy changes: ΔG = ΔH − TΔS."
+      },
+      {
+        q: "The number of orbitals present in a p-subshell is",
+        topic: "Atomic Structure",
+        options: ["3", "2", "1", "5"],
+        answer: 0,
+        explain: "A p-subshell has three orbitals: pₓ, p_y and p_z."
+      },
+      {
+        q: "What mass of NaCl is required to prepare 500 mL of a 0.20 M solution? (Na = 23, Cl = 35.5)",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["5.85 g", "29.25 g", "2.925 g", "11.70 g"],
+        answer: 0,
+        explain: "Moles = 0.20 × 0.500 = 0.10 mol. Mass = 0.10 × 58.5 = 5.85 g."
+      },
+      {
+        q: "Which of the following statements about a catalyst is correct?",
+        topic: "Chemical Kinetics",
+        options: ["It increases the equilibrium constant of a reaction.", "It lowers the activation energy of a reaction.", "It permanently changes into a product.", "It increases the enthalpy of a reaction."],
+        answer: 1,
+        explain: "A catalyst gives the reaction an easier path with a lower activation energy. It is not used up and does not change K or ΔH."
+      },
+      {
+        q: "Which of the following represents the correct relationship between the number of moles (n), concentration (C) and volume (V)?",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["n = C ÷ V", "n = C + V", "n = V ÷ C", "n = C × V"],
+        answer: 3,
+        explain: "Concentration is moles per unit volume, so moles = concentration × volume."
+      },
+      {
+        q: "Which of the following elements belongs to the d-block?",
+        topic: "Periodicity",
+        options: ["Calcium", "Iron", "Sodium", "Chlorine"],
+        answer: 1,
+        explain: "Iron is a transition metal, with its outer electrons filling the 3d subshell."
+      },
+      {
+        q: "What is the oxidation number of manganese in KMnO₄?",
+        topic: "Redox and Electrochemistry",
+        options: ["+4", "+2", "+7", "+6"],
+        answer: 2,
+        explain: "(+1) + Mn + 4(−2) = 0, so Mn = +7."
+      },
+      {
+        q: "Which of the following is a state function?",
+        topic: "Thermochemistry and Thermodynamics",
+        options: ["Work", "Heat", "Enthalpy", "Path length"],
+        answer: 2,
+        explain: "A state function depends only on the state of the system. Heat and work depend on the path taken."
+      },
+      {
+        q: "Calculate the percentage yield if the theoretical yield is 50 g and the actual yield is 40 g.",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["70%", "90%", "80%", "60%"],
+        answer: 2,
+        explain: "Percentage yield = (actual ÷ theoretical) × 100 = (40 ÷ 50) × 100 = 80%."
+      },
+      {
+        q: "Which of the following is the strongest acid?",
+        topic: "Acids, Bases and Equilibrium",
+        options: ["HCN", "HCl", "H₂CO₃", "CH₃COOH"],
+        answer: 1,
+        explain: "HCl is a strong acid and ionises completely. The others are weak acids."
+      },
+      {
+        q: "What is the pH of a solution with a hydrogen ion concentration of 1.0 × 10⁻³ mol dm⁻³?",
+        topic: "Acids, Bases and Equilibrium",
+        options: ["2", "3", "1", "11"],
+        answer: 1,
+        explain: "pH = −log[H⁺] = −log(10⁻³) = 3."
+      },
+      {
+        q: "Which of the following is the correct statement of the first law of thermodynamics?",
+        topic: "Thermochemistry and Thermodynamics",
+        options: ["Energy can neither be created nor destroyed, but can be transformed.", "Energy can be created but not destroyed.", "Heat always flows from cold to hot bodies.", "Entropy of every system is always zero."],
+        answer: 0,
+        explain: "The first law is the law of conservation of energy."
+      },
+      {
+        q: "The shape of a methane molecule, CH₄, is",
+        topic: "Matter and Bonding",
+        options: ["Pyramidal", "Tetrahedral", "Linear", "Trigonal planar"],
+        answer: 1,
+        explain: "Four bonding pairs and no lone pairs around carbon give a tetrahedral shape, with bond angles of 109.5°."
+      },
+      {
+        q: "Which of the following quantum numbers specifies the main energy level of an electron?",
+        topic: "Atomic Structure",
+        options: ["Spin quantum number", "Principal quantum number", "Azimuthal quantum number", "Magnetic quantum number"],
+        answer: 1,
+        explain: "The principal quantum number n gives the main energy level (1, 2, 3, ...)."
+      },
+      {
+        q: "A gas occupies 600 cm³ at a pressure of 2 atm. What will its volume be if the pressure is increased to 4 atm at constant temperature?",
+        topic: "Gases and Intermolecular Forces",
+        options: ["1,200 cm³", "200 cm³", "150 cm³", "300 cm³"],
+        answer: 3,
+        explain: "Boyle's law: P₁V₁ = P₂V₂, so V₂ = (2 × 600) ÷ 4 = 300 cm³."
+      },
+      {
+        q: "Which of the following processes involves an increase in entropy?",
+        topic: "Thermochemistry and Thermodynamics",
+        options: ["Formation of a solid from a liquid", "Freezing of water", "Sublimation of iodine", "Condensation of steam"],
+        answer: 2,
+        explain: "Sublimation turns a solid into a gas, which is a large increase in disorder."
+      },
+      {
+        q: "Which of the following statements correctly describes the limiting reagent?",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["It is the reactant that is completely consumed first.", "It is the reactant with the highest molar mass.", "It is always the most expensive reactant.", "It is the reactant present in the largest amount."],
+        answer: 0,
+        explain: "The limiting reagent runs out first and so limits the amount of product formed."
+      },
+      {
+        q: "Which of the following is the correct order of increasing intermolecular attraction?",
+        topic: "Gases and Intermolecular Forces",
+        options: ["Gas, liquid, solid", "Liquid, gas, solid", "Gas, solid, liquid", "Solid, liquid, gas"],
+        answer: 0,
+        explain: "Particles are furthest apart in gases and closest in solids, so attraction increases from gas to liquid to solid."
+      },
+      {
+        q: "In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, which substance undergoes oxidation?",
+        topic: "Redox and Electrochemistry",
+        options: ["Copper", "Both zinc and copper ions", "Copper(II) ion", "Zinc"],
+        answer: 3,
+        explain: "Zinc loses two electrons (0 → +2), so it is oxidised."
+      },
+      {
+        q: "What is the molar mass of Ca(OH)₂? (Ca = 40, O = 16, H = 1)",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["90 g/mol", "58 g/mol", "56 g/mol", "74 g/mol"],
+        answer: 3,
+        explain: "40 + 2(16 + 1) = 40 + 34 = 74 g/mol."
+      },
+      {
+        q: "Which of the following best explains why the boiling point of water is relatively high compared with that of methane?",
+        topic: "Gases and Intermolecular Forces",
+        options: ["Water has weaker intermolecular forces.", "Water has a greater molecular mass.", "Water molecules form hydrogen bonds.", "Methane contains ionic bonds."],
+        answer: 2,
+        explain: "Hydrogen bonds between water molecules are much stronger than the weak forces between methane molecules."
+      },
+      {
+        q: "If the equilibrium constant, K, of a reaction is very large, it indicates that",
+        topic: "Acids, Bases and Equilibrium",
+        options: ["Reactants are favoured at equilibrium.", "Products are favoured at equilibrium.", "The reaction cannot occur.", "The reaction rate is necessarily very slow."],
+        answer: 1,
+        explain: "A large K means the equilibrium mixture contains mostly products. K says nothing about speed."
+      },
+      {
+        q: "Which of the following is NOT a postulate of Dalton's atomic theory in its original form?",
+        topic: "Atomic Structure",
+        options: ["Matter consists of atoms.", "Atoms contain protons, neutrons and electrons.", "Atoms of different elements have different properties.", "Atoms of the same element have identical masses."],
+        answer: 1,
+        explain: "Dalton thought atoms were indivisible. Subatomic particles were discovered later."
+      },
+      {
+        q: "Calculate the mass of 0.5 mole of CO₂. (C = 12, O = 16)",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["11 g", "44 g", "22 g", "88 g"],
+        answer: 2,
+        explain: "Molar mass of CO₂ = 44 g/mol, so mass = 0.5 × 44 = 22 g."
+      },
+      {
+        q: "Which of the following factors will increase the rate of a chemical reaction?",
+        topic: "Chemical Kinetics",
+        options: ["Removing the catalyst", "Increasing the temperature", "Decreasing the temperature", "Decreasing the concentration of reactants"],
+        answer: 1,
+        explain: "Higher temperature gives particles more energy, so more collisions are successful."
+      },
+      {
+        q: "Which of the following is a characteristic of a homogeneous mixture?",
+        topic: "Matter and Bonding",
+        options: ["It cannot be separated by physical methods.", "Its composition is uniform throughout.", "Its components are always visible.", "It contains only one element."],
+        answer: 1,
+        explain: "In a homogeneous mixture the composition is the same throughout, and it can be separated by physical methods."
+      },
+      {
+        q: "The standard enthalpy change of formation refers to the enthalpy change when",
+        topic: "Thermochemistry and Thermodynamics",
+        options: ["One mole of a substance is completely burned.", "A substance changes from liquid to gas.", "One mole of a gas is compressed.", "One mole of a compound is formed from its constituent elements in their standard states."],
+        answer: 3,
+        explain: "This is the definition of ΔH°f."
+      },
+      {
+        q: "How many electrons can be accommodated in an orbital?",
+        topic: "Atomic Structure",
+        options: ["10", "6", "1", "2"],
+        answer: 3,
+        explain: "An orbital holds at most two electrons, with opposite spins."
+      },
+      {
+        q: "Which of the following is the correct formula for percentage composition by mass of an element in a compound?",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["(Mass of the element in one mole of the compound ÷ molar mass of the compound) × 100", "(Mass of the compound ÷ mass of the element) × 100", "Mass of the element × molar mass of the compound × 100", "(Molar mass of the compound ÷ mass of the element) × 100"],
+        answer: 0,
+        explain: "Percentage composition is the part (mass of the element) divided by the whole (molar mass), as a percentage."
+      },
+      {
+        q: "A solution contains 0.25 mole of solute in 500 cm³ of solution. What is its molar concentration?",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["0.125 M", "0.50 M", "0.25 M", "2.00 M"],
+        answer: 1,
+        explain: "500 cm³ = 0.500 dm³, so C = 0.25 ÷ 0.500 = 0.50 mol/dm³."
+      },
+      {
+        q: "Which of the following statements about electron affinity is correct?",
+        topic: "Periodicity",
+        options: ["It measures the size of an atomic nucleus.", "It is the energy required to remove an electron from an atom.", "It measures the ease with which an atom gains an electron.", "It is the energy required to break a chemical bond."],
+        answer: 2,
+        explain: "Electron affinity is the energy change when an atom gains an electron. Removing an electron is ionisation energy."
+      },
+      {
+        q: "Which of the following molecules is non-polar despite containing polar bonds?",
+        topic: "Matter and Bonding",
+        options: ["NH₃", "H₂O", "CO₂", "HCl"],
+        answer: 2,
+        explain: "CO₂ is linear, so its two polar C=O bonds cancel and the molecule has no overall dipole."
+      },
+      {
+        q: "In a galvanic cell, electrical energy is produced from",
+        topic: "Redox and Electrochemistry",
+        options: ["The absorption of light only", "The application of an external electric current", "A spontaneous chemical reaction", "A non-spontaneous chemical reaction"],
+        answer: 2,
+        explain: "A galvanic cell converts the energy of a spontaneous redox reaction into electricity."
+      },
+      {
+        q: "What is the oxidation number of chromium in K₂Cr₂O₇?",
+        topic: "Redox and Electrochemistry",
+        options: ["+4", "+7", "+3", "+6"],
+        answer: 3,
+        explain: "2(+1) + 2Cr + 7(−2) = 0, so 2Cr = +12 and Cr = +6."
+      },
+      {
+        q: "Which of the following correctly describes an ideal gas?",
+        topic: "Gases and Intermolecular Forces",
+        options: ["Its molecules cannot collide with one another.", "Its pressure is independent of temperature.", "Its molecules have significant intermolecular attraction.", "Its molecules occupy a negligible volume compared with the container."],
+        answer: 3,
+        explain: "An ideal gas has point-like particles with no intermolecular forces."
+      },
+      {
+        q: "Calculate the number of moles in 11.2 litres of an ideal gas at STP, assuming a molar gas volume of 22.4 L mol⁻¹.",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["0.50 mol", "0.25 mol", "1.00 mol", "2.00 mol"],
+        answer: 0,
+        explain: "n = 11.2 ÷ 22.4 = 0.50 mol."
+      },
+      {
+        q: "Which of the following best describes the function of a salt bridge in an electrochemical cell?",
+        topic: "Redox and Electrochemistry",
+        options: ["It increases the temperature of the cell.", "It supplies electrons to the cathode.", "It maintains electrical neutrality by allowing ion movement.", "It prevents the oxidation reaction from occurring."],
+        answer: 2,
+        explain: "The salt bridge lets ions flow between the half-cells, so charge does not build up."
+      },
+      {
+        q: "What is the number of protons in an atom with atomic number 26?",
+        topic: "Atomic Structure",
+        options: ["56", "30", "26", "13"],
+        answer: 2,
+        explain: "The atomic number equals the number of protons."
+      },
+      {
+        q: "Which of the following changes will cause the equilibrium position of an exothermic forward reaction to shift towards the products?",
+        topic: "Acids, Bases and Equilibrium",
+        options: ["Increasing the temperature", "Removing the catalyst", "Increasing the activation energy", "Decreasing the temperature"],
+        answer: 3,
+        explain: "By Le Chatelier's principle, lowering the temperature favours the exothermic direction, which is the forward reaction."
+      },
+      {
+        q: "Which of the following is the correct relationship between Gibbs free energy (G), enthalpy (H), entropy (S) and temperature (T)?",
+        topic: "Thermochemistry and Thermodynamics",
+        options: ["G = H + TS", "G = TH − S", "G = H − TS", "G = S − TH"],
+        answer: 2,
+        explain: "Gibbs free energy is defined as G = H − TS."
+      },
+      {
+        q: "A compound has a molecular formula of C₆H₁₂O₆. What is its empirical formula?",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["C₂H₄O₂", "CH₂O", "C₃H₆O₃", "C₆H₆O"],
+        answer: 1,
+        explain: "Divide all subscripts by 6, their highest common factor."
+      },
+      {
+        q: "Which of the following statements about the second law of thermodynamics is correct?",
+        topic: "Thermochemistry and Thermodynamics",
+        options: ["The entropy of an isolated system tends to increase in a spontaneous process.", "The entropy of every system must always decrease.", "All chemical reactions are spontaneous.", "Energy is continuously created during chemical reactions."],
+        answer: 0,
+        explain: "The second law says the total entropy of an isolated system does not decrease in a spontaneous process."
+      },
+      {
+        q: "Which of the following is the correct expression for the rate of disappearance of a reactant?",
+        topic: "Chemical Kinetics",
+        options: ["Change in temperature divided by time", "Decrease in concentration divided by time", "Increase in concentration divided by time", "Change in pressure multiplied by time"],
+        answer: 1,
+        explain: "Rate = −Δ[reactant] ÷ Δt, the fall in concentration per unit time."
+      },
+      {
+        q: "Which scientist determined the charge of the electron using the oil-drop experiment?",
+        topic: "Atomic Structure",
+        options: ["James Chadwick", "J.J. Thomson", "Robert Millikan", "Ernest Rutherford"],
+        answer: 2,
+        explain: "Millikan's oil-drop experiment gave the charge on a single electron."
+      },
+      {
+        q: "What volume of 0.5 M NaOH contains 0.1 mole of NaOH?",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["200 mL", "100 mL", "50 mL", "500 mL"],
+        answer: 0,
+        explain: "V = n ÷ C = 0.1 ÷ 0.5 = 0.2 L = 200 mL."
+      },
+      {
+        q: "Which of the following Period 3 elements has the lowest first ionisation energy?",
+        topic: "Periodicity",
+        options: ["Si", "Na", "Mg", "Al"],
+        answer: 1,
+        explain: "Sodium has a single outer electron that is the easiest to remove. Ionisation energy generally increases across the period."
+      },
+      {
+        q: "The hybridization of the central carbon atom in methane is",
+        topic: "Matter and Bonding",
+        options: ["sp²", "dsp²", "sp", "sp³"],
+        answer: 3,
+        explain: "Carbon mixes one s and three p orbitals to form four sp³ hybrid orbitals."
+      },
+      {
+        q: "Which of the following substances is most likely to undergo hydrogen bonding between its molecules?",
+        topic: "Gases and Intermolecular Forces",
+        options: ["NH₃", "CO₂", "CH₄", "H₂S"],
+        answer: 0,
+        explain: "Hydrogen bonding needs H bonded to a very electronegative atom such as N, O or F. In NH₃, H is bonded to N."
+      },
+      {
+        q: "A reaction has an activation energy of 80 kJ/mol. What is the major effect of introducing a suitable catalyst?",
+        topic: "Chemical Kinetics",
+        options: ["The equilibrium constant becomes zero.", "The activation energy increases to 100 kJ/mol.", "The activation energy decreases.", "The enthalpy change becomes zero."],
+        answer: 2,
+        explain: "A catalyst provides a pathway with lower activation energy."
+      },
+      {
+        q: "Which of the following is the correct formula for the number of particles in a given number of moles?",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["Number of particles = moles × Avogadro's constant", "Number of particles = moles ÷ Avogadro's constant", "Number of particles = mass × molar mass", "Number of particles = volume ÷ density"],
+        answer: 0,
+        explain: "One mole contains 6.022 × 10²³ particles, so multiply the moles by that number."
+      },
+      {
+        q: "What is the conjugate base of H₂SO₄ after the loss of one proton?",
+        topic: "Acids, Bases and Equilibrium",
+        options: ["H₂S", "HSO₄⁻", "SO₄²⁻", "H₃SO₄⁺"],
+        answer: 1,
+        explain: "A conjugate base is formed when the acid loses H⁺: H₂SO₄ → H⁺ + HSO₄⁻."
+      },
+      {
+        q: "Which of the following represents a decomposition reaction?",
+        topic: "Chemical Reactions",
+        options: ["2H₂O → 2H₂ + O₂", "Zn + CuSO₄ → ZnSO₄ + Cu", "N₂ + 3H₂ → 2NH₃", "HCl + NaOH → NaCl + H₂O"],
+        answer: 0,
+        explain: "A decomposition reaction breaks one compound into simpler substances. The others are combination, displacement and neutralisation."
+      },
+      {
+        q: "Calculate the number of moles of oxygen atoms present in 2 moles of CO₂.",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["1 mole", "6 moles", "4 moles", "2 moles"],
+        answer: 2,
+        explain: "Each CO₂ has 2 oxygen atoms, so 2 × 2 = 4 mol of O atoms."
+      },
+      {
+        q: "Which of the following conditions favours the formation of ammonia in the Haber process, N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?",
+        topic: "Acids, Bases and Equilibrium",
+        options: ["High temperature and low pressure", "Low temperature and low pressure", "High temperature and high pressure", "Low temperature and high pressure"],
+        answer: 3,
+        explain: "The forward reaction is exothermic and reduces the number of gas moles from 4 to 2, so low temperature and high pressure favour ammonia."
+      },
+      {
+        q: "Which of the following statements about the cathode in a galvanic cell is correct?",
+        topic: "Redox and Electrochemistry",
+        options: ["Oxidation occurs at the cathode.", "Electrons are released from the cathode into the external circuit.", "Reduction occurs at the cathode.", "The cathode is always negatively charged."],
+        answer: 2,
+        explain: "Reduction always takes place at the cathode. In a galvanic cell the cathode is the positive electrode."
+      },
+      {
+        q: "A student obtains the following titre values: 24.90 mL, 24.95 mL, 24.92 mL and 25.80 mL. Which value is most likely an outlier?",
+        topic: "Measurement and Errors",
+        options: ["25.80 mL", "24.95 mL", "24.92 mL", "24.90 mL"],
+        answer: 0,
+        explain: "The other three titres agree closely. 25.80 mL is far from them."
+      },
+      {
+        q: "Which of the following quantities remains constant during an isothermal change of an ideal gas?",
+        topic: "Gases and Intermolecular Forces",
+        options: ["Temperature", "Volume", "Density", "Pressure"],
+        answer: 0,
+        explain: "Isothermal means constant temperature."
+      },
+      {
+        q: "What is the total number of electrons in the chloride ion, Cl⁻? (Atomic number of chlorine = 17)",
+        topic: "Atomic Structure",
+        options: ["19", "18", "16", "17"],
+        answer: 1,
+        explain: "A chlorine atom has 17 electrons, and Cl⁻ gains one more, giving 18."
+      },
+      {
+        q: "A 10 g sample of calcium carbonate decomposes completely according to CaCO₃ → CaO + CO₂. What mass of CO₂ will be produced? (CaCO₃ = 100 g/mol; CO₂ = 44 g/mol)",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["2.2 g", "8.8 g", "5.6 g", "4.4 g"],
+        answer: 3,
+        explain: "10 g of CaCO₃ is 0.1 mol, which gives 0.1 mol of CO₂ = 0.1 × 44 = 4.4 g."
+      },
+      {
+        q: "Which of the following is the correct unit for molar entropy?",
+        topic: "Thermochemistry and Thermodynamics",
+        options: ["J mol⁻¹ K⁻¹", "J K⁻²", "K mol⁻¹", "J mol⁻¹"],
+        answer: 0,
+        explain: "Entropy is measured in joules per kelvin, and molar entropy is per mole."
+      },
+      {
+        q: "The molecular geometry of ammonia, NH₃, is",
+        topic: "Matter and Bonding",
+        options: ["Trigonal pyramidal", "Tetrahedral", "Trigonal planar", "Linear"],
+        answer: 0,
+        explain: "Nitrogen has three bonding pairs and one lone pair, giving a pyramidal shape."
+      },
+      {
+        q: "Which of the following statements about a chemical equilibrium system is correct?",
+        topic: "Acids, Bases and Equilibrium",
+        options: ["The concentrations of reactants and products must be equal.", "All reactants must be completely consumed.", "The forward and reverse reaction rates are equal.", "The forward reaction stops completely."],
+        answer: 2,
+        explain: "At equilibrium both reactions continue at the same rate, so the concentrations stay constant."
+      },
+      {
+        q: "A current of 2 amperes flows through an electrolytic cell for 30 seconds. Calculate the quantity of electricity passed.",
+        topic: "Redox and Electrochemistry",
+        options: ["90 C", "15 C", "30 C", "60 C"],
+        answer: 3,
+        explain: "Q = I × t = 2 × 30 = 60 coulombs."
+      },
+      {
+        q: "Which of the following is the correct relationship between the wavelength (λ) and frequency (f) of electromagnetic radiation, where c is the speed of light?",
+        topic: "Atomic Structure",
+        options: ["λ = c × f", "λ = c ÷ f", "λ = c + f", "λ = f ÷ c"],
+        answer: 1,
+        explain: "The speed of light c = fλ, so λ = c ÷ f."
+      },
+      {
+        q: "What is the pH of a neutral aqueous solution at 25°C?",
+        topic: "Acids, Bases and Equilibrium",
+        options: ["0", "7", "5", "14"],
+        answer: 1,
+        explain: "At 25°C, [H⁺] = 1.0 × 10⁻⁷ mol/dm³ in pure water, so pH = 7."
+      },
+      {
+        q: "A reaction has a negative Gibbs free energy change, ΔG. What does this indicate under the specified conditions?",
+        topic: "Thermochemistry and Thermodynamics",
+        options: ["The reaction is spontaneous.", "The reaction is non-spontaneous.", "The reaction has no enthalpy change.", "The reaction is necessarily very fast."],
+        answer: 0,
+        explain: "A negative ΔG means the reaction can proceed spontaneously. It says nothing about how fast."
+      },
+      {
+        q: "A mixture contains 2 moles of nitrogen and 3 moles of hydrogen. For the reaction N₂ + 3H₂ → 2NH₃, assuming complete reaction, which statement is correct?",
+        topic: "Mole Concept and Stoichiometry",
+        options: ["Both reactants are in excess.", "No ammonia will be produced.", "Hydrogen is the limiting reactant.", "Nitrogen is the limiting reactant."],
+        answer: 2,
+        explain: "2 mol of N₂ would need 6 mol of H₂, but only 3 mol is present. So hydrogen is used up first."
+      },
+      {
+        "q": "Measurement is best described as the comparison of a physical quantity with:",
+        "topic": "Measurement and Errors",
+        "options": [
+          "Another physical quantity",
+          "A chemical reaction",
+          "An established standard or unit",
+          "An estimated value"
+        ],
+        "answer": 2,
+        "explain": "Measuring compares a quantity with an agreed standard."
+      },
+      {
+        "q": "A complete measurement consists of:",
+        "topic": "Measurement and Errors",
+        "options": [
+          "Figure, unit and uncertainty",
+          "Mass, volume and density",
+          "Figure, temperature and pressure",
+          "Unit, length and time"
+        ],
+        "answer": 0,
+        "explain": "A value needs its number, unit and uncertainty."
+      },
+      {
+        "q": "Which of the following is an SI base unit for mass?",
+        "topic": "Measurement and Errors",
+        "options": [
+          "Gram",
+          "Kilogram",
+          "Newton",
+          "Pound"
+        ],
+        "answer": 1,
+        "explain": "The kilogram is the SI base unit of mass."
+      },
+      {
+        "q": "The density of a substance is calculated using:",
+        "topic": "Measurement and Errors",
+        "options": [
+          "Volume ÷ mass",
+          "Mass × volume",
+          "Mass ÷ volume",
+          "Mass + volume"
+        ],
+        "answer": 2,
+        "explain": "Density is mass per unit volume."
+      },
+      {
+        "q": "A substance has a mass of 24 g and a volume of 8 cm³. Its density is:",
+        "topic": "Measurement and Errors",
+        "options": [
+          "2 g/cm³",
+          "3 g/cm³",
+          "4 g/cm³",
+          "6 g/cm³"
+        ],
+        "answer": 1,
+        "explain": "24 ÷ 8 = 3 g/cm³."
+      },
+      {
+        "q": "Which of the following zeros is generally not significant?",
+        "topic": "Measurement and Errors",
+        "options": [
+          "Zeros between non-zero digits",
+          "Zeros after a decimal point at the end of a number",
+          "Leading zeros before the first non-zero digit",
+          "Zeros between two significant figures"
+        ],
+        "answer": 2,
+        "explain": "Leading zeros only locate the decimal point."
+      },
+      {
+        "q": "How many significant figures are present in 0.00450?",
+        "topic": "Measurement and Errors",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "explain": "The 4, 5 and final zero are significant."
+      },
+      {
+        "q": "Matter is defined in the lecture material as anything that:",
+        "topic": "Matter and Bonding",
+        "options": [
+          "Has colour and taste",
+          "Has weight and occupies space",
+          "Can dissolve in water",
+          "Can undergo combustion"
+        ],
+        "answer": 1,
+        "explain": "Matter has weight (mass) and takes up space."
+      },
+      {
+        "q": "Which of the following represents the three common states of matter?",
+        "topic": "Matter and Bonding",
+        "options": [
+          "Solid, liquid and gas",
+          "Metal, non-metal and gas",
+          "Atom, molecule and ion",
+          "Element, compound and mixture"
+        ],
+        "answer": 0,
+        "explain": "The common states are solid, liquid and gas."
+      },
+      {
+        "q": "An element is a substance that:",
+        "topic": "Matter and Bonding",
+        "options": [
+          "Contains two or more different compounds",
+          "Can always be separated by filtration",
+          "Consists of one type of atom",
+          "Must contain both metals and non-metals"
+        ],
+        "answer": 2,
+        "explain": "An element has only one kind of atom."
+      },
+      {
+        "q": "A compound is formed when:",
+        "topic": "Matter and Bonding",
+        "options": [
+          "Different substances are physically mixed",
+          "Atoms of different elements combine chemically in fixed proportions",
+          "Two liquids are mixed without a reaction",
+          "A substance is separated into its components physically"
+        ],
+        "answer": 1,
+        "explain": "Compounds are chemical combinations in fixed ratios."
+      },
+      {
+        "q": "Which of the following is an example of a homogeneous mixture?",
+        "topic": "Matter and Bonding",
+        "options": [
+          "Sand and water",
+          "Oil and water",
+          "Salt solution",
+          "Soil"
+        ],
+        "answer": 2,
+        "explain": "A salt solution is uniform throughout."
+      },
+      {
+        "q": "A chemical reaction is generally identified by:",
+        "topic": "Chemical Reactions",
+        "options": [
+          "A change in the container's shape",
+          "The formation of new substances",
+          "A change in the size of the container",
+          "The physical separation of a mixture"
+        ],
+        "answer": 1,
+        "explain": "Chemical change produces new substances."
+      },
+      {
+        "q": "A reaction in which two or more substances combine to form one product is called:",
+        "topic": "Chemical Reactions",
+        "options": [
+          "Decomposition reaction",
+          "Combination reaction",
+          "Displacement reaction",
+          "Neutralization reaction"
+        ],
+        "answer": 1,
+        "explain": "Several reactants give one product."
+      },
+      {
+        "q": "The reaction AB → A + B is an example of:",
+        "topic": "Chemical Reactions",
+        "options": [
+          "Combination",
+          "Decomposition",
+          "Double displacement",
+          "Neutralization"
+        ],
+        "answer": 1,
+        "explain": "One substance breaks into simpler ones."
+      },
+      {
+        "q": "In a single displacement reaction:",
+        "topic": "Chemical Reactions",
+        "options": [
+          "Two compounds exchange ions",
+          "One element replaces another in a compound",
+          "Two elements combine to form a compound",
+          "One compound breaks down using heat only"
+        ],
+        "answer": 1,
+        "explain": "A free element takes the place of another."
+      },
+      {
+        "q": "The balancing of a chemical equation is based on the principle of:",
+        "topic": "Chemical Reactions",
+        "options": [
+          "Conservation of mass",
+          "Conservation of temperature",
+          "Conservation of volume",
+          "Conservation of pressure"
+        ],
+        "answer": 0,
+        "explain": "Atoms are neither created nor destroyed."
+      },
+      {
+        "q": "A scientific theory is generally accepted after:",
+        "topic": "Measurement and Errors",
+        "options": [
+          "It is suggested by one student",
+          "It is published without investigation",
+          "It undergoes verification and receives scientific acceptance",
+          "It is supported by popular opinion"
+        ],
+        "answer": 2,
+        "explain": "Theories must be tested and verified."
+      },
+      {
+        "q": "Who proposed the first modern atomic theory?",
+        "topic": "Atomic Structure",
+        "options": [
+          "Ernest Rutherford",
+          "John Dalton",
+          "Niels Bohr",
+          "Henry Moseley"
+        ],
+        "answer": 1,
+        "explain": "Dalton proposed it in the early 1800s."
+      },
+      {
+        "q": "Which statement from Dalton's original atomic theory was later shown to be incorrect?",
+        "topic": "Atomic Structure",
+        "options": [
+          "Atoms of different elements differ",
+          "Matter is composed of atoms",
+          "Atoms are indivisible particles",
+          "Atoms combine to form compounds"
+        ],
+        "answer": 2,
+        "explain": "Atoms contain subatomic particles."
+      },
+      {
+        "q": "The discovery of the electron is associated with:",
+        "topic": "Atomic Structure",
+        "options": [
+          "J.J. Thomson",
+          "James Chadwick",
+          "John Dalton",
+          "Henry Moseley"
+        ],
+        "answer": 0,
+        "explain": "Thomson identified it using cathode rays."
+      },
+      {
+        "q": "Niels Bohr proposed that electrons occupy:",
+        "topic": "Atomic Structure",
+        "options": [
+          "Random positions around the nucleus",
+          "Definite energy levels or shells",
+          "The nucleus itself",
+          "Identical energy levels at all distances"
+        ],
+        "answer": 1,
+        "explain": "Bohr's electrons move in fixed energy levels."
+      },
+      {
+        "q": "Which subatomic particle has a positive charge?",
+        "topic": "Atomic Structure",
+        "options": [
+          "Electron",
+          "Neutron",
+          "Proton",
+          "Photon"
+        ],
+        "answer": 2,
+        "explain": "Protons carry positive charge."
+      },
+      {
+        "q": "Which subatomic particle has a negative charge?",
+        "topic": "Atomic Structure",
+        "options": [
+          "Proton",
+          "Neutron",
+          "Electron",
+          "Nucleon"
+        ],
+        "answer": 2,
+        "explain": "Electrons carry negative charge."
+      },
+      {
+        "q": "The neutron is electrically:",
+        "topic": "Atomic Structure",
+        "options": [
+          "Positive",
+          "Negative",
+          "Neutral",
+          "Double positive"
+        ],
+        "answer": 2,
+        "explain": "A neutron has no charge."
+      },
+      {
+        "q": "The atomic number of an element is equal to the number of:",
+        "topic": "Atomic Structure",
+        "options": [
+          "Neutrons",
+          "Protons",
+          "Protons and neutrons",
+          "Electrons and neutrons"
+        ],
+        "answer": 1,
+        "explain": "Atomic number counts protons."
+      },
+      {
+        "q": "The mass number of an atom represents the total number of:",
+        "topic": "Atomic Structure",
+        "options": [
+          "Protons and neutrons",
+          "Electrons and protons",
+          "Electrons and neutrons",
+          "Electrons only"
+        ],
+        "answer": 0,
+        "explain": "Mass number counts nucleons."
+      },
+      {
+        "q": "How many neutrons are present in chlorine-37, given that its atomic number is 17?",
+        "topic": "Atomic Structure",
+        "options": [
+          "17",
+          "18",
+          "20",
+          "37"
+        ],
+        "answer": 2,
+        "explain": "37 − 17 = 20."
+      },
+      {
+        "q": "How many electrons are present in S²⁻ if the atomic number of sulphur is 16?",
+        "topic": "Atomic Structure",
+        "options": [
+          "14",
+          "16",
+          "18",
+          "20"
+        ],
+        "answer": 2,
+        "explain": "16 + 2 = 18."
+      },
+      {
+        "q": "How many electrons are present in Ca²⁺ if calcium has atomic number 20?",
+        "topic": "Atomic Structure",
+        "options": [
+          "18",
+          "20",
+          "22",
+          "40"
+        ],
+        "answer": 0,
+        "explain": "20 − 2 = 18."
+      },
+      {
+        "q": "Isotopes are atoms of the same element that have:",
+        "topic": "Atomic Structure",
+        "options": [
+          "Different proton numbers and the same mass number",
+          "The same atomic number but different mass numbers",
+          "The same number of neutrons and protons",
+          "Different atomic numbers and the same electron number"
+        ],
+        "answer": 1,
+        "explain": "They differ only in neutron number."
+      },
+      {
+        "q": "Isobars are nuclides that have the same:",
+        "topic": "Atomic Structure",
+        "options": [
+          "Atomic number",
+          "Number of protons",
+          "Mass number",
+          "Number of electrons"
+        ],
+        "answer": 2,
+        "explain": "Isobars share a mass number."
+      },
+      {
+        "q": "Isotones are nuclides that have the same number of:",
+        "topic": "Atomic Structure",
+        "options": [
+          "Protons",
+          "Electrons",
+          "Neutrons",
+          "Nucleons"
+        ],
+        "answer": 2,
+        "explain": "Isotones share a neutron number."
+      },
+      {
+        "q": "The relative atomic mass of an element is the:",
+        "topic": "Atomic Structure",
+        "options": [
+          "Mass of its most abundant isotope only",
+          "Weighted mean of the masses of its isotopes",
+          "Total number of its protons and electrons",
+          "Difference between its proton and neutron numbers"
+        ],
+        "answer": 1,
+        "explain": "It is weighted by isotopic abundance."
+      },
+      {
+        "q": "Chlorine has two isotopes, chlorine-35 and chlorine-37, in the ratio 3:1. Its relative atomic mass is:",
+        "topic": "Atomic Structure",
+        "options": [
+          "35.0",
+          "35.5",
+          "36.0",
+          "36.5"
+        ],
+        "answer": 1,
+        "explain": "(3 × 35 + 37) ÷ 4 = 35.5."
+      },
+      {
+        "q": "One mole of a substance contains approximately:",
+        "topic": "Mole Concept and Stoichiometry",
+        "options": [
+          "6.02 × 10²⁰ particles",
+          "6.02 × 10²¹ particles",
+          "6.02 × 10²³ particles",
+          "6.02 × 10²⁵ particles"
+        ],
+        "answer": 2,
+        "explain": "This is Avogadro's number."
+      },
+      {
+        "q": "The Aufbau principle states that electrons:",
+        "topic": "Atomic Structure",
+        "options": [
+          "Occupy higher-energy orbitals before lower ones",
+          "Fill lower-energy orbitals before higher-energy orbitals",
+          "Must always occur in pairs",
+          "Occupy only p orbitals"
+        ],
+        "answer": 1,
+        "explain": "Orbitals fill from lowest energy upward."
+      },
+      {
+        "q": "According to Hund's rule:",
+        "topic": "Atomic Structure",
+        "options": [
+          "Electrons pair up before occupying empty degenerate orbitals",
+          "Degenerate orbitals are occupied singly before pairing begins",
+          "Electrons occupy only the s subshell",
+          "All electrons have the same spin"
+        ],
+        "answer": 1,
+        "explain": "Single occupation comes before pairing."
+      },
+      {
+        "q": "An electron with quantum numbers n = 4 and l = 0 occupies which orbital?",
+        "topic": "Atomic Structure",
+        "options": [
+          "4p",
+          "3s",
+          "4s",
+          "4d"
+        ],
+        "answer": 2,
+        "explain": "l = 0 is an s orbital in shell 4."
+      },
+      {
+        "q": "The azimuthal quantum number l = 1 represents which type of subshell?",
+        "topic": "Atomic Structure",
+        "options": [
+          "s",
+          "p",
+          "d",
+          "f"
+        ],
+        "answer": 1,
+        "explain": "l = 0, 1, 2, 3 are s, p, d, f."
+      },
+      {
+        "q": "What are the possible magnetic quantum numbers for a p subshell?",
+        "topic": "Atomic Structure",
+        "options": [
+          "0 only",
+          "−1, 0 and +1",
+          "−2, −1, 0, +1 and +2",
+          "−3 to +3"
+        ],
+        "answer": 1,
+        "explain": "m ranges from −l to +l, with l = 1."
+      },
+      {
+        "q": "What is the correct ground-state electronic configuration of chlorine (atomic number 17)?",
+        "topic": "Atomic Structure",
+        "options": [
+          "1s² 2s² 2p⁶ 3s² 3p⁵",
+          "1s² 2s² 2p⁶ 3s¹ 3p⁶",
+          "1s² 2s² 2p⁵ 3s² 3p⁶",
+          "1s² 2s² 2p⁶ 3s² 3p⁶"
+        ],
+        "answer": 0,
+        "explain": "Chlorine has 17 electrons."
+      },
+      {
+        "q": "Which electronic configuration represents copper (atomic number 29)?",
+        "topic": "Atomic Structure",
+        "options": [
+          "[Ar] 4s² 3d⁹",
+          "[Ar] 4s¹ 3d¹⁰",
+          "[Ar] 4s² 3d¹⁰",
+          "[Ar] 4s¹ 3d⁹"
+        ],
+        "answer": 1,
+        "explain": "A full 3d subshell is more stable."
+      },
+      {
+        "q": "Atomic radius is defined as the distance from the:",
+        "topic": "Periodicity",
+        "options": [
+          "Outermost electron to the next atom",
+          "Nucleus to the outermost electron",
+          "Proton to the nearest neutron",
+          "Centre of one atom to the centre of another molecule"
+        ],
+        "answer": 1,
+        "explain": "It measures the size of the atom from its nucleus."
+      },
+      {
+        "q": "Atomic radius generally increases down a group because:",
+        "topic": "Periodicity",
+        "options": [
+          "Nuclear charge decreases",
+          "Additional electron shells are occupied",
+          "Electrons disappear from the atom",
+          "The number of protons becomes zero"
+        ],
+        "answer": 1,
+        "explain": "Each step down adds a shell."
+      },
+      {
+        "q": "Across a period from left to right, atomic radius generally:",
+        "topic": "Periodicity",
+        "options": [
+          "Increases",
+          "Decreases",
+          "Remains constant",
+          "First doubles and then becomes zero"
+        ],
+        "answer": 1,
+        "explain": "Stronger nuclear pull shrinks the atom."
+      },
+      {
+        "q": "One major reason atomic radius decreases across a period is that:",
+        "topic": "Periodicity",
+        "options": [
+          "The number of occupied shells increases",
+          "Nuclear charge increases while the number of occupied shells remains the same",
+          "The number of neutrons becomes constant",
+          "Electron shielding increases without limit"
+        ],
+        "answer": 1,
+        "explain": "More protons pull the same shell closer."
+      },
+      {
+        "q": "First ionization energy is the energy required to remove:",
+        "topic": "Periodicity",
+        "options": [
+          "A neutron from a nucleus",
+          "One electron from an isolated gaseous atom",
+          "A proton from a nucleus",
+          "Two electrons from a solid metal"
+        ],
+        "answer": 1,
+        "explain": "It refers to one electron from a gaseous atom."
+      },
+      {
+        "q": "Second ionization energy refers to the removal of an electron from:",
+        "topic": "Periodicity",
+        "options": [
+          "A neutral atom",
+          "A singly positively charged ion",
+          "A negatively charged ion",
+          "A neutral molecule only"
+        ],
+        "answer": 1,
+        "explain": "The first electron has already gone."
+      },
+      {
+        "q": "Ionization energy generally increases across a period because:",
+        "topic": "Periodicity",
+        "options": [
+          "Atomic radius and nuclear attraction both decrease",
+          "Nuclear charge increases and atomic radius decreases",
+          "The number of occupied shells increases",
+          "The outermost electrons become completely unbound"
+        ],
+        "answer": 1,
+        "explain": "Outer electrons are held more tightly."
+      },
+      {
+        "q": "Ionization energy generally decreases down a group because:",
+        "topic": "Periodicity",
+        "options": [
+          "Added shells increase the distance of outer electrons from the nucleus",
+          "Nuclear charge becomes zero",
+          "The number of protons decreases",
+          "Atoms lose all their electrons"
+        ],
+        "answer": 0,
+        "explain": "Distant electrons are easier to remove."
+      },
+      {
+        "q": "Electron affinity is associated with the energy change when a gaseous atom:",
+        "topic": "Periodicity",
+        "options": [
+          "Loses a neutron",
+          "Accepts an electron",
+          "Loses a proton",
+          "Gains a proton"
+        ],
+        "answer": 1,
+        "explain": "It concerns gaining an electron."
+      },
+      {
+        "q": "Which group of elements generally has a high affinity for electrons?",
+        "topic": "Periodicity",
+        "options": [
+          "Non-metals",
+          "Alkali metals only",
+          "Noble gases only",
+          "All metals equally"
+        ],
+        "answer": 0,
+        "explain": "Non-metals readily gain electrons."
+      },
+      {
+        "q": "Electronegativity is the relative ability of an atom in a molecule to:",
+        "topic": "Periodicity",
+        "options": [
+          "Repel protons",
+          "Attract electrons",
+          "Lose neutrons",
+          "Increase its mass number"
+        ],
+        "answer": 1,
+        "explain": "It is the pull on bonding electrons."
+      },
+      {
+        "q": "Electronegativity generally:",
+        "topic": "Periodicity",
+        "options": [
+          "Decreases across a period and increases down a group",
+          "Increases across a period and decreases down a group",
+          "Remains constant throughout the periodic table",
+          "Increases in both directions"
+        ],
+        "answer": 1,
+        "explain": "It is highest towards the top right."
+      },
+      {
+        "q": "Metallic character generally decreases:",
+        "topic": "Periodicity",
+        "options": [
+          "Down a group",
+          "Across a period from left to right",
+          "From top to bottom and left to right",
+          "Only among noble gases"
+        ],
+        "answer": 1,
+        "explain": "Elements lose electrons less readily across a period."
+      },
+      {
+        "q": "Down a group, metallic character generally:",
+        "topic": "Periodicity",
+        "options": [
+          "Increases",
+          "Decreases",
+          "Remains constant",
+          "Disappears immediately"
+        ],
+        "answer": 0,
+        "explain": "Outer electrons are lost more easily."
+      },
+      {
+        "q": "Which of the following is a factor that determines atomic radius?",
+        "topic": "Periodicity",
+        "options": [
+          "Shielding of outer electrons by inner electrons",
+          "Colour of the element",
+          "Physical shape of the sample",
+          "Atmospheric humidity"
+        ],
+        "answer": 0,
+        "explain": "Shielding reduces the nuclear pull."
+      },
+      {
+        "q": "The first ionization energy of potassium given in the lecture material is approximately:",
+        "topic": "Periodicity",
+        "options": [
+          "418.4 kJ/mol",
+          "760.0 kJ/mol",
+          "1,500 kJ/mol",
+          "3,068 kJ/mol"
+        ],
+        "answer": 0,
+        "explain": "Potassium loses its 4s electron easily."
+      },
+      {
+        "q": "The second ionization energy of potassium is much greater than its first because the second electron is removed from:",
+        "topic": "Periodicity",
+        "options": [
+          "A neutral potassium atom",
+          "A positively charged potassium ion",
+          "A neutron",
+          "A different element"
+        ],
+        "answer": 1,
+        "explain": "K⁺ holds its electrons tightly in a full shell."
+      },
+      {
+        "q": "Which equation correctly represents electron affinity?",
+        "topic": "Periodicity",
+        "options": [
+          "Y(g) → Y⁺(g) + e⁻",
+          "Y(g) + e⁻ → Y⁻(g)",
+          "Y⁻(g) → Y(g) + e⁻",
+          "Y(g) → Y²⁺(g) + 2e⁻"
+        ],
+        "answer": 1,
+        "explain": "A gaseous atom gains an electron."
+      },
+      {
+        "q": "The modern periodic table arranges elements according to increasing:",
+        "topic": "Periodicity",
+        "options": [
+          "Relative atomic mass",
+          "Atomic number",
+          "Number of neutrons",
+          "Density"
+        ],
+        "answer": 1,
+        "explain": "Moseley ordered elements by atomic number."
+      },
+      {
+        "q": "Isotopes of the same element generally have similar chemical properties because they possess the same:",
+        "topic": "Periodicity",
+        "options": [
+          "Number of neutrons",
+          "Number of protons and electron arrangement in neutral atoms",
+          "Mass number",
+          "Relative atomic mass"
+        ],
+        "answer": 1,
+        "explain": "Chemistry depends on electron arrangement."
       }
     ]
   }
