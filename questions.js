@@ -13,7 +13,9 @@ window.GST_CONFIG = {
   groupUrl: "https://chat.whatsapp.com/DZyIWhTEUMsHkJ5hI2mhN1?s=cl&p=a&iam=2",  // student group link
   premiumPrice: "₦2,000",   // shown on the Premium card and in the WhatsApp message
   premiumWhatsApp: "2349058237495",       // your WhatsApp number for premium requests: digits only, with country code, e.g. 2348012345678
-  freeDailyQuestions: 30,   // free users can practise this many questions a day (10, 20 or 30 at a time). Premium has no limit. Use 0 to remove the limit.
+  freeDailyQuestions: 20,   // most questions a free user can practise in one day. Premium has no limit. Use 0 to remove the limit.
+  freeBatchQuestions: 10,   // how many are open at a time
+  freeWaitHours: 4,         // hours to wait for the next set (if you change these, also update the moving bar and notices.js)
   freeExplanations: false,  // false = detailed explanations are for Premium only. true = free users see them too.
   shareUrl: "",             // your live website link, used in "Share score" messages. Leave empty to use the link the student is on.
   premiumGroupUrl: "",      // paste your premium WhatsApp group invite link here. Students see a Join button after unlocking.

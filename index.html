@@ -669,6 +669,7 @@ html[data-theme=dark] .opt.ok .t,html[data-theme=dark] .ro.right span{color:var(
     <section class="view" id="v-home" tabindex="-1" aria-labelledby="home-h" hidden>
       <div class="head"><div><h1 id="home-h"></h1><p>Start when you are ready.</p></div><div id="home-streak"></div></div>
       <div id="resume"></div>
+      <div id="home-quota"></div>
       <div id="home-group"></div>
       <div id="home-chal"></div>
       <div id="home-chan"></div>
@@ -964,8 +965,9 @@ function courseCards(){return `<div class="courses">${COURSES.map(c=>`<button cl
 function bindCourses(root){root.querySelectorAll(".course").forEach(b=>b.onclick=()=>openSetup(b.dataset.code))}
 function quotaCard(){
   if(isPremium()||!freeLimit())return `<div class="quota-card"><b>Unlimited practice</b><p>${isPremium()?"Premium is active. There is no daily question limit.":"There is no daily question limit."}</p></div>`;
-  const left=dailyLeft(),lim=freeLimit(),pct=Math.round((lim-left)/lim*100);
-  return `<div class="quota-card"><b>Free practice today</b><p>${left} of ${lim} questions left. It resets tomorrow.</p><div class="q-bar" aria-hidden="true"><i style="width:${pct}%"></i></div></div>`;
+  const left=dailyLeft(),lim=freeLimit(),used=Math.min(usedToday(),lim),pct=Math.round(used/lim*100);
+  const msg=left>0?left+" questions ready now. "+used+" of "+lim+" used today.":(used<lim?"Next "+freeBatch()+" questions in ":"New questions in ")+timerHtml();
+  return `<div class="quota-card"><b>Free practice today</b><p>${msg}</p><p><small>${ruleText()}</small></p><div class="q-bar" aria-hidden="true"><i style="width:${pct}%"></i></div></div>`;
 }
 function renderPremTeaser(){
   const el=$("#home-prem");
@@ -991,6 +993,7 @@ function homeGroup(){
 }
 function home(){
   homeGroup();
+  $("#home-quota").innerHTML=isPremium()||!freeLimit()?"":quotaCard();
   renderChanCard();renderStreak();renderChalCard();updateBell();maybePopNotice();
   const first=user.name.split(" ")[0];
   $("#home-h").textContent="Welcome, "+first;
@@ -1036,7 +1039,7 @@ function renderProfile(){
   $("#pf-card").innerHTML=`<div class="pf-card"><span class="pf-av" aria-hidden="true">${esc(init)}</span><div><b>${esc(u.name)}</b><span>${esc(u.department||"")}${u.faculty?", "+esc(u.faculty):""}</span><span>${esc(u.phone||"")}</span></div></div>`;
   $("#pf-prem").innerHTML=isPremium()
     ?`<div class="pf-prem"><div><b>Premium active</b><span>Unlimited practice and all Premium features are unlocked on this device.</span></div></div>`
-    :`<div class="pf-prem"><div><b>Free plan</b><span>${freeLimit()} practice questions a day.</span></div><button class="btn primary" id="pf-go" type="button">See Premium</button></div>`;
+    :`<div class="pf-prem"><div><b>Free plan</b><span>${ruleText()}</span></div><button class="btn primary" id="pf-go" type="button">See Premium</button></div>`;
   if(!isPremium())$("#pf-go").onclick=()=>tab("premium");
   const n=unseenCount(),url=CFG.whatsappUrl;
   $("#pf-list").innerHTML=`<div class="pf-list">
@@ -1044,7 +1047,7 @@ function renderProfile(){
     ${url?`<a class="pf-row" id="pf-chan" href="${esc(url)}" target="_blank" rel="noopener"><span>Official GST and LIB channel</span><small>Open</small></a>`:""}
     <button class="pf-row" id="pf-share" type="button"><span>Share this site</span><small>Invite friends</small></button>
     ${isStandalone()?"":`<button class="pf-row" id="pf-install" type="button"><span>Download app</span><small>Add to home screen</small></button>`}
-    <button class="pf-row danger" id="pf-out" type="button"><span>Log out</span></button></div><p class="note" style="text-align:center;margin-top:18px">App version 51</p>`;
+    <button class="pf-row danger" id="pf-out" type="button"><span>Log out</span></button></div><p class="note" style="text-align:center;margin-top:18px">App version 55</p>`;
   $("#pf-notice").onclick=()=>{openNotices();setTimeout(renderProfile,0)};
   if(url)$("#pf-chan").onclick=()=>store.set("gst.chanJoin",true);
   $("#pf-share").onclick=()=>doShare("Practise GST and LIB with OAU CBT: "+shareLink());
@@ -1070,16 +1073,51 @@ function isPremium(){const p=store.get("gst.premium",null);return !!(p&&p.token)
 const canWhy=()=>isPremium()||!!CFG.freeExplanations;
 const dayKey=()=>{const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()};
 const freeLimit=()=>{const n=+CFG.freeDailyQuestions;return n>0?n:0};
-function usedToday(){const u=store.get("gst.daily",null);return u&&u.d===dayKey()?u.n:0}
-function dailyLeft(){if(isPremium()||!freeLimit())return Infinity;return Math.max(0,freeLimit()-usedToday())}
+const freeBatch=()=>+CFG.freeBatchQuestions||10, freeWaitMs=()=>(+CFG.freeWaitHours||4)*36e5;
+function today(){
+  const u=store.get("gst.daily",null);
+  if(!u||u.d!==dayKey())return {d:dayKey(),n:0};
+  if(u.n>=freeBatch()&&!u.at){u.at=Date.now();store.set("gst.daily",u)}
+  return u;
+}
+function usedToday(){return today().n}
+function dailyLeft(){
+  if(isPremium()||!freeLimit())return Infinity;
+  const u=today(),first=Math.min(freeBatch(),freeLimit());
+  if(u.n<first)return first-u.n;
+  if(u.n<freeLimit()&&Date.now()>=u.at+freeWaitMs())return Math.min(freeBatch(),freeLimit()-u.n);
+  return 0;
+}
+function nextAt(){
+  const u=today(),m=new Date();m.setHours(24,0,0,0);
+  return u.n<freeLimit()?Math.min(u.at+freeWaitMs(),m.getTime()):m.getTime();
+}
+function clock(){
+  const s=Math.max(0,Math.ceil((nextAt()-Date.now())/1000)),p=x=>String(x).padStart(2,"0");
+  return p(Math.floor(s/3600))+":"+p(Math.floor(s/60)%60)+":"+p(s%60);
+}
+const timerHtml=()=>'<b class="q-wait" role="timer" style="display:block;font-size:34px;line-height:1.3;text-align:center;font-variant-numeric:tabular-nums;border:2px solid currentColor;border-radius:12px;padding:8px;margin:8px 0">'+clock()+'</b>';
+const ruleText=()=>"Free users get "+freeBatch()+" questions, then another "+freeBatch()+" after "+(freeWaitMs()/36e5)+" hours: "+freeLimit()+" a day.";
+setInterval(()=>{
+  if(isPremium()||!freeLimit())return;
+  const ready=dailyLeft()>0;
+  document.querySelectorAll(".q-wait").forEach(e=>{
+    const card=e.closest(".quota-card");
+    if(ready&&card)card.outerHTML=quotaCard();
+    else e.textContent=ready?"now. Close this and start again":clock();
+  });
+},1000);
 function useQuota(n){
   if(isPremium()||!freeLimit())return n;
   const left=dailyLeft();if(left<=0||n<=0){showLimit();return 0}
-  const g=Math.min(n,left);store.set("gst.daily",{d:dayKey(),n:usedToday()+g});return g;
+  const g=Math.min(n,left),u=today();u.n+=g;
+  if(u.n>=freeBatch()&&!u.at)u.at=Date.now();
+  store.set("gst.daily",u);return g;
 }
 function showLimit(){
   const price=CFG.premiumPrice||"\u20a62,000",href=buyHref(),a=$("#lm-buy");
-  $("#lm-p").textContent="Free users get "+freeLimit()+" practice questions a day. Your limit resets tomorrow. Premium has no daily question limits and adds detailed answer explanations and special revision sessions for "+price+".";
+  $("#lm-p").innerHTML=ruleText()+" "+(usedToday()<freeLimit()?"Your next "+freeBatch()+" questions open in ":"Your free questions return in ")+timerHtml()+". Premium has no daily question limits and adds detailed answer explanations and special revision sessions for "+String(price).replace(/</g,"&lt;")+".";
+  $("#lm-h").textContent=usedToday()<freeLimit()?"Your first free questions are used up":"You have used today's free practice";
   if(href){a.href=href;a.onclick=()=>{setTimeout(()=>$("#dlg-limit").close(),150)}}
   else{a.href="#";a.onclick=e=>{e.preventDefault();$("#dlg-limit").close();openPrem()}}
   if(!$("#dlg-limit").open)$("#dlg-limit").showModal();
@@ -1192,7 +1230,7 @@ function renderPremium(){
     </ul>
     <div class="prem-buy"><div><p class="price-l">Premium access</p><p class="price">${esc(price)}</p></div>
       <div class="prem-actions">${buy}<button class="btn quiet" id="prem-open" type="button">I already have a code</button></div></div>
-    ${lim?`<p class="prem-free"><b>Free plan:</b> limited practice of ${lim} questions a day. Topic practice, detailed explanations and revision sessions are for Premium students.</p>`:""}
+    ${lim?`<p class="prem-free"><b>Free plan:</b> ${ruleText()} Topic practice, detailed explanations and revision sessions are for Premium students.</p>`:""}
   </section>`;
   $("#prem-open").onclick=openPrem;
   if(!num)$("#prem-buy").onclick=openPrem;
@@ -1252,7 +1290,7 @@ function renderSetup(){
   if(pool<=0){
     tb="";
     sum=rev?"Nothing to revise yet. Questions you get wrong in an exam or practice collect here for your revision sessions."
-      :"You have used today's free practice. It resets tomorrow, or unlock Premium for no daily limits.";
+      :"No free questions right now. "+ruleText()+" See the timer on the home screen, or unlock Premium for no daily limits.";
   }else if(SU.mode==="exam"){
     tb=`<b>${mins} minute${mins>1?"s":""}</b>for ${(SU.count===full&&!SIZES.includes(SU.count)&&prem)?"all the":SU.count} questions (${perQ} minute${perQ===1?"":"s"} each). The clock starts when you tap Start exam.`;
   }else if(rev){
@@ -1261,7 +1299,7 @@ function renderSetup(){
     tb=`<b>No timer</b>Take your time. You see the correct answer${canWhy()?" and the explanation":""} after each question.`;
   }
   $("#ss-time").innerHTML=tb;$("#ss-time").hidden=!tb;$("#ss-time").classList.toggle("none",SU.mode!=="exam");
-  if(!prem&&freeLimit()&&pool>0)sum="Free practice left today: "+left+" of "+freeLimit()+" questions.";
+  if(!prem&&freeLimit()&&pool>0)sum="Free questions ready now: "+left+". "+ruleText();
   $("#ss-sum").textContent=sum;$("#ss-sum").hidden=!sum;
   $("#ss-go").textContent=SU.mode==="exam"?"Start exam":rev?"Start revision":"Start practice";
   $("#ss-go").disabled=pool<=0;
@@ -1694,5 +1732,5 @@ loadPremium().then(()=>{syncOffline();if(user&&!$("#v-home").hidden&&!document.q
   });
 })();
 </script>
-<style>#tk{position:fixed;left:0;right:0;bottom:0;height:34px;line-height:34px;display:flex;z-index:29;background:#0b2545;color:#fff;font-size:13px}#tk b{background:#f2b705;color:#111;padding:0 10px}#tk div{flex:1;overflow:hidden;white-space:nowrap}#tk span{display:inline-block;padding-left:100%;animation:tkm 60s linear infinite}#tk div:hover span,#tk div:active span{animation-play-state:paused}@keyframes tkm{to{transform:translateX(-100%)}}body::after{content:"";display:block;height:40px}</style><div id="tk"><b>UPDATE</b><div><span>Premium access unlocks all features on the website &nbsp; | &nbsp; Likely questions for other general courses will be added &nbsp; | &nbsp; Free users get 30 questions daily; premium users have access to all &nbsp; | &nbsp; Download the app: on Android, open the site in Chrome, tap the menu, then “Install app” or “Add to Home screen”. On iPhone, open it in Safari, tap Share, then “Add to Home Screen” &nbsp; | &nbsp; Make sure you are in the official channel &nbsp; | &nbsp; Always check the notification bell on the home screen &nbsp; | &nbsp; Do not share your matric number or registration number with strangers</span></div></div><script>setInterval(()=>{const n=document.querySelector(".tabbar");document.getElementById("tk").style.bottom=(n?n.offsetHeight:0)+"px"},300)</script></body>
+<style>#tk{position:fixed;left:0;right:0;bottom:0;height:34px;line-height:34px;display:flex;z-index:29;background:#0b2545;color:#fff;font-size:13px}#tk b{background:#f2b705;color:#111;padding:0 10px}#tk div{flex:1;overflow:hidden;white-space:nowrap}#tk span{display:inline-block;padding-left:100%;animation:tkm 60s linear infinite}#tk div:hover span,#tk div:active span{animation-play-state:paused}@keyframes tkm{to{transform:translateX(-100%)}}body::after{content:"";display:block;height:40px}</style><div id="tk"><b>UPDATE</b><div><span>Premium access unlocks all features on the website &nbsp; | &nbsp; Likely questions for other general courses will be added &nbsp; | &nbsp; Free users get 10 questions, then 10 more after 4 hours (20 a day). Premium users have access to all &nbsp; | &nbsp; Download the app: on Android, open the site in Chrome, tap the menu, then “Install app” or “Add to Home screen”. On iPhone, open it in Safari, tap Share, then “Add to Home Screen” &nbsp; | &nbsp; Make sure you are in the official channel &nbsp; | &nbsp; Always check the notification bell on the home screen &nbsp; | &nbsp; Do not share your matric number or registration number with strangers</span></div></div><script>setInterval(()=>{const n=document.querySelector(".tabbar");document.getElementById("tk").style.bottom=(n?n.offsetHeight:0)+"px"},300)</script></body>
 </html>

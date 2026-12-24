@@ -20,6 +20,18 @@
    ========================================================== */
 window.GST_NOTICES = [
   {
+    id: "2026-12-24-a",
+    icon: "alert",
+    type: "update",
+    popup: true,
+    premium: true,
+    date: "24 Dec 2026",
+    title: "New free practice limit",
+    text: "Free users now get 10 questions, then another 10 after 4 hours, for a total of 20 a day. A timer on the home screen shows when your next questions open. It starts again the next day. Premium has no daily limit.",
+    link: "",
+    linkText: ""
+  },
+  {
     id: "2026-12-16-b",
     icon: "download",
     type: "update",
