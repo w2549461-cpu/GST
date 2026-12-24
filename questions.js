@@ -7717,5 +7717,2387 @@ window.GST_COURSES = [
         "explain": "Chemistry depends on electron arrangement."
       }
     ]
+  },
+  {
+    "code": "PHY 101",
+    "title": "",
+    "questions": [
+      {
+        "q": "The period of a simple pendulum is T = 2π√(l/g). If the percentage errors in l and g are 2% and 4% respectively, the maximum percentage error in T is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "3%",
+          "6%",
+          "1%",
+          "4%"
+        ],
+        "answer": 0,
+        "explain": "Half of 2% plus half of 4% is 3%."
+      },
+      {
+        "q": "Which of the following observers is necessarily in a non-inertial frame of reference?",
+        "topic": "Time and Space",
+        "options": [
+          "An observer in a train moving with constant velocity on a straight track",
+          "An observer in a stationary laboratory",
+          "An observer in a car accelerating along a straight road",
+          "An observer in a spacecraft moving with constant velocity"
+        ],
+        "answer": 2,
+        "explain": "An accelerating frame is non-inertial."
+      },
+      {
+        "q": "An inertial frame of reference is one in which:",
+        "topic": "Time and Space",
+        "options": [
+          "Every object must remain at rest",
+          "Newton's first law is valid",
+          "All objects accelerate uniformly",
+          "Centrifugal force must always exist"
+        ],
+        "answer": 1,
+        "explain": "Newton's first law holds in inertial frames."
+      },
+      {
+        "q": "If Z = A²/B and the percentage errors in A and B are 1.0% and 3.0% respectively, the maximum percentage error in Z is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "5%",
+          "2%",
+          "4%",
+          "1%"
+        ],
+        "answer": 0,
+        "explain": "2 × 1% + 3% = 5%."
+      },
+      {
+        "q": "Dimensional analysis can be used to establish that:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "An equation is physically correct in every respect",
+          "All numerical constants in an equation are correct",
+          "The dimensions on both sides of a valid equation must agree",
+          "Every physical equation must contain all three dimensions"
+        ],
+        "answer": 2,
+        "explain": "A valid equation is dimensionally consistent."
+      },
+      {
+        "q": "When two connected bodies are treated as a single system to calculate their acceleration, the tension in the connecting string is:",
+        "topic": "Forces",
+        "options": [
+          "Always the largest external force",
+          "An internal force that cancels when considering the whole system",
+          "Always equal to the weight of the heavier body",
+          "The force responsible for changing the total mass"
+        ],
+        "answer": 1,
+        "explain": "The two tension forces are internal to the system."
+      },
+      {
+        "q": "A collision has a coefficient of restitution of zero. The collision is:",
+        "topic": "Momentum",
+        "options": [
+          "Perfectly elastic",
+          "Partially elastic",
+          "Perfectly inelastic",
+          "An explosion"
+        ],
+        "answer": 2,
+        "explain": "With e = 0 the bodies do not separate."
+      },
+      {
+        "q": "A force performs zero work on a body undergoing displacement when:",
+        "topic": "Forces",
+        "options": [
+          "The force and displacement are parallel",
+          "The force and displacement are perpendicular",
+          "The force is twice the displacement",
+          "The displacement is zero only"
+        ],
+        "answer": 1,
+        "explain": "W = Fs cos θ, and cos 90° = 0."
+      },
+      {
+        "q": "Newton's third-law force pairs:",
+        "topic": "Forces",
+        "options": [
+          "Act on the same body and cancel each other",
+          "Always act vertically",
+          "Are equal only when bodies have equal masses",
+          "Act on different bodies"
+        ],
+        "answer": 3,
+        "explain": "Action and reaction act on different bodies."
+      },
+      {
+        "q": "The magnitude of a unit vector is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "Zero",
+          "Equal to the magnitude of the original vector",
+          "One",
+          "Dependent on the coordinate system"
+        ],
+        "answer": 2,
+        "explain": "A unit vector has magnitude one."
+      },
+      {
+        "q": "For a satellite in a circular orbit, the magnitude of its gravitational potential energy is:",
+        "topic": "Gravitation",
+        "options": [
+          "Equal to its kinetic energy",
+          "Half its kinetic energy",
+          "Three times its kinetic energy",
+          "Twice its kinetic energy"
+        ],
+        "answer": 3,
+        "explain": "U = −GMm/r and KE = GMm/2r."
+      },
+      {
+        "q": "Which type of experimental error is not generally reduced by repeating a measurement and taking the average?",
+        "topic": "Measurements and Errors",
+        "options": [
+          "Random error",
+          "Systematic error",
+          "Timing fluctuation",
+          "Random parallax variation"
+        ],
+        "answer": 1,
+        "explain": "A systematic error shifts every reading the same way."
+      },
+      {
+        "q": "A force acts perpendicular to the instantaneous velocity of a moving particle. The instantaneous power delivered by the force is:",
+        "topic": "Forces",
+        "options": [
+          "Maximum",
+          "Zero",
+          "Negative",
+          "Equal to the kinetic energy"
+        ],
+        "answer": 1,
+        "explain": "P = Fv cos 90° = 0."
+      },
+      {
+        "q": "Which statement about escape velocity is correct?",
+        "topic": "Gravitation",
+        "options": [
+          "It increases with the mass of the escaping object",
+          "It depends only on the escaping object's mass",
+          "It decreases when the planet's mass increases",
+          "It is independent of the mass of the escaping object"
+        ],
+        "answer": 3,
+        "explain": "v = √(2GM/r) does not contain the object's mass."
+      },
+      {
+        "q": "Which of the following correctly describes an event in an accelerating reference frame?",
+        "topic": "Time and Space",
+        "options": [
+          "Newton's first law must hold without modification",
+          "No fictitious forces can appear",
+          "The frame is necessarily inertial",
+          "Fictitious forces may be introduced to describe motion within the frame"
+        ],
+        "answer": 3,
+        "explain": "Fictitious forces account for the frame's acceleration."
+      },
+      {
+        "q": "A quantity is defined as P = x³/y². If the percentage errors in x and y are 1% and 2% respectively, the maximum percentage error in P is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "5%",
+          "7%",
+          "4%",
+          "1%"
+        ],
+        "answer": 1,
+        "explain": "3 × 1% + 2 × 2% = 7%."
+      },
+      {
+        "q": "A system initially moves with a constant centre-of-mass velocity. If only internal forces act on the system, the centre of mass:",
+        "topic": "Centre of Mass",
+        "options": [
+          "Must stop moving",
+          "Must accelerate",
+          "Continues with constant velocity",
+          "Must move in a circular path"
+        ],
+        "answer": 2,
+        "explain": "Internal forces cannot accelerate the centre of mass."
+      },
+      {
+        "q": "If two vectors are interchanged in a cross product, the result:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "Remains unchanged",
+          "Becomes zero",
+          "Doubles",
+          "Reverses direction"
+        ],
+        "answer": 3,
+        "explain": "B × A = −(A × B)."
+      },
+      {
+        "q": "The trajectory of an ideal projectile launched at an angle to the horizontal (other than vertically) is:",
+        "topic": "Motion",
+        "options": [
+          "Parabolic",
+          "Circular",
+          "Elliptical",
+          "Straight"
+        ],
+        "answer": 0,
+        "explain": "Height is a quadratic function of horizontal distance."
+      },
+      {
+        "q": "A dimensionally homogeneous equation is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "Guaranteed to describe the correct physical law",
+          "Not guaranteed to be physically correct",
+          "Guaranteed to have the correct numerical constants",
+          "Always experimentally verified"
+        ],
+        "answer": 1,
+        "explain": "Dimensions cannot check numerical constants."
+      },
+      {
+        "q": "Two equal masses undergo a one-dimensional perfectly elastic collision. The second mass is initially stationary. After collision:",
+        "topic": "Momentum",
+        "options": [
+          "Both masses move at half the initial speed",
+          "Both masses remain stationary",
+          "The first mass stops and the second takes its initial velocity",
+          "The first mass reverses direction with the same speed"
+        ],
+        "answer": 2,
+        "explain": "Equal masses exchange velocities."
+      },
+      {
+        "q": "At a point where the net gravitational field due to several masses is zero, the gravitational potential must:",
+        "topic": "Gravitation",
+        "options": [
+          "Be zero",
+          "Not necessarily be zero",
+          "Be positive",
+          "Be infinite"
+        ],
+        "answer": 1,
+        "explain": "Potentials are scalars and do not cancel like fields."
+      },
+      {
+        "q": "Which of the following is a scalar quantity?",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "Acceleration",
+          "Momentum",
+          "Displacement",
+          "Work"
+        ],
+        "answer": 3,
+        "explain": "Work has magnitude only."
+      },
+      {
+        "q": "If the orbital radius of a satellite becomes four times its original value, its new orbital period is:",
+        "topic": "Gravitation",
+        "options": [
+          "Eight times the original period",
+          "Four times the original period",
+          "Twice the original period",
+          "Sixteen times the original period"
+        ],
+        "answer": 0,
+        "explain": "T is proportional to r^1.5, and 4^1.5 = 8."
+      },
+      {
+        "q": "Pressure is defined as:",
+        "topic": "Forces",
+        "options": [
+          "Force multiplied by area",
+          "Force per unit area",
+          "Work per unit time",
+          "Momentum per unit volume"
+        ],
+        "answer": 1,
+        "explain": "P = F/A."
+      },
+      {
+        "q": "Two vectors of equal magnitude act in opposite directions. Their resultant is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "Twice either vector",
+          "Equal to either vector",
+          "Half either vector",
+          "Zero"
+        ],
+        "answer": 3,
+        "explain": "They cancel."
+      },
+      {
+        "q": "In an ideal system consisting of a massless string passing over a frictionless pulley, the tension is:",
+        "topic": "Forces",
+        "options": [
+          "Different on each side",
+          "Zero at the pulley",
+          "Uniform throughout the string",
+          "Equal to the combined weight of the bodies"
+        ],
+        "answer": 2,
+        "explain": "An ideal string and pulley give equal tension throughout."
+      },
+      {
+        "q": "According to Kepler's first law, planetary orbits are:",
+        "topic": "Gravitation",
+        "options": [
+          "Perfect circles with the Sun at the centre",
+          "Ellipses with the Sun at one focus",
+          "Parabolas with the Sun at one end",
+          "Straight lines through the Sun"
+        ],
+        "answer": 1,
+        "explain": "This is Kepler's law of ellipses."
+      },
+      {
+        "q": "A quantity is given by Z = A²B³/C. If the percentage errors in A, B and C are 1%, 2% and 3% respectively, the maximum percentage error in Z is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "7%",
+          "9%",
+          "10%",
+          "11%"
+        ],
+        "answer": 3,
+        "explain": "2(1%) + 3(2%) + 3% = 11%."
+      },
+      {
+        "q": "A stationary bomb explodes into two fragments. Neglecting external forces, the total momentum immediately after the explosion is:",
+        "topic": "Momentum",
+        "options": [
+          "Zero",
+          "Equal to the sum of the kinetic energies",
+          "Positive",
+          "Negative"
+        ],
+        "answer": 0,
+        "explain": "Momentum is conserved from zero."
+      },
+      {
+        "q": "A physical quantity F is related to displacement x, velocity v, and a constant k by F = kx²/v. What is the dimensional formula of k?",
+        "topic": "Measurements and Errors",
+        "options": [
+          "MLT⁻³",
+          "MT⁻²",
+          "ML⁻¹T⁻¹",
+          "MT⁻³"
+        ],
+        "answer": 3,
+        "explain": "[F] = MLT⁻² and [x²/v] = LT. Therefore [k] = MLT⁻²/(LT) = MT⁻³."
+      },
+      {
+        "q": "Two vectors are given by A = 3i − 4j and B = 4i + 3j. The angle between them is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "0°",
+          "45°",
+          "90°",
+          "180°"
+        ],
+        "answer": 2,
+        "explain": "A·B = 3(4) + (−4)(3) = 0. A zero dot product for non-zero vectors means they are perpendicular."
+      },
+      {
+        "q": "A projectile is fired with an initial speed of 25 m/s at an angle whose sine and cosine are respectively 0.8 and 0.6. If it lands at the same level, its time of flight is: (Take g = 10 m/s².)",
+        "topic": "Motion",
+        "options": [
+          "2 seconds",
+          "4 seconds",
+          "5 seconds",
+          "8 seconds"
+        ],
+        "answer": 1,
+        "explain": "T = 2u sinθ/g = 2(25)(0.8)/10 = 4 s."
+      },
+      {
+        "q": "Two point masses exert a gravitational force F on each other. If their separation is doubled without changing their masses, the new force is:",
+        "topic": "Gravitation",
+        "options": [
+          "4F",
+          "2F",
+          "F/2",
+          "F/4"
+        ],
+        "answer": 3,
+        "explain": "Newton's law gives F ∝ 1/r². Doubling r gives F' = F/2² = F/4."
+      },
+      {
+        "q": "A block of mass 5 kg is pulled horizontally by a force of 50 N on a rough surface. If the coefficient of kinetic friction is 0.2, its acceleration is: (Take g = 10 m/s².)",
+        "topic": "Forces",
+        "options": [
+          "5 m/s²",
+          "6 m/s²",
+          "8 m/s²",
+          "10 m/s²"
+        ],
+        "answer": 2,
+        "explain": "N = mg = 50 N; fk = μkN = 10 N. a = (50 − 10)/5 = 8 m/s²."
+      },
+      {
+        "q": "A bullet of mass 0.02 kg travels at 300 m/s and embeds itself in a stationary wooden block of mass 1.48 kg. The common velocity immediately after impact is:",
+        "topic": "Momentum",
+        "options": [
+          "2 m/s",
+          "4 m/s",
+          "6 m/s",
+          "8 m/s"
+        ],
+        "answer": 1,
+        "explain": "Conservation of momentum: v = (0.02×300)/(0.02+1.48) = 6/1.5 = 4 m/s."
+      },
+      {
+        "q": "Two particles of masses 1 kg and 3 kg are located at x = 0 and x = 8 m, respectively. The centre of mass is located:",
+        "topic": "Centre of Mass",
+        "options": [
+          "6 m from the origin",
+          "4 m from the origin",
+          "2 m from the origin",
+          "8 m from the origin"
+        ],
+        "answer": 0,
+        "explain": "xCM = (1×0 + 3×8)/(1+3) = 24/4 = 6 m."
+      },
+      {
+        "q": "The position vector of a particle is r = (2t³ − 3t)i + 4t²j. What is the magnitude of its acceleration at t = 2 s?",
+        "topic": "Motion",
+        "options": [
+          "8√2 m/s²",
+          "8√5 m/s²",
+          "8√8 m/s²",
+          "8√10 m/s²"
+        ],
+        "answer": 3,
+        "explain": "a = d²r/dt² = 12t i + 8j. At t=2, a = 24i + 8j; |a| = √(24²+8²) = 8√10 m/s²."
+      },
+      {
+        "q": "The dimensional formula of the coefficient of viscosity is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "MLT⁻²",
+          "ML⁻¹T⁻¹",
+          "ML²T⁻²",
+          "ML⁻²T⁻¹"
+        ],
+        "answer": 1,
+        "explain": "Viscosity η = shear stress / velocity gradient, giving dimensions ML⁻¹T⁻¹."
+      },
+      {
+        "q": "Two trains move towards each other with speeds of 20 m/s and 15 m/s. Their relative speed of approach is:",
+        "topic": "Motion",
+        "options": [
+          "5 m/s",
+          "20 m/s",
+          "35 m/s",
+          "300 m/s"
+        ],
+        "answer": 2,
+        "explain": "For opposite directions, relative speed of approach = 20 + 15 = 35 m/s."
+      },
+      {
+        "q": "Two measured quantities are A = (5.0 ± 0.1) m and B = (2.0 ± 0.2) m. What is the maximum percentage error in A + B?",
+        "topic": "Measurements and Errors",
+        "options": [
+          "Approximately 4.29%",
+          "3%",
+          "5%",
+          "6%"
+        ],
+        "answer": 0,
+        "explain": "Sum = 7.0 m; maximum absolute error = 0.1 + 0.2 = 0.3 m. Percentage error = (0.3/7)×100 ≈ 4.29%."
+      },
+      {
+        "q": "Given A = 2i + j and B = 3i − 6j, the cross product A × B is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "15k",
+          "9k",
+          "−9k",
+          "−15k"
+        ],
+        "answer": 3,
+        "explain": "A×B has k-component AxBy − AyBx = 2(−6) − 1(3) = −15."
+      },
+      {
+        "q": "Two particles of masses 3 kg and 2 kg are connected by a light string over a smooth pulley. Taking g = 10 m/s², the acceleration of the system and the tension are respectively:",
+        "topic": "Forces",
+        "options": [
+          "1 m/s², 20 N",
+          "2 m/s², 24 N",
+          "4 m/s², 30 N",
+          "5 m/s², 15 N"
+        ],
+        "answer": 1,
+        "explain": "Atwood acceleration a = (3−2)g/(3+2) = 2 m/s². T = 2(10+2) = 24 N for the lighter mass."
+      },
+      {
+        "q": "A car completes one full revolution around a circular track of circumference 400 m. Which statement is correct at the end of the revolution?",
+        "topic": "Time and Space",
+        "options": [
+          "Distance and displacement are both zero",
+          "Distance is zero, displacement is 400 m",
+          "Distance is 400 m, displacement is zero",
+          "Distance and displacement are both 400 m"
+        ],
+        "answer": 2,
+        "explain": "A complete circuit has path length 400 m but ends at the starting point, so displacement is zero."
+      },
+      {
+        "q": "Two particles of masses 2 kg and 3 kg move along the same straight line with velocities 3 m/s and −1 m/s, respectively. The velocity of their centre of mass is:",
+        "topic": "Centre of Mass",
+        "options": [
+          "0.6 m/s",
+          "1.0 m/s",
+          "1.5 m/s",
+          "2.0 m/s"
+        ],
+        "answer": 0,
+        "explain": "vCM = (2×3 + 3×(−1))/(2+3) = 3/5 = 0.6 m/s."
+      },
+      {
+        "q": "The gravitational potential at a point a distance r from the centre of a planet is V. At a distance 2r, the potential is:",
+        "topic": "Gravitation",
+        "options": [
+          "2V",
+          "4V",
+          "V/4",
+          "V/2"
+        ],
+        "answer": 3,
+        "explain": "V = −GM/r, so at 2r the potential is −GM/(2r) = V/2."
+      },
+      {
+        "q": "The dimensional formula of the universal gravitational constant G is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "ML³T⁻²",
+          "M⁻¹L³T⁻²",
+          "M⁻¹LT⁻²",
+          "ML⁻²T⁻¹"
+        ],
+        "answer": 1,
+        "explain": "From F = Gm₁m₂/r², [G] = [F][r²]/[m²] = M⁻¹L³T⁻²."
+      },
+      {
+        "q": "A person walks 6 m east and then 8 m north. The magnitude and direction of the resultant displacement are approximately:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "14 m, 53.1° north of east",
+          "10 m, 36.9° north of east",
+          "10 m, 53.1° north of east",
+          "14 m, 36.9° north of east"
+        ],
+        "answer": 2,
+        "explain": "Resultant magnitude = √(6²+8²) = 10 m; direction = tan⁻¹(8/6) = 53.1° north of east."
+      },
+      {
+        "q": "A projectile is launched vertically with a speed of 20 m/s. The time taken to reach maximum height is: (Take g = 10 m/s².)",
+        "topic": "Motion",
+        "options": [
+          "1 second",
+          "4 seconds",
+          "2 seconds",
+          "5 seconds"
+        ],
+        "answer": 2,
+        "explain": "At maximum height, v = 0 = u − gt; t = u/g = 20/10 = 2 s."
+      },
+      {
+        "q": "A 10 kg block rests on a smooth plane inclined at 60° to the horizontal. Its normal reaction is: (Take g = 10 m/s².)",
+        "topic": "Forces",
+        "options": [
+          "100 N",
+          "50 N",
+          "86.6 N",
+          "25 N"
+        ],
+        "answer": 1,
+        "explain": "On an incline N = mg cos60° = 10×10×0.5 = 50 N."
+      },
+      {
+        "q": "A ball of mass 0.2 kg approaches a wall at 15 m/s and rebounds in the opposite direction at 10 m/s. The magnitude of the impulse delivered by the wall is:",
+        "topic": "Momentum",
+        "options": [
+          "1 Ns",
+          "2 Ns",
+          "3 Ns",
+          "5 Ns"
+        ],
+        "answer": 3,
+        "explain": "Take toward the wall as positive: Δp = m(−10−15) = −5 Ns. Magnitude = 5 Ns."
+      },
+      {
+        "q": "A point has Cartesian coordinates (−3, 4). Its polar coordinates, taking the angle anticlockwise from the positive x-axis, are approximately:",
+        "topic": "Time and Space",
+        "options": [
+          "(5, 126.9°)",
+          "(5, 53.1°)",
+          "(7, 126.9°)",
+          "(5, 306.9°)"
+        ],
+        "answer": 0,
+        "explain": "r = √(9+16) = 5. The point is in quadrant II, so θ = 180°−tan⁻¹(4/3) ≈ 126.9°."
+      },
+      {
+        "q": "If A = 5i − 2j and B = 3i + 4j, then A − B is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "8i + 2j",
+          "2i − 6j",
+          "2i + 6j",
+          "8i − 6j"
+        ],
+        "answer": 1,
+        "explain": "A−B = (5−3)i + (−2−4)j = 2i−6j."
+      },
+      {
+        "q": "At an altitude equal to the radius of a planet above its surface, the acceleration due to gravity is:",
+        "topic": "Gravitation",
+        "options": [
+          "g/2",
+          "g/3",
+          "g/8",
+          "g/4"
+        ],
+        "answer": 3,
+        "explain": "At h=R, distance from the centre is 2R. gh/g = (R/2R)² = 1/4."
+      },
+      {
+        "q": "The dimensional formula of pressure is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "ML⁻¹T⁻²",
+          "MLT⁻²",
+          "ML²T⁻²",
+          "M⁻¹LT⁻²"
+        ],
+        "answer": 0,
+        "explain": "Pressure = force/area = (MLT⁻²)/L² = ML⁻¹T⁻²."
+      },
+      {
+        "q": "Two projectiles are launched with the same speed at angles 30° and 60° to the horizontal. If they land at their launch level, their ranges are:",
+        "topic": "Motion",
+        "options": [
+          "In the ratio 1:2",
+          "In the ratio 2:1",
+          "Equal",
+          "In the ratio √3:1"
+        ],
+        "answer": 2,
+        "explain": "Range R = u²sin2θ/g. For 30° and 60°, sin60° = sin120°, hence equal ranges."
+      },
+      {
+        "q": "The orbital radius of a satellite is doubled while the central planet remains unchanged. The new orbital period is:",
+        "topic": "Gravitation",
+        "options": [
+          "Twice the original period",
+          "Four times the original period",
+          "Eight times the original period",
+          "2√2 times the original period"
+        ],
+        "answer": 3,
+        "explain": "Kepler's third law gives T ∝ r³ᐟ². Doubling r multiplies T by 2³ᐟ² = 2√2."
+      },
+      {
+        "q": "A stone is dropped from rest from a height. How far does it fall in the first three seconds, assuming g = 10 m/s²?",
+        "topic": "Motion",
+        "options": [
+          "15 m",
+          "30 m",
+          "45 m",
+          "90 m"
+        ],
+        "answer": 2,
+        "explain": "s = ½gt² = ½×10×3² = 45 m."
+      },
+      {
+        "q": "A vector has components Ax = −8 and Ay = 6. Its magnitude is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "14",
+          "10",
+          "2",
+          "48"
+        ],
+        "answer": 1,
+        "explain": "|A| = √[(-8)²+6²] = √100 = 10."
+      },
+      {
+        "q": "At a depth equal to one-quarter of a planet's radius beneath its surface, the acceleration due to gravity is:",
+        "topic": "Gravitation",
+        "options": [
+          "g/4",
+          "g/2",
+          "3g/4",
+          "g"
+        ],
+        "answer": 2,
+        "explain": "For uniform density, gd = g(1−d/R) = g(1−1/4) = 3g/4."
+      },
+      {
+        "q": "Which of the following has the dimensions of power?",
+        "topic": "Measurements and Errors",
+        "options": [
+          "ML²T⁻²",
+          "MLT⁻²",
+          "ML²T⁻³",
+          "ML⁻¹T⁻²"
+        ],
+        "answer": 2,
+        "explain": "Power = work/time = force×velocity, with dimensions ML²T⁻³."
+      },
+      {
+        "q": "Static friction:",
+        "topic": "Forces",
+        "options": [
+          "Always has magnitude μsN",
+          "Is always greater than the applied force",
+          "Acts in the direction of impending motion",
+          "Adjusts up to a maximum value of μsN"
+        ],
+        "answer": 3,
+        "explain": "Static friction adjusts to the value needed, up to its limiting value fs,max = μsN."
+      },
+      {
+        "q": "Two masses of 5 kg and 3 kg are connected over a smooth pulley. What are the acceleration and tension, respectively? (Take g = 10 m/s².)",
+        "topic": "Forces",
+        "options": [
+          "2.5 m/s², 37.5 N",
+          "2 m/s², 30 N",
+          "5 m/s², 25 N",
+          "1.5 m/s², 40 N"
+        ],
+        "answer": 0,
+        "explain": "a = (5−3)g/(5+3) = 2.5 m/s². T = 3(10+2.5) = 37.5 N."
+      },
+      {
+        "q": "In a two-dimensional collision where external impulse is negligible, which quantities must be conserved?",
+        "topic": "Momentum",
+        "options": [
+          "Kinetic energy in both directions for every collision",
+          "Momentum separately along the x- and y-axes",
+          "Speed of every individual object",
+          "The velocity of each object separately"
+        ],
+        "answer": 1,
+        "explain": "With negligible external impulse, total momentum is conserved separately in each Cartesian direction."
+      },
+      {
+        "q": "Two point masses of 100 kg and 400 kg are separated by 3 m. The point between them where the net gravitational field is zero is:",
+        "topic": "Gravitation",
+        "options": [
+          "1 m from the 100 kg mass",
+          "1.5 m from the 100 kg mass",
+          "2 m from the 100 kg mass",
+          "2.5 m from the 100 kg mass"
+        ],
+        "answer": 0,
+        "explain": "Set G100/x² = G400/(3−x)². Then (3−x)/x=2, giving x=1 m from the lighter mass."
+      },
+      {
+        "q": "A projectile is launched at 30 m/s at an angle of 45° to the horizontal. Its maximum horizontal range, for g = 10 m/s², is:",
+        "topic": "Motion",
+        "options": [
+          "45 m",
+          "60 m",
+          "90 m",
+          "120 m"
+        ],
+        "answer": 2,
+        "explain": "Maximum range occurs at 45°: Rmax = u²/g = 30²/10 = 90 m."
+      },
+      {
+        "q": "A constant force of 10 N acts on a body through a displacement of 20 m. If the angle between the force and displacement is 60°, the work done is:",
+        "topic": "Forces",
+        "options": [
+          "50 J",
+          "100 J",
+          "150 J",
+          "200 J"
+        ],
+        "answer": 1,
+        "explain": "W = Fs cos60° = 10×20×0.5 = 100 J."
+      },
+      {
+        "q": "The velocity of A relative to B is given by:",
+        "topic": "Motion",
+        "options": [
+          "vB − vA",
+          "vA + vB",
+          "vA − vB",
+          "vA vB"
+        ],
+        "answer": 2,
+        "explain": "Relative velocity vA/B = vA−vB."
+      },
+      {
+        "q": "A quantity Q with the dimensions of work is related to mass m and velocity v by Q = kmᵃvᵇ, where k is dimensionless. What are the required values of a and b?",
+        "topic": "Measurements and Errors",
+        "options": [
+          "a = 1, b = 2",
+          "a = −1, b = 1",
+          "a = 0, b = −1",
+          "a = 1, b = −2"
+        ],
+        "answer": 0,
+        "explain": "[Q]=ML²T⁻² and [mᵃvᵇ]=MᵃLᵇT⁻ᵇ. Equating powers gives a=1 and b=2."
+      },
+      {
+        "q": "The position vector of a particle is r = 2i − 3j + 6k. Its distance from the origin is:",
+        "topic": "Time and Space",
+        "options": [
+          "5 m",
+          "6 m",
+          "7 m",
+          "9 m"
+        ],
+        "answer": 2,
+        "explain": "Magnitude = √(2²+(−3)²+6²) = √49 = 7 m."
+      },
+      {
+        "q": "A body of mass 2 kg is acted upon by two horizontal forces of 10 N eastward and 6 N westward. Its acceleration is:",
+        "topic": "Forces",
+        "options": [
+          "8 m/s² eastward",
+          "2 m/s² eastward",
+          "2 m/s² westward",
+          "4 m/s² eastward"
+        ],
+        "answer": 1,
+        "explain": "Net force = 10−6=4 N east. a=F/m=4/2=2 m/s² east."
+      },
+      {
+        "q": "At the highest point of the trajectory of a projectile launched at an angle other than 90°, which statement is correct?",
+        "topic": "Motion",
+        "options": [
+          "Both horizontal and vertical velocities are zero",
+          "Both horizontal and vertical accelerations are zero",
+          "Horizontal velocity is zero but vertical velocity is maximum",
+          "Vertical velocity is zero, but horizontal velocity is non-zero"
+        ],
+        "answer": 3,
+        "explain": "At the top, vertical velocity is zero but horizontal velocity u cosθ remains non-zero."
+      },
+      {
+        "q": "A 2 kg object changes its velocity from +5 m/s to −3 m/s in 0.4 s. Its average resultant force is:",
+        "topic": "Momentum",
+        "options": [
+          "40 N in the positive direction",
+          "20 N in the negative direction",
+          "40 N in the negative direction",
+          "16 N in the positive direction"
+        ],
+        "answer": 2,
+        "explain": "Average force = m(vf−vi)/Δt = 2(−3−5)/0.4 = −40 N; magnitude 40 N in the negative direction."
+      },
+      {
+        "q": "A block rests on a horizontal surface. If its normal reaction is 100 N and the coefficient of static friction is 0.4, the maximum possible static friction is:",
+        "topic": "Forces",
+        "options": [
+          "40 N",
+          "100 N",
+          "25 N",
+          "400 N"
+        ],
+        "answer": 0,
+        "explain": "Limiting static friction = μsN = 0.4×100 = 40 N."
+      },
+      {
+        "q": "Two particles of masses 2 kg and 3 kg are located at x = 1 m and x = 5 m, respectively. The centre of mass is at:",
+        "topic": "Centre of Mass",
+        "options": [
+          "2.4 m",
+          "3.4 m",
+          "4.0 m",
+          "3.0 m"
+        ],
+        "answer": 1,
+        "explain": "xCM = (2×1 + 3×5)/5 = 17/5 = 3.4 m."
+      },
+      {
+        "q": "Torque and work have the same dimensions. These dimensions are:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "MLT⁻²",
+          "ML⁻¹T⁻²",
+          "ML²T⁻²",
+          "ML²T⁻³"
+        ],
+        "answer": 2,
+        "explain": "Torque = force×distance, so dimensions are MLT⁻²×L = ML²T⁻², the same as work."
+      },
+      {
+        "q": "An event in classical space-time is specified by:",
+        "topic": "Time and Space",
+        "options": [
+          "(x, y, z, t)",
+          "(x, y, t) only",
+          "(x, y, z) only",
+          "(v, t)"
+        ],
+        "answer": 0,
+        "explain": "An event is specified by three spatial coordinates and one time coordinate: (x,y,z,t)."
+      },
+      {
+        "q": "Two vectors, each of magnitude 10 N, act at an angle of 120° to each other. Their resultant magnitude is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "20 N",
+          "10√3 N",
+          "5√3 N",
+          "10 N"
+        ],
+        "answer": 3,
+        "explain": "R² = A²+B²+2ABcos120° = 100+100−100=100; R=10 N."
+      },
+      {
+        "q": "The period of a simple pendulum is assumed to depend on its length l and gravitational acceleration g, such that T = klᵃgᵇ. What are the correct values of a and b?",
+        "topic": "Measurements and Errors",
+        "options": [
+          "a = 1, b = −1",
+          "a = 1/2, b = −1/2",
+          "a = −1/2, b = 1/2",
+          "a = 1, b = 1/2"
+        ],
+        "answer": 1,
+        "explain": "Matching dimensions in T=klᵃgᵇ gives a=1/2 and b=−1/2."
+      },
+      {
+        "q": "The position of a particle moving in a straight line is given by x = 4t² − 2t. Its velocity at t = 3 s is:",
+        "topic": "Motion",
+        "options": [
+          "18 m/s",
+          "20 m/s",
+          "22 m/s",
+          "24 m/s"
+        ],
+        "answer": 2,
+        "explain": "v=dx/dt=8t−2; at t=3, v=24−2=22 m/s."
+      },
+      {
+        "q": "A 5 kg block rests on a horizontal surface. A vertical force of 20 N pulls it upward without lifting it from the surface. The normal reaction is: (Take g = 10 m/s².)",
+        "topic": "Forces",
+        "options": [
+          "30 N",
+          "50 N",
+          "70 N",
+          "20 N"
+        ],
+        "answer": 0,
+        "explain": "Vertical equilibrium gives N+20−50=0, so N=30 N."
+      },
+      {
+        "q": "Two equal masses collide perfectly inelastically. One mass moves at 6 m/s, while the other is initially at rest. If each mass is 2 kg, the kinetic energy lost is:",
+        "topic": "Momentum",
+        "options": [
+          "9 J",
+          "18 J",
+          "27 J",
+          "36 J"
+        ],
+        "answer": 1,
+        "explain": "Initial KE=½(2)(6²)=36 J. Final speed=3 m/s, final KE=½(4)(3²)=18 J. Loss=18 J."
+      },
+      {
+        "q": "The gravitational force between two objects is F. The mass of one object in a gravitational interaction is tripled, while the distance between the two objects is also tripled. The new gravitational force is:",
+        "topic": "Gravitation",
+        "options": [
+          "3F",
+          "9F",
+          "F/3",
+          "F/9"
+        ],
+        "answer": 2,
+        "explain": "Force scales as m/r². Multiplying one mass by 3 and r by 3 gives 3/9 = 1/3 of F."
+      },
+      {
+        "q": "Two bodies of masses 4 kg and 6 kg are connected by a light string over a frictionless pulley. Their acceleration and string tension are: (Take g = 10 m/s².)",
+        "topic": "Forces",
+        "options": [
+          "1 m/s², 40 N",
+          "2 m/s², 48 N",
+          "4 m/s², 36 N",
+          "2 m/s², 40 N"
+        ],
+        "answer": 1,
+        "explain": "Atwood acceleration a=(6−4)g/(6+4)=2 m/s². For the lighter 4 kg mass moving upward, T−4g=4a, so T=4(10+2)=48 N."
+      },
+      {
+        "q": "A constant force of 100 N acts on an object for 0.03 s. The impulse delivered is:",
+        "topic": "Momentum",
+        "options": [
+          "3 Ns",
+          "30 Ns",
+          "0.3 Ns",
+          "300 Ns"
+        ],
+        "answer": 0,
+        "explain": "Impulse J=FΔt=100×0.03=3 Ns."
+      },
+      {
+        "q": "A satellite moves in a circular orbit around a planet with speed v. If its orbital radius is doubled, its orbital speed becomes:",
+        "topic": "Gravitation",
+        "options": [
+          "v/√2",
+          "2v",
+          "4v",
+          "v/2"
+        ],
+        "answer": 0,
+        "explain": "Circular orbital speed v=√(GM/r). Doubling r gives v'=v/√2."
+      },
+      {
+        "q": "A projectile is launched at 20 m/s at 45° to the horizontal. Its maximum horizontal range, taking g = 10 m/s², is:",
+        "topic": "Motion",
+        "options": [
+          "20 m",
+          "30 m",
+          "40 m",
+          "80 m"
+        ],
+        "answer": 2,
+        "explain": "Rmax=u²/g=20²/10=40 m."
+      },
+      {
+        "q": "An object has a mass of 5 kg. If gravitational acceleration on another planet is 1.6 m/s², its weight there is:",
+        "topic": "Forces",
+        "options": [
+          "50 N",
+          "8 N",
+          "5 N",
+          "31.25 N"
+        ],
+        "answer": 1,
+        "explain": "Weight W=mg=5×1.6=8 N."
+      },
+      {
+        "q": "A body moves along a straight line with initial velocity u = 5 m/s and constant acceleration a = 3 m/s². Its velocity after 4 s is:",
+        "topic": "Motion",
+        "options": [
+          "12 m/s",
+          "15 m/s",
+          "17 m/s",
+          "20 m/s"
+        ],
+        "answer": 2,
+        "explain": "v=u+at=5+(3×4)=17 m/s."
+      },
+      {
+        "q": "A block is placed on an incline of 30°. If the coefficient of static friction is 0.7, which statement is correct?",
+        "topic": "Forces",
+        "options": [
+          "The block must slide because the angle is non-zero",
+          "The block slides at constant speed",
+          "Kinetic friction must act immediately",
+          "The block can remain at rest because static friction is sufficient"
+        ],
+        "answer": 3,
+        "explain": "Sliding begins if tanφ>μs. Here tan30°≈0.577<0.7, so static friction can hold the block."
+      },
+      {
+        "q": "The centre of mass of a uniform straight rod of length 2 m is located:",
+        "topic": "Centre of Mass",
+        "options": [
+          "1 m from either end",
+          "0.5 m from one end",
+          "2 m from one end",
+          "At one-quarter of its length"
+        ],
+        "answer": 0,
+        "explain": "A uniform rod's centre of mass is at its geometric midpoint, 1 m from either end."
+      },
+      {
+        "q": "The position vector of a particle is r = t²i + t³j. What is the magnitude of its acceleration at t = 1 s?",
+        "topic": "Motion",
+        "options": [
+          "2√2 m/s²",
+          "4√2 m/s²",
+          "2√10 m/s²",
+          "6 m/s²"
+        ],
+        "answer": 2,
+        "explain": "a=d²r/dt²=2i+6tj. At t=1, |a|=√(2²+6²)=√40=2√10 m/s²."
+      },
+      {
+        "q": "A 50 N force acts at 37° above the horizontal. Taking cos 37° = 0.8 and sin 37° = 0.6, its horizontal and vertical components are:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "25 N and 25 N",
+          "40 N and 30 N",
+          "30 N and 40 N",
+          "50 N and 30 N"
+        ],
+        "answer": 1,
+        "explain": "Fx=50cos37°=40 N; Fy=50sin37°=30 N."
+      },
+      {
+        "q": "Newton's second law in momentum form is:",
+        "topic": "Forces",
+        "options": [
+          "Fnet = dp/dt",
+          "Fnet = pt",
+          "Fnet = m/v",
+          "Fnet = dv/dt for every possible changing-mass system"
+        ],
+        "answer": 0,
+        "explain": "Newton's general momentum form is Fnet=dp/dt."
+      },
+      {
+        "q": "A point has coordinates x < 0 and y > 0. It lies in which quadrant?",
+        "topic": "Time and Space",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "answer": 1,
+        "explain": "x<0 and y>0 identifies quadrant II."
+      },
+      {
+        "q": "At the same distance from a planet's centre, the escape speed ve and circular orbital speed vo are related by:",
+        "topic": "Gravitation",
+        "options": [
+          "ve = vo",
+          "ve = 2vo",
+          "ve = vo/2",
+          "ve = √2 vo"
+        ],
+        "answer": 3,
+        "explain": "ve=√(2GM/r), while vo=√(GM/r); therefore ve=√2 vo."
+      },
+      {
+        "q": "The total mechanical energy of a satellite in a circular orbit of radius r around a planet of mass M is:",
+        "topic": "Gravitation",
+        "options": [
+          "−GMm/r",
+          "+GMm/2r",
+          "−GMm/2r",
+          "+GMm/r"
+        ],
+        "answer": 2,
+        "explain": "For a circular orbit, E=KE+PE=GMm/(2r)−GMm/r=−GMm/(2r)."
+      },
+      {
+        "q": "A 2 kg object moving at 3 m/s collides with a 1 kg object moving at −4 m/s. They stick together. Their final velocity is:",
+        "topic": "Momentum",
+        "options": [
+          "2 m/s",
+          "−2/3 m/s",
+          "2/3 m/s",
+          "4/3 m/s"
+        ],
+        "answer": 2,
+        "explain": "Total momentum = 2(3)+1(−4)=2 kg m/s. Combined mass=3 kg; v=2/3 m/s."
+      },
+      {
+        "q": "For ordinary dry surfaces, which relationship generally holds?",
+        "topic": "Forces",
+        "options": [
+          "μs > μk",
+          "μs < μk",
+          "μs = μk = 0",
+          "μs = 0 in every stationary situation"
+        ],
+        "answer": 0,
+        "explain": "For ordinary dry surfaces, the limiting static-friction coefficient is generally greater than the kinetic-friction coefficient."
+      },
+      {
+        "q": "A particle moves from point A(1, 2, 3) to point B(4, 6, 3), with coordinates measured in metres. The magnitude of its displacement is:",
+        "topic": "Time and Space",
+        "options": [
+          "3 m",
+          "4 m",
+          "7 m",
+          "5 m"
+        ],
+        "answer": 3,
+        "explain": "Displacement vector=(3,4,0); magnitude=√(9+16)=5 m."
+      },
+      {
+        "q": "According to the uniform-density Earth approximation, the value of g at a depth equal to half the Earth's radius is:",
+        "topic": "Gravitation",
+        "options": [
+          "g",
+          "g/2",
+          "g/4",
+          "2g"
+        ],
+        "answer": 1,
+        "explain": "At depth d=R/2, gd=g(1−d/R)=g/2."
+      },
+      {
+        "q": "The normal reaction on a stationary block on a smooth plane inclined at angle θ to the horizontal is:",
+        "topic": "Forces",
+        "options": [
+          "mg sin θ",
+          "mg tan θ",
+          "mg cos θ",
+          "mg/cos θ"
+        ],
+        "answer": 2,
+        "explain": "Perpendicular force balance on a smooth incline gives N=mg cosθ."
+      },
+      {
+        "q": "The unit vector in the direction of A = 3i + 4j is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "0.6i + 0.8j",
+          "3i + 4j",
+          "0.8i + 0.6j",
+          "0.3i + 0.4j"
+        ],
+        "answer": 0,
+        "explain": "|A|=5, so unit vector A/|A|=(3/5)i+(4/5)j=0.6i+0.8j."
+      },
+      {
+        "q": "If Z = A/B, where the percentage errors in A and B are 2% and 3%, respectively, the maximum percentage error in Z is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "1%",
+          "2%",
+          "3%",
+          "5%"
+        ],
+        "answer": 3,
+        "explain": "For division, fractional errors add: 2%+3%=5%."
+      },
+      {
+        "q": "For a system of constant mass, the expression Fnet = dp/dt reduces to:",
+        "topic": "Forces",
+        "options": [
+          "F = mv",
+          "F = m/v",
+          "F = ma",
+          "F = at"
+        ],
+        "answer": 2,
+        "explain": "For constant mass p=mv, so dp/dt=m dv/dt=ma."
+      },
+      {
+        "q": "Surface tension is defined as force per unit length. Its dimensional formula is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "MLT⁻²",
+          "ML⁻¹T⁻²",
+          "MT⁻²",
+          "ML²T⁻²"
+        ],
+        "answer": 2,
+        "explain": "Surface tension=force/length; [S]=(MLT⁻²)/L=MT⁻²."
+      },
+      {
+        "q": "A body of mass 3 kg moves with a speed of 4 m/s. Its kinetic energy is:",
+        "topic": "Forces",
+        "options": [
+          "12 J",
+          "16 J",
+          "24 J",
+          "48 J"
+        ],
+        "answer": 2,
+        "explain": "KE=½mv²=½×3×4²=24 J."
+      },
+      {
+        "q": "A boat crosses a river with the shortest possible crossing time. In which direction should it be pointed relative to the river current?",
+        "topic": "Motion",
+        "options": [
+          "Directly upstream",
+          "Perpendicular to the current",
+          "Directly downstream",
+          "At 45° downstream"
+        ],
+        "answer": 1,
+        "explain": "For minimum crossing time, the boat's velocity relative to water is directed perpendicular to the current, maximising the across-river component."
+      },
+      {
+        "q": "A vector has components Ax = 6 and Ay = −8. Its magnitude is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "14",
+          "8",
+          "10",
+          "2"
+        ],
+        "answer": 2,
+        "explain": "Magnitude=√(6²+(−8)²)=√100=10."
+      },
+      {
+        "q": "A 10 kg block is pulled horizontally with a force of 50 N over a rough horizontal surface. If μk = 0.3, its acceleration is: (Take g = 10 m/s².)",
+        "topic": "Forces",
+        "options": [
+          "2 m/s²",
+          "3 m/s²",
+          "5 m/s²",
+          "8 m/s²"
+        ],
+        "answer": 0,
+        "explain": "Friction=0.3×100=30 N. Net force=20 N, so a=20/10=2 m/s²."
+      },
+      {
+        "q": "Two particles of masses 2 kg and 6 kg are separated by 8 m. How far is their centre of mass from the 2 kg particle?",
+        "topic": "Centre of Mass",
+        "options": [
+          "2 m",
+          "4 m",
+          "5 m",
+          "6 m"
+        ],
+        "answer": 3,
+        "explain": "Distance of CM from the 2 kg mass = m₂d/(m₁+m₂)=6×8/8=6 m."
+      },
+      {
+        "q": "A constant force of 20 N acts on an object for 0.5 s. The magnitude of the impulse is:",
+        "topic": "Momentum",
+        "options": [
+          "5 Ns",
+          "20 Ns",
+          "10 Ns",
+          "40 Ns"
+        ],
+        "answer": 2,
+        "explain": "J=FΔt=20×0.5=10 Ns."
+      },
+      {
+        "q": "The position of a particle is r = 3t²i + 2t³j. What is the magnitude of acceleration at t = 2 s?",
+        "topic": "Motion",
+        "options": [
+          "6√17 m/s²",
+          "6√2 m/s²",
+          "12√2 m/s²",
+          "18 m/s²"
+        ],
+        "answer": 0,
+        "explain": "a=d²r/dt²=6i+12t j. At t=2, a=6i+24j; |a|=√(36+576)=√612=6√17 m/s²."
+      },
+      {
+        "q": "The dimension of angular velocity is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "LT⁻¹",
+          "T⁻¹",
+          "T⁻²",
+          "LT⁻²"
+        ],
+        "answer": 1,
+        "explain": "Angular velocity is angle per time; angle is dimensionless, so dimension is T⁻¹."
+      },
+      {
+        "q": "A projectile is launched with an initial speed of 20 m/s at 30° above the horizontal. Its maximum height, taking g = 10 m/s², is:",
+        "topic": "Motion",
+        "options": [
+          "2.5 m",
+          "7.5 m",
+          "10 m",
+          "5 m"
+        ],
+        "answer": 3,
+        "explain": "H=u²sin²θ/(2g)=400×(1/2)²/20=5 m."
+      },
+      {
+        "q": "A planet has twice the mass and twice the radius of another planet. The ratio of their surface gravitational accelerations, larger planet to smaller planet, is:",
+        "topic": "Gravitation",
+        "options": [
+          "2",
+          "4",
+          "1/2",
+          "1/4"
+        ],
+        "answer": 2,
+        "explain": "g∝M/R². Ratio=(2M)/(2R)² divided by M/R² = 1/2."
+      },
+      {
+        "q": "A 10 kg block rests on a horizontal surface. A force of 20 N pulls it at 30° above the horizontal. The normal reaction is: (Take g = 10 m/s².)",
+        "topic": "Forces",
+        "options": [
+          "90 N",
+          "100 N",
+          "110 N",
+          "80 N"
+        ],
+        "answer": 0,
+        "explain": "Vertical equilibrium: N+20sin30°=mg, hence N=100−10=90 N."
+      },
+      {
+        "q": "A 4 kg block on a frictionless horizontal table is connected by a light string over a pulley to a hanging mass of 2 kg. Taking g = 10 m/s², the acceleration and tension are approximately:",
+        "topic": "Forces",
+        "options": [
+          "2 m/s², 10 N",
+          "5 m/s², 20 N",
+          "3.33 m/s², 13.33 N",
+          "4 m/s², 15 N"
+        ],
+        "answer": 2,
+        "explain": "a=mg/(m_table+m_hanging)=20/6=3.33 m/s². T=m_table a=4×3.33≈13.33 N."
+      },
+      {
+        "q": "If the dot product of two non-zero vectors is zero, the vectors are:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "Parallel",
+          "Perpendicular",
+          "Antiparallel",
+          "Equal in magnitude"
+        ],
+        "answer": 1,
+        "explain": "A·B=0 implies cosθ=0 for non-zero vectors; the vectors are perpendicular."
+      },
+      {
+        "q": "Which statement describes the treatment of time in classical Newtonian mechanics?",
+        "topic": "Time and Space",
+        "options": [
+          "Time changes with the observer's speed",
+          "Time is different for every inertial observer",
+          "Time is absolute",
+          "Time has no relationship with events"
+        ],
+        "answer": 2,
+        "explain": "In Newtonian mechanics, time is treated as absolute and the same for inertial observers."
+      },
+      {
+        "q": "Two spherical masses of radii R1 and R2 are just touching. The distance r to use in Newton's gravitational force equation is:",
+        "topic": "Gravitation",
+        "options": [
+          "R1 + R2",
+          "R1 − R2",
+          "R1R2",
+          "Zero"
+        ],
+        "answer": 0,
+        "explain": "For just-touching spheres, centre-to-centre separation is R₁+R₂."
+      },
+      {
+        "q": "Which mathematical inequality correctly describes static friction?",
+        "topic": "Forces",
+        "options": [
+          "fs = μsN at all times",
+          "fs < 0 always",
+          "fs ≥ μsN",
+          "fs ≤ μsN"
+        ],
+        "answer": 3,
+        "explain": "Static friction adjusts from zero to its limiting value: fs≤μsN."
+      },
+      {
+        "q": "Two bodies approach each other with a relative speed of 10 m/s. After collision, their relative speed of separation is 6 m/s. The coefficient of restitution is:",
+        "topic": "Momentum",
+        "options": [
+          "1.6",
+          "0.6",
+          "0.4",
+          "0.3"
+        ],
+        "answer": 1,
+        "explain": "e = relative speed of separation / relative speed of approach = 6/10 = 0.6."
+      },
+      {
+        "q": "A projectile is launched with an initial speed of 20 m/s. At a point 15 m above its launch position, its speed is: (Take g = 10 m/s².)",
+        "topic": "Motion",
+        "options": [
+          "5 m/s",
+          "15 m/s",
+          "10 m/s",
+          "20 m/s"
+        ],
+        "answer": 2,
+        "explain": "Using v²=u²−2gh: v²=20²−2(10)(15)=100, so v=10 m/s."
+      },
+      {
+        "q": "The dimensional formula of the spring constant k, defined by F = kx, is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "MT⁻²",
+          "MLT⁻²",
+          "ML²T⁻²",
+          "ML⁻¹T⁻²"
+        ],
+        "answer": 0,
+        "explain": "k=F/x, so [k]=(MLT⁻²)/L=MT⁻²."
+      },
+      {
+        "q": "A system has a total mass of 3 kg and experiences a net external force of 12 N. The acceleration of its centre of mass is:",
+        "topic": "Centre of Mass",
+        "options": [
+          "2 m/s²",
+          "6 m/s²",
+          "12 m/s²",
+          "4 m/s²"
+        ],
+        "answer": 3,
+        "explain": "aCM=Fext/M=12/3=4 m/s²."
+      },
+      {
+        "q": "Two satellites orbit the same planet in circular orbits of radii r and 4r. Their orbital periods are in the ratio T1:T2:",
+        "topic": "Gravitation",
+        "options": [
+          "1:8",
+          "1:4",
+          "1:2",
+          "1:16"
+        ],
+        "answer": 0,
+        "explain": "Kepler's law gives T∝r³ᐟ²; (T₁/T₂)=(r/4r)³ᐟ²=1/8."
+      },
+      {
+        "q": "The cross product i × k is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "j",
+          "−j",
+          "k",
+          "−i"
+        ],
+        "answer": 1,
+        "explain": "Using cyclic products k×i=j, reversing order gives i×k=−j."
+      },
+      {
+        "q": "A boat moves relative to the water while the water itself moves relative to the ground. The velocity of the boat relative to the ground is:",
+        "topic": "Motion",
+        "options": [
+          "vboat/water − vwater/ground",
+          "vboat/water + vwater/ground",
+          "vwater/ground − vboat/water",
+          "The product of the two velocities"
+        ],
+        "answer": 1,
+        "explain": "Galilean velocity addition: vboat/ground=vboat/water+vwater/ground."
+      },
+      {
+        "q": "A body starts from rest and accelerates uniformly at 2 m/s² for 5 s. Its displacement is:",
+        "topic": "Motion",
+        "options": [
+          "10 m",
+          "20 m",
+          "25 m",
+          "50 m"
+        ],
+        "answer": 2,
+        "explain": "s=ut+½at²=0+½(2)(25)=25 m."
+      },
+      {
+        "q": "The gravitational potential energy of two point masses M and m, separated by distance r, taking zero potential energy at infinity, is:",
+        "topic": "Gravitation",
+        "options": [
+          "GMm/r",
+          "−GMm/r",
+          "−GMm/r²",
+          "GMm/r²"
+        ],
+        "answer": 1,
+        "explain": "With zero potential at infinity, U=−GMm/r."
+      },
+      {
+        "q": "A block is placed on a rough plane inclined at 30°. If the coefficient of static friction is 0.5, the block will:",
+        "topic": "Forces",
+        "options": [
+          "Begin to slide because tan 30° > 0.5",
+          "Remain at rest because tan 30° < 0.5",
+          "Move up the plane",
+          "Experience no gravitational force along the plane"
+        ],
+        "answer": 0,
+        "explain": "Sliding begins if tanφ>μs. tan30°≈0.577>0.5, so static friction is insufficient."
+      },
+      {
+        "q": "Two particles of masses 1 kg and 2 kg are located at (0,0) and (3,0) m, respectively. Their centre of mass is:",
+        "topic": "Centre of Mass",
+        "options": [
+          "(2,0) m",
+          "(1,0) m",
+          "(3,0) m",
+          "(1.5,0) m"
+        ],
+        "answer": 0,
+        "explain": "xCM=(1×0+2×3)/3=2 m; yCM=0."
+      },
+      {
+        "q": "What is the magnitude of the vector A = 2i + 3j + 6k?",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "11"
+        ],
+        "answer": 2,
+        "explain": "Magnitude=√(2²+3²+6²)=√49=7."
+      },
+      {
+        "q": "A force of 4 N acts on an object moving at 3 m/s. If the angle between the force and velocity is 60°, the instantaneous power delivered is:",
+        "topic": "Forces",
+        "options": [
+          "12 W",
+          "6 W",
+          "4 W",
+          "3 W"
+        ],
+        "answer": 1,
+        "explain": "P=Fv cos60°=4×3×0.5=6 W."
+      },
+      {
+        "q": "Two perpendicular vectors have magnitudes 3 and 4 units. The magnitude of their resultant is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "7 units",
+          "1 unit",
+          "12 units",
+          "5 units"
+        ],
+        "answer": 3,
+        "explain": "For perpendicular vectors R=√(3²+4²)=5."
+      },
+      {
+        "q": "A 1 kg body moving at 8 m/s collides elastically in one dimension with a stationary 3 kg body. The final velocity of the 1 kg body is:",
+        "topic": "Momentum",
+        "options": [
+          "−4 m/s",
+          "+4 m/s",
+          "−2 m/s",
+          "+2 m/s"
+        ],
+        "answer": 0,
+        "explain": "For 1D elastic collision with v₂=0, v₁'=[(m₁−m₂)/(m₁+m₂)]v₁=(−2/4)×8=−4 m/s."
+      },
+      {
+        "q": "For Z = √A/B², the maximum fractional error in Z is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "(ΔA/A) + (ΔB/B)",
+          "(1/2)(ΔA/A) + 2(ΔB/B)",
+          "(1/2)(ΔA/A) − 2(ΔB/B)",
+          "2(ΔA/A) + (1/2)(ΔB/B)"
+        ],
+        "answer": 1,
+        "explain": "For A¹ᐟ²/B², fractional error = ½(ΔA/A)+2(ΔB/B)."
+      },
+      {
+        "q": "A person of mass 50 kg stands on a scale in a lift accelerating upward at 2 m/s². Taking g = 10 m/s², the scale reading is:",
+        "topic": "Forces",
+        "options": [
+          "500 N",
+          "400 N",
+          "600 N",
+          "100 N"
+        ],
+        "answer": 2,
+        "explain": "For upward acceleration, N=m(g+a)=50(10+2)=600 N."
+      },
+      {
+        "q": "A satellite of mass m moves in a circular orbit of radius r around a planet of mass M. Its kinetic energy is:",
+        "topic": "Gravitation",
+        "options": [
+          "−GMm/r",
+          "GMm/r",
+          "−GMm/2r",
+          "GMm/2r"
+        ],
+        "answer": 3,
+        "explain": "For a circular orbit, gravitational force supplies centripetal force: KE=GMm/(2r)."
+      },
+      {
+        "q": "An object is released from rest and falls freely for 4 s. Its final speed, taking g = 10 m/s², is:",
+        "topic": "Motion",
+        "options": [
+          "10 m/s",
+          "20 m/s",
+          "30 m/s",
+          "40 m/s"
+        ],
+        "answer": 3,
+        "explain": "v=u+gt=0+10×4=40 m/s."
+      },
+      {
+        "q": "At a depth of R/3 below the surface of a planet, where R is its radius, the gravitational acceleration is:",
+        "topic": "Gravitation",
+        "options": [
+          "g/3",
+          "g/2",
+          "2g/3",
+          "3g/2"
+        ],
+        "answer": 2,
+        "explain": "At depth d=R/3, gd=g(1−d/R)=2g/3."
+      },
+      {
+        "q": "A vector of magnitude 10 units makes an angle of 30° with the positive vertical axis towards the right. Its horizontal and vertical components are approximately:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "5 and 8.66",
+          "8.66 and 5",
+          "10 and 5",
+          "5 and 5"
+        ],
+        "answer": 0,
+        "explain": "The angle is measured from the vertical: horizontal component=10sin30°=5; vertical=10cos30°≈8.66."
+      },
+      {
+        "q": "Which of the following statements about dimensional analysis is most accurate?",
+        "topic": "Measurements and Errors",
+        "options": [
+          "It can determine every dimensionless numerical constant",
+          "It can prove an equation experimentally correct",
+          "It cannot detect missing pure numerical factors",
+          "It can distinguish all physically possible equations"
+        ],
+        "answer": 2,
+        "explain": "Dimensional analysis cannot reveal pure numerical factors such as 1/2 or 2π."
+      },
+      {
+        "q": "When the net external impulse on an isolated system is zero:",
+        "topic": "Momentum",
+        "options": [
+          "Its kinetic energy must be zero",
+          "Its total linear momentum remains constant",
+          "Its centre of mass must be stationary in every reference frame",
+          "Its individual particles must remain stationary"
+        ],
+        "answer": 1,
+        "explain": "Zero net external impulse means total linear momentum remains constant."
+      },
+      {
+        "q": "For two non-parallel vectors A and B, their cross product is directed:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "Parallel to both vectors",
+          "Along the direction of the resultant",
+          "Perpendicular to both vectors",
+          "Opposite to both vectors in every case"
+        ],
+        "answer": 2,
+        "explain": "The cross product is perpendicular to both vectors by definition (right-hand rule)."
+      },
+      {
+        "q": "A particle moves from x = 5 m to x = −3 m along a straight line. Its displacement is:",
+        "topic": "Time and Space",
+        "options": [
+          "8 m",
+          "2 m",
+          "−3 m",
+          "−8 m"
+        ],
+        "answer": 3,
+        "explain": "Displacement=xf−xi=−3−5=−8 m."
+      },
+      {
+        "q": "The approximate escape speed from Earth's surface, using g = 9.8 m/s² and R = 6.4 × 10⁶ m, is closest to:",
+        "topic": "Gravitation",
+        "options": [
+          "5.6 km/s",
+          "11.2 km/s",
+          "15.8 km/s",
+          "22.4 km/s"
+        ],
+        "answer": 1,
+        "explain": "ve=√(2gR)=√(2×9.8×6.4×10⁶)=11,200 m/s=11.2 km/s."
+      },
+      {
+        "q": "Two point masses attract each other with a force F. If their separation is reduced to half its original value while their masses remain unchanged, the new force is:",
+        "topic": "Gravitation",
+        "options": [
+          "F/2",
+          "2F",
+          "3F",
+          "4F"
+        ],
+        "answer": 3,
+        "explain": "Inverse-square law: halving r increases force by (1/(1/2)²)=4, so F'=4F."
+      },
+      {
+        "q": "A particle moves from A(2, −1, 3) to B(5, 3, −1). The magnitude of its displacement is:",
+        "topic": "Time and Space",
+        "options": [
+          "√41 m",
+          "5 m",
+          "7 m",
+          "√25 m"
+        ],
+        "answer": 0,
+        "explain": "Displacement components=(3,4,−4); magnitude=√(9+16+16)=√41 m."
+      },
+      {
+        "q": "A body of mass 5 kg, initially at rest, receives an impulse of 10 Ns. Its final speed is:",
+        "topic": "Momentum",
+        "options": [
+          "0.5 m/s",
+          "5 m/s",
+          "2 m/s",
+          "10 m/s"
+        ],
+        "answer": 2,
+        "explain": "Impulse=change in momentum=mv; v=J/m=10/5=2 m/s."
+      },
+      {
+        "q": "A block slides down a rough incline of 37° to the horizontal. The coefficient of kinetic friction is 0.25. Given sin 37° = 0.6, cos 37° = 0.8, and g = 10 m/s², its acceleration down the plane is:",
+        "topic": "Forces",
+        "options": [
+          "2 m/s²",
+          "4 m/s²",
+          "6 m/s²",
+          "8 m/s²"
+        ],
+        "answer": 1,
+        "explain": "a=g(sin37°−μkcos37°)=10(0.6−0.25×0.8)=4 m/s²."
+      },
+      {
+        "q": "Two particles of masses 2 kg and 3 kg are positioned at (1,0,0) and (0,2,0), respectively. Their centre of mass is:",
+        "topic": "Centre of Mass",
+        "options": [
+          "(1,2,0)",
+          "(0.5,1,0)",
+          "(1.2,0.8,0)",
+          "(0.4,1.2,0)"
+        ],
+        "answer": 3,
+        "explain": "xCM=(2×1+3×0)/5=0.4; yCM=(2×0+3×2)/5=1.2; zCM=0."
+      },
+      {
+        "q": "A vector has Cartesian components −3 and −4. Its magnitude is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "5",
+          "7",
+          "1",
+          "25"
+        ],
+        "answer": 0,
+        "explain": "Magnitude=√[(-3)²+(-4)²]=5."
+      },
+      {
+        "q": "The dimensional formula of frequency is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "LT⁻¹",
+          "T⁻²",
+          "T⁻¹",
+          "MLT⁻¹"
+        ],
+        "answer": 2,
+        "explain": "Frequency is reciprocal time, so its dimension is T⁻¹."
+      },
+      {
+        "q": "Two projectiles are launched with equal initial speeds at angles of 35° and 55° to the horizontal. Assuming equal launch and landing heights, they have:",
+        "topic": "Motion",
+        "options": [
+          "Different ranges, with the 55° projectile travelling farther",
+          "Equal horizontal ranges",
+          "Different ranges, with the 35° projectile travelling farther",
+          "Equal maximum heights"
+        ],
+        "answer": 1,
+        "explain": "35° and 55° are complementary, and sin(2×35°)=sin(2×55°); therefore the ranges are equal."
+      },
+      {
+        "q": "A 5 kg block rests on a horizontal surface. A force of 50 N acts on it at 37° below the horizontal. Using g = 10 m/s² and sin 37° = 0.6, the normal reaction is:",
+        "topic": "Forces",
+        "options": [
+          "50 N",
+          "60 N",
+          "70 N",
+          "80 N"
+        ],
+        "answer": 3,
+        "explain": "The downward force component is 50sin37°=30 N. N=mg+30=50+30=80 N."
+      },
+      {
+        "q": "Two cars travel in the same direction at speeds of 25 m/s and 15 m/s. The speed of one relative to the other is:",
+        "topic": "Motion",
+        "options": [
+          "10 m/s",
+          "40 m/s",
+          "375 m/s",
+          "20 m/s"
+        ],
+        "answer": 0,
+        "explain": "For same-direction motion, relative speed is the difference: 25−15=10 m/s."
+      },
+      {
+        "q": "For a satellite in a circular orbit, which relationship between its total energy E, kinetic energy KE, and gravitational potential energy PE is correct?",
+        "topic": "Gravitation",
+        "options": [
+          "E = PE + KE = 0",
+          "E = 2KE",
+          "E = −KE = PE/2",
+          "E = PE = KE"
+        ],
+        "answer": 2,
+        "explain": "For a circular orbit PE=−2KE and E=KE+PE=−KE=PE/2."
+      },
+      {
+        "q": "A force of 10 N acts through a displacement of 4 m, making an angle of 120° with the displacement. The work done is:",
+        "topic": "Forces",
+        "options": [
+          "−20 J",
+          "20 J",
+          "40 J",
+          "−40 J"
+        ],
+        "answer": 0,
+        "explain": "W=Fs cos120°=10×4×(−1/2)=−20 J."
+      },
+      {
+        "q": "At the maximum height of an ideal projectile's trajectory, its acceleration is:",
+        "topic": "Motion",
+        "options": [
+          "Zero",
+          "Horizontal",
+          "Vertically downward with magnitude g",
+          "Vertically upward with magnitude g"
+        ],
+        "answer": 2,
+        "explain": "At every point in ideal projectile motion, acceleration is gravitational and vertically downward, including at the top."
+      },
+      {
+        "q": "A block is placed on a 30° incline. If its coefficient of static friction is 0.6, the block:",
+        "topic": "Forces",
+        "options": [
+          "Must slide down immediately",
+          "Can remain at rest",
+          "Must slide up the incline",
+          "Experiences no component of gravitational force down the plane"
+        ],
+        "answer": 1,
+        "explain": "tan30°≈0.577<0.6, so static friction can balance the downslope component."
+      },
+      {
+        "q": "The acceleration due to gravity generally increases:",
+        "topic": "Gravitation",
+        "options": [
+          "From the poles towards the equator",
+          "With increasing altitude",
+          "At the Earth's centre",
+          "From the equator towards the poles"
+        ],
+        "answer": 3,
+        "explain": "The guide notes that g increases from the equator towards the poles due to Earth's rotation and shape."
+      },
+      {
+        "q": "Two bodies of masses 2 kg and 3 kg undergo a perfectly inelastic collision. Their initial velocities are 5 m/s and 0 m/s, respectively. The kinetic energy lost is:",
+        "topic": "Momentum",
+        "options": [
+          "15 J",
+          "10 J",
+          "25 J",
+          "5 J"
+        ],
+        "answer": 0,
+        "explain": "Initial KE=½(2)(5²)=25 J. Stuck speed=(2×5)/5=2 m/s. Final KE=½(5)(2²)=10 J; loss=15 J."
+      },
+      {
+        "q": "Given A = 2i + 3j and B = 3i − 2j, the angle between the vectors is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "0°",
+          "45°",
+          "90°",
+          "180°"
+        ],
+        "answer": 2,
+        "explain": "A·B=2(3)+3(−2)=0, so the vectors meet at 90°."
+      },
+      {
+        "q": "The displacement of a particle is x = t³ − 6t² + 9t. Its acceleration at t = 3 s is:",
+        "topic": "Motion",
+        "options": [
+          "3 m/s²",
+          "6 m/s²",
+          "9 m/s²",
+          "12 m/s²"
+        ],
+        "answer": 1,
+        "explain": "a=d²x/dt²=6t−12; at t=3, a=6 m/s²."
+      },
+      {
+        "q": "Which of the following represents the SI unit of linear momentum?",
+        "topic": "Momentum",
+        "options": [
+          "N/m",
+          "kg m/s²",
+          "kg m²/s",
+          "kg m/s"
+        ],
+        "answer": 3,
+        "explain": "Momentum p=mv, so SI unit is kg m/s (equivalent to N s)."
+      },
+      {
+        "q": "If A = i + 2j and B = 2i − j, then A × B is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "−5k",
+          "5k",
+          "4k",
+          "−4k"
+        ],
+        "answer": 0,
+        "explain": "For 2D vectors, k-component = AxBy−AyBx = 1(−1)−2(2)=−5."
+      },
+      {
+        "q": "An object is dropped from rest from a height of 80 m. Taking g = 10 m/s², the time required to reach the ground is:",
+        "topic": "Motion",
+        "options": [
+          "2 seconds",
+          "3 seconds",
+          "4 seconds",
+          "8 seconds"
+        ],
+        "answer": 2,
+        "explain": "h=½gt²; 80=5t², so t²=16 and t=4 s."
+      },
+      {
+        "q": "An observer standing inside a rotating merry-go-round is using a reference frame that is:",
+        "topic": "Time and Space",
+        "options": [
+          "Necessarily inertial",
+          "Non-inertial",
+          "Stationary relative to the universe",
+          "Inertial because the observer is at rest relative to the platform"
+        ],
+        "answer": 1,
+        "explain": "A rotating reference frame is non-inertial because it has angular acceleration/centripetal acceleration relative to an inertial frame."
+      },
+      {
+        "q": "For two unequal point masses, the point between them where their gravitational fields cancel is:",
+        "topic": "Gravitation",
+        "options": [
+          "Always at the midpoint",
+          "Closer to the heavier mass",
+          "Outside the line joining the masses",
+          "Closer to the lighter mass"
+        ],
+        "answer": 3,
+        "explain": "Between unequal masses, the null point lies closer to the weaker (lighter) mass so their field magnitudes can balance."
+      },
+      {
+        "q": "Two masses of 7 kg and 3 kg are connected by a light string over a smooth pulley. Taking g = 10 m/s², the acceleration and tension are:",
+        "topic": "Forces",
+        "options": [
+          "4 m/s², 42 N",
+          "3 m/s², 35 N",
+          "5 m/s², 30 N",
+          "2 m/s², 50 N"
+        ],
+        "answer": 0,
+        "explain": "a=(7−3)10/(7+3)=4 m/s². T=7(10−4)=42 N."
+      },
+      {
+        "q": "Two projectiles launched with the same speed at complementary angles have equal ranges because:",
+        "topic": "Motion",
+        "options": [
+          "Their vertical components are equal",
+          "Their horizontal components are equal",
+          "The values of sin 2θ are equal",
+          "Their maximum heights are equal"
+        ],
+        "answer": 2,
+        "explain": "Range R=u²sin2θ/g. Complementary angles have equal sin2θ, hence equal ranges."
+      },
+      {
+        "q": "A 4 kg block is stationary on a smooth incline of 30°. Its normal reaction is: (Take g = 10 m/s².)",
+        "topic": "Forces",
+        "options": [
+          "40 N",
+          "20√3 N",
+          "20 N",
+          "40√3 N"
+        ],
+        "answer": 1,
+        "explain": "N=mgcos30°=4×10×(√3/2)=20√3 N."
+      },
+      {
+        "q": "A man standing on a frictionless frozen lake throws a ball horizontally. If the man-ball system was initially at rest and external horizontal forces are negligible, the centre of mass of the system:",
+        "topic": "Centre of Mass",
+        "options": [
+          "Moves in the direction of the ball",
+          "Moves opposite to the ball",
+          "Accelerates continuously",
+          "Remains stationary"
+        ],
+        "answer": 3,
+        "explain": "No external horizontal force means total horizontal momentum and the centre-of-mass velocity remain unchanged; initially both are zero."
+      },
+      {
+        "q": "A satellite is transferred from a lower circular orbit to a higher circular orbit around the same planet. The total orbital mechanical energy:",
+        "topic": "Gravitation",
+        "options": [
+          "Increases, becoming less negative",
+          "Decreases, becoming more negative",
+          "Remains unchanged",
+          "Becomes zero immediately"
+        ],
+        "answer": 0,
+        "explain": "E=−GMm/(2r). A higher orbit has larger r, so E becomes less negative (increases)."
+      },
+      {
+        "q": "Two vectors of magnitudes 3 and 4 have a dot product of 6. The angle between them is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "30°",
+          "45°",
+          "60°",
+          "90°"
+        ],
+        "answer": 2,
+        "explain": "A·B=|A||B|cosθ; 6=3×4 cosθ, so cosθ=1/2 and θ=60°."
+      },
+      {
+        "q": "The period of a simple pendulum is measured using its length and gravitational acceleration. If the percentage errors in length and gravity are 4% and 2%, respectively, the maximum percentage error in the period is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "6%",
+          "3%",
+          "2%",
+          "1%"
+        ],
+        "answer": 1,
+        "explain": "For T∝l¹ᐟ²g⁻¹ᐟ², error = ½(4%)+½(2%)=3%."
+      },
+      {
+        "q": "The dimensional formula of power is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "ML²T⁻²",
+          "MLT⁻³",
+          "ML⁻¹T⁻²",
+          "ML²T⁻³"
+        ],
+        "answer": 3,
+        "explain": "Power = energy/time; dimensions ML²T⁻³."
+      },
+      {
+        "q": "A body is at an altitude of R/2 above the surface of a planet of radius R. The gravitational acceleration there is:",
+        "topic": "Gravitation",
+        "options": [
+          "4g/9",
+          "g/2",
+          "2g/3",
+          "g/4"
+        ],
+        "answer": 0,
+        "explain": "At h=R/2, centre distance=3R/2. g'/g=(R/(3R/2))²=4/9."
+      },
+      {
+        "q": "Two particles of masses 2 kg and 3 kg have velocities 4 m/s and −2 m/s, respectively, along the same line. The centre-of-mass velocity is:",
+        "topic": "Centre of Mass",
+        "options": [
+          "2 m/s",
+          "−2 m/s",
+          "0.4 m/s",
+          "1 m/s"
+        ],
+        "answer": 2,
+        "explain": "vCM=(2×4+3×(−2))/(2+3)=(8−6)/5=0.4 m/s."
+      },
+      {
+        "q": "For a satellite in a circular orbit at altitude h above a planet of radius R, the orbital radius used in Kepler's law is:",
+        "topic": "Gravitation",
+        "options": [
+          "h",
+          "R + h",
+          "R − h",
+          "2R + h"
+        ],
+        "answer": 1,
+        "explain": "For orbital motion, radius is measured from the planet's centre: r=R+h."
+      },
+      {
+        "q": "In ideal projectile motion, neglecting air resistance, the acceleration components are:",
+        "topic": "Motion",
+        "options": [
+          "ax = g, ay = 0",
+          "ax = g, ay = g",
+          "ax = 0, ay = g upward",
+          "ax = 0, ay = −g when upward is positive"
+        ],
+        "answer": 3,
+        "explain": "Taking upward as positive, the projectile has ax=0 and ay=−g."
+      },
+      {
+        "q": "A ball of mass 0.5 kg strikes a wall at 8 m/s and rebounds at 8 m/s in the opposite direction. The magnitude of the impulse is:",
+        "topic": "Momentum",
+        "options": [
+          "8 Ns",
+          "4 Ns",
+          "2 Ns",
+          "Zero"
+        ],
+        "answer": 0,
+        "explain": "Take toward wall as positive: Δp=0.5(−8−8)=−8 Ns; magnitude=8 Ns."
+      },
+      {
+        "q": "A force is related to displacement and velocity by F = kx²v. The dimensional formula of k is:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "MLT⁻³",
+          "ML⁻¹T⁻¹",
+          "ML⁻²T⁻¹",
+          "MT⁻²"
+        ],
+        "answer": 2,
+        "explain": "[k]=[F]/([x]²[v])=(MLT⁻²)/(L²×LT⁻¹)=ML⁻²T⁻¹."
+      },
+      {
+        "q": "A force acts in exactly the opposite direction to the displacement of a body. The work done by the force is:",
+        "topic": "Forces",
+        "options": [
+          "Positive",
+          "Negative",
+          "Zero",
+          "Always infinite"
+        ],
+        "answer": 1,
+        "explain": "W=Fs cos180°=−Fs, so work is negative."
+      },
+      {
+        "q": "The trajectory equation of a projectile launched from the origin with speed u at an angle θ is:",
+        "topic": "Motion",
+        "options": [
+          "y = x tan θ + gx²/(2u²cos²θ)",
+          "y = x sin θ",
+          "y = x cos θ",
+          "y = x tan θ − gx²/(2u²cos²θ)"
+        ],
+        "answer": 3,
+        "explain": "Eliminating time from x=u cosθ t and y=u sinθ t−½gt² gives y=x tanθ−gx²/(2u²cos²θ)."
+      },
+      {
+        "q": "The SI unit of gravitational potential is:",
+        "topic": "Gravitation",
+        "options": [
+          "J/kg",
+          "J",
+          "N/kg",
+          "N m²/kg"
+        ],
+        "answer": 0,
+        "explain": "Gravitational potential is potential energy per unit mass, measured in J/kg."
+      },
+      {
+        "q": "The kinetic frictional force acting on a sliding body is given by:",
+        "topic": "Forces",
+        "options": [
+          "fk = μsN",
+          "fk = μkmg in every situation",
+          "fk = μkN",
+          "fk = N/μk"
+        ],
+        "answer": 2,
+        "explain": "Kinetic friction magnitude is fk=μkN."
+      },
+      {
+        "q": "Which of the following is a valid Newton's third-law pair?",
+        "topic": "Forces",
+        "options": [
+          "The weight of a book and the normal force on the book",
+          "The Earth pulling a book downward and the book pulling the Earth upward",
+          "The weight of a book and its acceleration",
+          "The frictional force and normal force acting on the same book"
+        ],
+        "answer": 1,
+        "explain": "The Earth-on-book and book-on-Earth gravitational forces are equal and opposite and act on different bodies."
+      },
+      {
+        "q": "If two vectors lie entirely in the xy-plane, their cross product must be:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "Within the xy-plane in every case",
+          "Along the x-axis only",
+          "Along the y-axis only",
+          "Along the z-axis or zero if the vectors are parallel"
+        ],
+        "answer": 3,
+        "explain": "The cross product of two vectors in the xy-plane is perpendicular to that plane, along ±z; if the vectors are parallel, the cross product is zero."
+      },
+      {
+        "q": "For a system of total mass M, the acceleration of its centre of mass is determined by:",
+        "topic": "Centre of Mass",
+        "options": [
+          "The net external force divided by total mass",
+          "The sum of all internal forces divided by total mass",
+          "The total kinetic energy divided by mass",
+          "The momentum divided by time, without regard to total mass"
+        ],
+        "answer": 0,
+        "explain": "For the whole system, internal forces cancel; aCM=Fext,net/M."
+      },
+      {
+        "q": "In which type of collision is total kinetic energy conserved, provided the system is isolated?",
+        "topic": "Momentum",
+        "options": [
+          "Every inelastic collision",
+          "Every explosion",
+          "Perfectly elastic collision",
+          "Perfectly inelastic collision"
+        ],
+        "answer": 2,
+        "explain": "Kinetic energy is conserved in an isolated perfectly elastic collision."
+      },
+      {
+        "q": "Two vectors are A = 3i + 4j and B = −i + 2j. The magnitude of their resultant is:",
+        "topic": "Scalars and Vectors",
+        "options": [
+          "2√2",
+          "2√10",
+          "6√2",
+          "10"
+        ],
+        "answer": 1,
+        "explain": "A+B=(3−1)i+(4+2)j=2i+6j; magnitude=√(4+36)=2√10."
+      },
+      {
+        "q": "If the circular orbital speed at a planet's surface is vo, its escape speed from the same surface is:",
+        "topic": "Gravitation",
+        "options": [
+          "vo/2",
+          "2vo",
+          "vo",
+          "√2vo"
+        ],
+        "answer": 3,
+        "explain": "At the same radius, ve=√(2GM/r)=√2√(GM/r)=√2 vo."
+      },
+      {
+        "q": "The dimensions of torque are:",
+        "topic": "Measurements and Errors",
+        "options": [
+          "ML²T⁻²",
+          "MLT⁻²",
+          "ML²T⁻³",
+          "ML⁻¹T⁻²"
+        ],
+        "answer": 0,
+        "explain": "Torque=force×perpendicular distance; dimensions = MLT⁻²×L=ML²T⁻²."
+      },
+      {
+        "q": "According to Kepler's second law, the line joining a planet to the Sun sweeps out equal areas in equal time intervals. Which conclusion follows for an elliptical orbit?",
+        "topic": "Gravitation",
+        "options": [
+          "The planet moves faster when nearer the Sun and slower when farther away",
+          "The planet moves at constant speed throughout its orbit",
+          "The planet's acceleration is zero at aphelion",
+          "The orbital period is independent of the orbit size"
+        ],
+        "answer": 0,
+        "explain": "Kepler's second law expresses conservation of areal velocity (angular momentum): the planet moves faster when closer to the Sun and slower when farther away."
+      },
+      {
+        "q": "A boat moves at 5 m/s relative to still water across a river flowing at 3 m/s. To land directly opposite its starting point, at what angle should it be aimed upstream from the direction perpendicular to the bank?",
+        "topic": "Motion",
+        "options": [
+          "30°",
+          "36.9°",
+          "45°",
+          "53.1°"
+        ],
+        "answer": 1,
+        "explain": "To cancel the 3 m/s river current, the upstream component of the boat's 5 m/s velocity must be 3 m/s. sinθ=3/5, so θ=sin⁻¹(0.6)=36.9° upstream from straight across."
+      }
+    ]
   }
 ];
