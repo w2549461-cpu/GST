@@ -3630,7 +3630,7 @@ window.GST_COURSES = [
   },
   {
     code: "MTH 101",
-    title: "",
+    title: "Mathematics",
     questions: [
       {
         q: "Which of the following is a well-defined set?",
@@ -6260,7 +6260,7 @@ window.GST_COURSES = [
   },
   {
     code: "CHM 101",
-    title: "",
+    title: "Chemistry",
     questions: [
       {
         q: "Which of the following best defines chemistry?",
@@ -7722,7 +7722,7 @@ window.GST_COURSES = [
   },
   {
     "code": "PHY 101",
-    "title": "",
+    "title": "Physics",
     "questions": [
       {
         "q": "The period of a simple pendulum is T = 2π√(l/g). If the percentage errors in l and g are 2% and 4% respectively, the maximum percentage error in T is:",
@@ -10099,6 +10099,2412 @@ window.GST_COURSES = [
         ],
         "answer": 1,
         "explain": "To cancel the 3 m/s river current, the upstream component of the boat's 5 m/s velocity must be 3 m/s. sinθ=3/5, so θ=sin⁻¹(0.6)=36.9° upstream from straight across."
+      }
+    ]
+  },
+  {
+    "code": "BIO 101",
+    "title": "Biology",
+    "questions": [
+      {
+        "q": "Which of the following best distinguishes living organisms from non-living objects when considered at the cellular level?",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Ability to increase in size",
+          "Ability to undergo metabolism",
+          "Ability to respond to external stimuli",
+          "Possession of a definite shape"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Ability to undergo metabolism."
+      },
+      {
+        "q": "The taxonomic hierarchy arranged from the highest to the lowest category is:",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Kingdom → Class → Phylum → Order → Genus → Family → Species",
+          "Kingdom → Phylum → Class → Order → Family → Genus → Species",
+          "Species → Genus → Family → Order → Class → Phylum → Kingdom",
+          "Kingdom → Division → Family → Class → Order → Species → Genus"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Kingdom → Phylum → Class → Order → Family → Genus → Species."
+      },
+      {
+        "q": "In the scientific name Mangifera indica, the word indica represents the:",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Generic name",
+          "Family name",
+          "Specific epithet",
+          "Taxonomic order"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Specific epithet."
+      },
+      {
+        "q": "Which branch of taxonomy uses chromosome number and structure as its principal basis for classification?",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Chemotaxonomy",
+          "Cytotaxonomy",
+          "Numerical taxonomy",
+          "Alpha taxonomy"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Cytotaxonomy."
+      },
+      {
+        "q": "A taxonomist selects a specimen from the original material because the original holotype is unavailable. This specimen is called:",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Isotype",
+          "Neotype",
+          "Lectotype",
+          "Paratype"
+        ],
+        "answer": 2,
+        "explain": "A lectotype is chosen from the original material when there is no holotype; a neotype is used when no original material exists."
+      },
+      {
+        "q": "Which of the following correctly describes a herbarium?",
+        "topic": "The Living World and Classification",
+        "options": [
+          "A collection of living plants maintained in natural conditions",
+          "A storehouse of dried, pressed and preserved plant specimens",
+          "A collection of preserved animal skeletons",
+          "A publication containing information about one taxon"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: A storehouse of dried, pressed and preserved plant specimens."
+      },
+      {
+        "q": "The five-kingdom classification system was proposed by:",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Carolus Linnaeus",
+          "Ernst Haeckel",
+          "R.H. Whittaker",
+          "Carl Woese"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: R.H. Whittaker."
+      },
+      {
+        "q": "Which kingdom contains organisms that lack a membrane-bound nucleus?",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Protista",
+          "Fungi",
+          "Monera",
+          "Plantae"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Monera."
+      },
+      {
+        "q": "An organism possesses 70S ribosomes, naked DNA and no membrane-bound organelles. It is most likely:",
+        "topic": "The Living World and Classification",
+        "options": [
+          "A protozoan",
+          "A bacterium",
+          "A fungus",
+          "A green alga"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: A bacterium."
+      },
+      {
+        "q": "Which of the following is correctly associated with archaebacteria?",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Cellulose cell wall",
+          "Peptidoglycan cell wall",
+          "Cell wall containing protein and non-cellulosic polysaccharides",
+          "Complete absence of a cell wall in all members"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Cell wall containing protein and non-cellulosic polysaccharides."
+      },
+      {
+        "q": "The ability of cyanobacteria to fix atmospheric nitrogen is associated with:",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Mesosomes",
+          "Heterocysts",
+          "Ribosomes",
+          "Plasmids"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Heterocysts."
+      },
+      {
+        "q": "Which bacterial structure primarily facilitates attachment rather than locomotion?",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Flagellum",
+          "Fimbriae",
+          "Capsule",
+          "Nucleoid"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Fimbriae."
+      },
+      {
+        "q": "A bacterium transfers genetic material to another bacterium through a bacteriophage. The process is:",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Transformation",
+          "Conjugation",
+          "Transduction",
+          "Binary fission"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Transduction."
+      },
+      {
+        "q": "The transfer of genetic material through sex pili is known as:",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Transduction",
+          "Conjugation",
+          "Transformation",
+          "Budding"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Conjugation."
+      },
+      {
+        "q": "Which organism is commonly called the joker of the living world because of its pleomorphic nature and absence of a cell wall?",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Nostoc",
+          "Mycoplasma",
+          "Rhizobium",
+          "Spirogyra"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Mycoplasma."
+      },
+      {
+        "q": "Which of the following organisms is correctly classified as a eukaryotic unicellular organism?",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Mycoplasma",
+          "Nostoc",
+          "Amoeba",
+          "Anabaena"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Amoeba."
+      },
+      {
+        "q": "The phenomenon of bioluminescence is commonly associated with:",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Dinoflagellates",
+          "Cyanobacteria",
+          "Mycoplasma",
+          "Methanogens"
+        ],
+        "answer": 0,
+        "explain": "The correct answer is: Dinoflagellates."
+      },
+      {
+        "q": "Diatomaceous earth is formed primarily from the accumulated remains of:",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Dinoflagellates",
+          "Diatoms",
+          "Euglenoids",
+          "Slime moulds"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Diatoms."
+      },
+      {
+        "q": "Which of the following is NOT a characteristic shared by most members of Protista?",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Presence of a well-defined nucleus",
+          "Presence of membrane-bound organelles",
+          "Prokaryotic cellular organisation",
+          "Predominantly aquatic habitat"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Prokaryotic cellular organisation."
+      },
+      {
+        "q": "Which classification system first separated archaebacteria from eubacteria?",
+        "topic": "The Living World and Classification",
+        "options": [
+          "Two-kingdom system",
+          "Three-kingdom system",
+          "Five-kingdom system",
+          "Six-kingdom system"
+        ],
+        "answer": 3,
+        "explain": "The correct answer is: Six-kingdom system."
+      },
+      {
+        "q": "Which of the following plant groups is characterised by a dominant gametophyte generation?",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Gymnosperms",
+          "Angiosperms",
+          "Bryophytes",
+          "Pteridophytes"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Bryophytes."
+      },
+      {
+        "q": "The term amphibians of the plant kingdom is used for bryophytes because:",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "They possess both roots and shoots",
+          "They require water for sexual reproduction",
+          "They live exclusively in water",
+          "They produce seeds without fertilisation"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: They require water for sexual reproduction."
+      },
+      {
+        "q": "Which of the following possesses vascular tissues but does not produce seeds?",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Marchantia",
+          "Funaria",
+          "Selaginella",
+          "Pinus"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Selaginella."
+      },
+      {
+        "q": "In pteridophytes, the dominant plant body is:",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Haploid gametophyte",
+          "Diploid sporophyte",
+          "Haploid sporophyte",
+          "Diploid gametophyte"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Diploid sporophyte."
+      },
+      {
+        "q": "Heterospory is significant in the evolution of land plants because it:",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Eliminates the need for fertilisation",
+          "Encourages the development of separate male and female gametophytes",
+          "Prevents spore formation",
+          "Converts gametophytes into sporophytes directly"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Encourages the development of separate male and female gametophytes."
+      },
+      {
+        "q": "Which of the following is a characteristic feature of gymnosperms?",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Seeds enclosed within fruits",
+          "Naked seeds",
+          "Absence of vascular tissues",
+          "Dominant gametophyte generation"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Naked seeds."
+      },
+      {
+        "q": "Double fertilisation in angiosperms involves:",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Two sperm cells fusing with two egg cells",
+          "Syngamy and triple fusion",
+          "Two pollen grains entering one ovule",
+          "Fusion of two polar nuclei only"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Syngamy and triple fusion."
+      },
+      {
+        "q": "The endosperm of most angiosperms is:",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Haploid",
+          "Diploid",
+          "Triploid",
+          "Tetraploid"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Triploid."
+      },
+      {
+        "q": "Which of the following correctly represents the sequence of plant life-cycle events?",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Fertilisation → Meiosis → Gamete formation → Zygote",
+          "Meiosis → Spore formation → Gametophyte development → Gamete formation",
+          "Gamete formation → Spore formation → Meiosis → Fertilisation",
+          "Spore formation → Fertilisation → Meiosis → Gamete formation"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Meiosis → Spore formation → Gametophyte development → Gamete formation."
+      },
+      {
+        "q": "Which animal phylum possesses a water vascular system?",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Mollusca",
+          "Arthropoda",
+          "Echinodermata",
+          "Annelida"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Echinodermata."
+      },
+      {
+        "q": "The presence of a notochord at some stage of development is the defining feature of:",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Arthropoda",
+          "Chordata",
+          "Mollusca",
+          "Echinodermata"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Chordata."
+      },
+      {
+        "q": "Which of the following is correctly associated with Porifera?",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Jointed appendages",
+          "Canal system",
+          "Closed circulatory system",
+          "Segmented body"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Canal system."
+      },
+      {
+        "q": "The presence of cnidoblasts is characteristic of:",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Platyhelminthes",
+          "Cnidaria",
+          "Annelida",
+          "Aschelminthes"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Cnidaria."
+      },
+      {
+        "q": "Which of the following animals possesses a pseudocoelom?",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Planaria",
+          "Ascaris",
+          "Earthworm",
+          "Starfish"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Ascaris."
+      },
+      {
+        "q": "Metameric segmentation is most clearly represented in:",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Hydra",
+          "Taenia",
+          "Earthworm",
+          "Ascaris"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Earthworm."
+      },
+      {
+        "q": "Which animal group is characterised by jointed appendages and a chitinous exoskeleton?",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Mollusca",
+          "Arthropoda",
+          "Annelida",
+          "Echinodermata"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Arthropoda."
+      },
+      {
+        "q": "The body of a typical mollusc is divided into:",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Head, thorax and abdomen",
+          "Head, muscular foot and visceral mass",
+          "Cephalothorax and abdomen",
+          "Proboscis, collar and trunk"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Head, muscular foot and visceral mass."
+      },
+      {
+        "q": "Which of the following is a deuterostome?",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Earthworm",
+          "Cockroach",
+          "Starfish",
+          "Snail"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Starfish."
+      },
+      {
+        "q": "In an open circulatory system, blood:",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Always remains inside blood vessels",
+          "Directly bathes tissues in body spaces",
+          "Flows only through arteries and veins",
+          "Never comes into contact with organs"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Directly bathes tissues in body spaces."
+      },
+      {
+        "q": "Which of the following combinations is correct?",
+        "topic": "Plant and Animal Kingdoms",
+        "options": [
+          "Earthworm – Open circulation",
+          "Cockroach – Closed circulation",
+          "Frog – Closed circulation",
+          "Starfish – Closed circulation"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Frog – Closed circulation."
+      },
+      {
+        "q": "Which cell organelle is primarily responsible for modifying, packaging and distributing proteins?",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Lysosome",
+          "Golgi apparatus",
+          "Ribosome",
+          "Nucleolus"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Golgi apparatus."
+      },
+      {
+        "q": "A cell actively synthesising proteins for export would be expected to possess abundant:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Smooth endoplasmic reticulum",
+          "Rough endoplasmic reticulum",
+          "Lysosomes",
+          "Peroxisomes"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Rough endoplasmic reticulum."
+      },
+      {
+        "q": "Which organelle contains hydrolytic enzymes responsible for intracellular digestion?",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Ribosome",
+          "Lysosome",
+          "Centrosome",
+          "Chloroplast"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Lysosome."
+      },
+      {
+        "q": "The fluid mosaic model of plasma membrane structure was proposed by:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Watson and Crick",
+          "Singer and Nicolson",
+          "Schleiden and Schwann",
+          "Robert Hooke and Leeuwenhoek"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Singer and Nicolson."
+      },
+      {
+        "q": "The major structural component of the plasma membrane is:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Cellulose and starch",
+          "Phospholipid bilayer and proteins",
+          "DNA and RNA",
+          "Glycogen and chitin"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Phospholipid bilayer and proteins."
+      },
+      {
+        "q": "Which organelle is semi-autonomous because it possesses its own DNA and ribosomes?",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Golgi apparatus",
+          "Mitochondrion",
+          "Lysosome",
+          "Vacuole"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Mitochondrion."
+      },
+      {
+        "q": "The 9+2 arrangement of microtubules is typically associated with:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Centrioles",
+          "Cilia and flagella",
+          "Ribosomes",
+          "Nuclear pores"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Cilia and flagella."
+      },
+      {
+        "q": "Which of the following is absent in a typical prokaryotic cell?",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Ribosome",
+          "Plasma membrane",
+          "Membrane-bound nucleus",
+          "Cytoplasm"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Membrane-bound nucleus."
+      },
+      {
+        "q": "A cell placed in a hypertonic solution will most likely:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Gain water and swell",
+          "Lose water and shrink",
+          "Remain unchanged in all circumstances",
+          "Burst immediately"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Lose water and shrink."
+      },
+      {
+        "q": "The movement of water across a selectively permeable membrane from a region of higher water potential to lower water potential is:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Diffusion",
+          "Active transport",
+          "Osmosis",
+          "Facilitated diffusion"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Osmosis."
+      },
+      {
+        "q": "Which of the following substances is a reducing sugar?",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Sucrose",
+          "Maltose",
+          "Cellulose",
+          "Starch"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Maltose."
+      },
+      {
+        "q": "The primary linkage joining amino acids in proteins is:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Glycosidic bond",
+          "Peptide bond",
+          "Hydrogen bond",
+          "Phosphodiester bond"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Peptide bond."
+      },
+      {
+        "q": "The secondary structure of proteins is primarily stabilised by:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Ionic bonds alone",
+          "Hydrogen bonds",
+          "Phosphodiester bonds",
+          "Glycosidic bonds"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Hydrogen bonds."
+      },
+      {
+        "q": "Which biomolecule contains the greatest amount of stored energy per unit mass?",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Carbohydrates",
+          "Proteins",
+          "Lipids",
+          "Nucleic acids"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Lipids."
+      },
+      {
+        "q": "The bond joining adjacent nucleotides in a nucleic acid strand is:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Peptide bond",
+          "Phosphodiester bond",
+          "Glycosidic bond",
+          "Disulphide bond"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Phosphodiester bond."
+      },
+      {
+        "q": "An enzyme increases the rate of a biochemical reaction by:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Increasing the activation energy",
+          "Decreasing the activation energy",
+          "Changing the equilibrium constant",
+          "Increasing the temperature permanently"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Decreasing the activation energy."
+      },
+      {
+        "q": "A competitive inhibitor reduces enzyme activity by:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Destroying the enzyme permanently",
+          "Binding to the active site and competing with the substrate",
+          "Increasing substrate concentration",
+          "Removing the enzyme's cofactor"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Binding to the active site and competing with the substrate."
+      },
+      {
+        "q": "The optimum temperature of an enzyme is the temperature at which:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "The enzyme is completely denatured",
+          "The enzyme shows maximum catalytic activity",
+          "Substrate concentration becomes zero",
+          "The reaction becomes irreversible"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: The enzyme shows maximum catalytic activity."
+      },
+      {
+        "q": "Which of the following is an example of a nucleotide?",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Glucose",
+          "Adenosine triphosphate",
+          "Glycine",
+          "Palmitic acid"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Adenosine triphosphate."
+      },
+      {
+        "q": "When a protein loses its normal three-dimensional structure due to extreme pH, the process is called:",
+        "topic": "Cell Biology and Biomolecules",
+        "options": [
+          "Hydrolysis",
+          "Denaturation",
+          "Polymerisation",
+          "Dehydration synthesis"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Denaturation."
+      },
+      {
+        "q": "DNA replication occurs during which stage of the cell cycle?",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "G1 phase",
+          "S phase",
+          "G2 phase",
+          "M phase"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: S phase."
+      },
+      {
+        "q": "A diploid cell with 2n = 24 undergoes meiosis. The chromosome number in each normal gamete will be:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "24",
+          "48",
+          "12",
+          "6"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: 12."
+      },
+      {
+        "q": "Crossing over normally occurs during which stage of meiosis?",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "Leptotene",
+          "Zygotene",
+          "Pachytene",
+          "Diakinesis"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Pachytene."
+      },
+      {
+        "q": "The major biological significance of meiosis is that it:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "Produces genetically identical daughter cells",
+          "Maintains chromosome number across generations after fertilisation",
+          "Doubles chromosome number in gametes",
+          "Prevents genetic variation"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Maintains chromosome number across generations after fertilisation."
+      },
+      {
+        "q": "During mitotic anaphase, the centromeres divide and:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "Homologous chromosomes pair",
+          "Sister chromatids move to opposite poles",
+          "Nuclear membranes disappear",
+          "Chromosomes replicate"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Sister chromatids move to opposite poles."
+      },
+      {
+        "q": "A cell has 16 chromosomes at the beginning of mitosis. Each daughter cell will normally contain:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "8 chromosomes",
+          "16 chromosomes",
+          "32 chromosomes",
+          "64 chromosomes"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: 16 chromosomes."
+      },
+      {
+        "q": "Mendel's law of segregation states that:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "Dominant alleles always eliminate recessive alleles",
+          "Alleles of a gene separate during gamete formation",
+          "All genes are inherited together",
+          "Genes cannot undergo independent assortment"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Alleles of a gene separate during gamete formation."
+      },
+      {
+        "q": "In a monohybrid cross between two heterozygous individuals, the expected phenotypic ratio under complete dominance is:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "1:1",
+          "1:2:1",
+          "3:1",
+          "9:3:3:1"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: 3:1."
+      },
+      {
+        "q": "In the cross Aa × Aa, what is the probability of obtaining aa offspring?",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "0.75",
+          "0.50",
+          "0.25",
+          "1.00"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: 0.25."
+      },
+      {
+        "q": "A cross between an individual with a dominant phenotype and a homozygous recessive individual is called:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "Dihybrid cross",
+          "Test cross",
+          "Reciprocal cross",
+          "Back mutation"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Test cross."
+      },
+      {
+        "q": "In incomplete dominance, crossing two heterozygotes usually produces which phenotypic ratio?",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "3:1",
+          "1:2:1",
+          "9:3:3:1",
+          "1:1"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: 1:2:1."
+      },
+      {
+        "q": "The physical location of a gene on a chromosome is called its:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "Allele",
+          "Locus",
+          "Phenotype",
+          "Genotype"
+        ],
+        "answer": 1,
+        "explain": "A locus is the position of a gene on a chromosome."
+      },
+      {
+        "q": "Which of the following is a purine base?",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "Cytosine",
+          "Thymine",
+          "Adenine",
+          "Uracil"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Adenine."
+      },
+      {
+        "q": "Which enzyme is responsible for joining Okazaki fragments during DNA replication?",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "DNA helicase",
+          "DNA ligase",
+          "RNA polymerase",
+          "Primase"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: DNA ligase."
+      },
+      {
+        "q": "The enzyme that unwinds the DNA double helix during replication is:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "Ligase",
+          "Helicase",
+          "Amylase",
+          "Peptidase"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Helicase."
+      },
+      {
+        "q": "The process by which information encoded in DNA is copied into RNA is called:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "Translation",
+          "Transcription",
+          "Replication",
+          "Transduction"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Transcription."
+      },
+      {
+        "q": "The codon AUG generally serves as:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "A stop codon",
+          "A start codon",
+          "A mutation codon",
+          "A termination signal only"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: A start codon."
+      },
+      {
+        "q": "Which RNA molecule carries amino acids to the ribosome during protein synthesis?",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "mRNA",
+          "rRNA",
+          "tRNA",
+          "snRNA"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: tRNA."
+      },
+      {
+        "q": "A mutation involving the substitution of one nucleotide for another is called:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "Deletion",
+          "Inversion",
+          "Point mutation",
+          "Translocation"
+        ],
+        "answer": 2,
+        "explain": "Swapping one nucleotide for another is a point mutation."
+      },
+      {
+        "q": "The major purpose of DNA fingerprinting is to:",
+        "topic": "Cell Cycle, Genetics and Molecular Biology",
+        "options": [
+          "Increase chromosome number",
+          "Identify individuals through characteristic DNA patterns",
+          "Produce proteins directly",
+          "Prevent mutations"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Identify individuals through characteristic DNA patterns."
+      },
+      {
+        "q": "The upward movement of water through xylem vessels is primarily explained by:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Root pressure alone",
+          "Cohesion-tension mechanism",
+          "Active transport of water molecules",
+          "Diffusion through phloem"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Cohesion-tension mechanism."
+      },
+      {
+        "q": "Which property of water allows it to form a continuous column within xylem vessels?",
+        "topic": "Plant Physiology",
+        "options": [
+          "Adhesion only",
+          "Cohesion",
+          "Low surface tension",
+          "High viscosity"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Cohesion."
+      },
+      {
+        "q": "The loss of water vapour from aerial parts of plants, mainly through stomata, is called:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Guttation",
+          "Translocation",
+          "Transpiration",
+          "Respiration"
+        ],
+        "answer": 2,
+        "explain": "Loss of water vapour from aerial parts is transpiration."
+      },
+      {
+        "q": "The opening and closing of stomata are primarily controlled by changes in:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Epidermal cell division",
+          "Guard cell turgidity",
+          "Xylem pressure alone",
+          "Root hair length"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Guard cell turgidity."
+      },
+      {
+        "q": "Which of the following is responsible for transporting manufactured food from leaves to other plant organs?",
+        "topic": "Plant Physiology",
+        "options": [
+          "Xylem",
+          "Phloem",
+          "Cambium",
+          "Epidermis"
+        ],
+        "answer": 1,
+        "explain": "Phloem carries manufactured food."
+      },
+      {
+        "q": "According to the pressure-flow hypothesis, phloem translocation occurs due to:",
+        "topic": "Plant Physiology",
+        "options": [
+          "A pressure gradient between source and sink",
+          "Water movement against a concentration gradient without energy",
+          "Root pressure alone",
+          "Diffusion of starch molecules through xylem"
+        ],
+        "answer": 0,
+        "explain": "Flow is driven by a pressure difference from source to sink."
+      },
+      {
+        "q": "Which of the following is classified as a macronutrient required by plants?",
+        "topic": "Plant Physiology",
+        "options": [
+          "Zinc",
+          "Copper",
+          "Nitrogen",
+          "Molybdenum"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Nitrogen."
+      },
+      {
+        "q": "The element that forms an essential part of chlorophyll is:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Calcium",
+          "Magnesium",
+          "Iron",
+          "Sodium"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Magnesium."
+      },
+      {
+        "q": "A plant exhibiting chlorosis in older leaves may be deficient in a mobile mineral nutrient such as:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Nitrogen",
+          "Calcium",
+          "Boron",
+          "Iron"
+        ],
+        "answer": 0,
+        "explain": "Nitrogen is mobile, so shortage shows first in older leaves."
+      },
+      {
+        "q": "Hydroponics involves:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Growing plants exclusively in sandy soil",
+          "Growing plants in nutrient solutions without soil",
+          "Growing plants without mineral nutrients",
+          "Growing plants using only organic manure"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Growing plants in nutrient solutions without soil."
+      },
+      {
+        "q": "The light-dependent reactions of photosynthesis occur primarily in the:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Stroma",
+          "Thylakoid membranes",
+          "Cytoplasm",
+          "Mitochondrial matrix"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Thylakoid membranes."
+      },
+      {
+        "q": "The Calvin cycle takes place in the:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Thylakoid lumen",
+          "Stroma",
+          "Outer chloroplast membrane",
+          "Cytoplasm"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Stroma."
+      },
+      {
+        "q": "The primary carbon dioxide-fixing enzyme in the Calvin cycle is:",
+        "topic": "Plant Physiology",
+        "options": [
+          "ATP synthase",
+          "RuBisCO",
+          "Catalase",
+          "PEP carboxykinase"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: RuBisCO."
+      },
+      {
+        "q": "During non-cyclic photophosphorylation, the electrons originate from:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Carbon dioxide",
+          "Water",
+          "Glucose",
+          "NADPH"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Water."
+      },
+      {
+        "q": "The oxygen released during photosynthesis originates from:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Carbon dioxide",
+          "Glucose",
+          "Water",
+          "Chlorophyll"
+        ],
+        "answer": 2,
+        "explain": "Splitting of water releases the oxygen."
+      },
+      {
+        "q": "Photorespiration is particularly associated with:",
+        "topic": "Plant Physiology",
+        "options": [
+          "RuBisCO acting as an oxygenase",
+          "Complete absence of oxygen",
+          "Exclusive activity of PEP carboxylase",
+          "Breakdown of starch in roots"
+        ],
+        "answer": 0,
+        "explain": "The correct answer is: RuBisCO acting as an oxygenase."
+      },
+      {
+        "q": "Which of the following plants is most likely to exhibit Kranz anatomy?",
+        "topic": "Plant Physiology",
+        "options": [
+          "Wheat",
+          "Maize",
+          "Rice",
+          "Potato"
+        ],
+        "answer": 1,
+        "explain": "Maize is a C4 plant with Kranz anatomy."
+      },
+      {
+        "q": "The first stable product of carbon fixation in C4 plants is:",
+        "topic": "Plant Physiology",
+        "options": [
+          "3-phosphoglycerate",
+          "Oxaloacetic acid",
+          "Ribulose bisphosphate",
+          "Glucose"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Oxaloacetic acid."
+      },
+      {
+        "q": "Glycolysis occurs in the:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Mitochondrial matrix",
+          "Cytoplasm",
+          "Chloroplast stroma only",
+          "Inner mitochondrial membrane"
+        ],
+        "answer": 1,
+        "explain": "Glycolysis takes place in the cytoplasm."
+      },
+      {
+        "q": "The final electron acceptor in aerobic respiration is:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Carbon dioxide",
+          "Oxygen",
+          "NADH",
+          "Pyruvate"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Oxygen."
+      },
+      {
+        "q": "The Krebs cycle occurs in the mitochondrial:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Outer membrane",
+          "Intermembrane space",
+          "Matrix",
+          "Cytoplasm"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: Matrix."
+      },
+      {
+        "q": "The respiratory quotient of carbohydrates under complete aerobic oxidation is generally:",
+        "topic": "Plant Physiology",
+        "options": [
+          "0.5",
+          "0.7",
+          "1.0",
+          "1.5"
+        ],
+        "answer": 2,
+        "explain": "The correct answer is: 1.0."
+      },
+      {
+        "q": "Which plant hormone is primarily associated with cell elongation and apical dominance?",
+        "topic": "Plant Physiology",
+        "options": [
+          "Ethylene",
+          "Auxin",
+          "Abscisic acid",
+          "Cytokinin"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Auxin."
+      },
+      {
+        "q": "Which hormone is commonly associated with fruit ripening?",
+        "topic": "Plant Physiology",
+        "options": [
+          "Gibberellin",
+          "Cytokinin",
+          "Ethylene",
+          "Auxin"
+        ],
+        "answer": 2,
+        "explain": "Ethylene promotes ripening."
+      },
+      {
+        "q": "A plant exposed to prolonged unfavourable environmental conditions may enter a state of reduced metabolic activity known as:",
+        "topic": "Plant Physiology",
+        "options": [
+          "Phototropism",
+          "Seed dormancy",
+          "Transpiration",
+          "Germination"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Seed dormancy."
+      },
+      {
+        "q": "The enzyme responsible for initiating starch digestion in the human mouth is:",
+        "topic": "Human Physiology",
+        "options": [
+          "Pepsin",
+          "Salivary amylase",
+          "Trypsin",
+          "Lipase"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Salivary amylase."
+      },
+      {
+        "q": "Pepsin functions most effectively in the:",
+        "topic": "Human Physiology",
+        "options": [
+          "Alkaline environment of the small intestine",
+          "Acidic environment of the stomach",
+          "Neutral environment of the mouth",
+          "Alkaline environment of the pancreas"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Acidic environment of the stomach."
+      },
+      {
+        "q": "Bile assists digestion primarily by:",
+        "topic": "Human Physiology",
+        "options": [
+          "Hydrolysing proteins",
+          "Emulsifying fats",
+          "Breaking down starch",
+          "Converting amino acids into glucose"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Emulsifying fats."
+      },
+      {
+        "q": "The main site of absorption of digested nutrients in humans is the:",
+        "topic": "Human Physiology",
+        "options": [
+          "Stomach",
+          "Large intestine",
+          "Small intestine",
+          "Oesophagus"
+        ],
+        "answer": 2,
+        "explain": "Most absorption occurs in the small intestine."
+      },
+      {
+        "q": "Which structure increases the absorptive surface area of the small intestine?",
+        "topic": "Human Physiology",
+        "options": [
+          "Alveoli",
+          "Villi and microvilli",
+          "Nephrons",
+          "Gastric pits"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Villi and microvilli."
+      },
+      {
+        "q": "The functional unit of the human kidney is the:",
+        "topic": "Human Physiology",
+        "options": [
+          "Alveolus",
+          "Nephron",
+          "Neuron",
+          "Sarcomere"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Nephron."
+      },
+      {
+        "q": "Ultrafiltration of blood in the kidney occurs primarily at the:",
+        "topic": "Human Physiology",
+        "options": [
+          "Loop of Henle",
+          "Glomerulus",
+          "Collecting duct",
+          "Distal convoluted tubule"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Glomerulus."
+      },
+      {
+        "q": "Which hormone increases water reabsorption in the kidney collecting ducts?",
+        "topic": "Human Physiology",
+        "options": [
+          "Insulin",
+          "ADH",
+          "Thyroxine",
+          "Glucagon"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: ADH."
+      },
+      {
+        "q": "The counter-current mechanism in the kidney is associated mainly with:",
+        "topic": "Human Physiology",
+        "options": [
+          "Proximal convoluted tubule and Bowman's capsule",
+          "Loop of Henle and vasa recta",
+          "Ureter and urinary bladder",
+          "Glomerulus and renal artery"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Loop of Henle and vasa recta."
+      },
+      {
+        "q": "The normal major nitrogenous waste product excreted by humans is:",
+        "topic": "Human Physiology",
+        "options": [
+          "Ammonia",
+          "Urea",
+          "Uric acid",
+          "Creatine"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Urea."
+      },
+      {
+        "q": "During inspiration in humans:",
+        "topic": "Human Physiology",
+        "options": [
+          "The diaphragm relaxes and becomes dome-shaped",
+          "Thoracic volume decreases",
+          "The diaphragm contracts and flattens",
+          "Intrapulmonary pressure increases above atmospheric pressure"
+        ],
+        "answer": 2,
+        "explain": "The diaphragm contracts and flattens, increasing thoracic volume."
+      },
+      {
+        "q": "The exchange of gases between alveolar air and pulmonary blood occurs primarily through:",
+        "topic": "Human Physiology",
+        "options": [
+          "Active transport",
+          "Simple diffusion",
+          "Osmosis",
+          "Facilitated diffusion requiring ATP"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Simple diffusion."
+      },
+      {
+        "q": "Most oxygen in human blood is transported:",
+        "topic": "Human Physiology",
+        "options": [
+          "Dissolved in plasma",
+          "Bound to haemoglobin",
+          "As bicarbonate ions",
+          "Bound to platelets"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Bound to haemoglobin."
+      },
+      {
+        "q": "Most carbon dioxide in human blood is transported in the form of:",
+        "topic": "Human Physiology",
+        "options": [
+          "Carbaminohaemoglobin",
+          "Dissolved carbon dioxide",
+          "Bicarbonate ions",
+          "Carbonic acid alone"
+        ],
+        "answer": 2,
+        "explain": "Most carbon dioxide travels as bicarbonate ions."
+      },
+      {
+        "q": "The pacemaker of the human heart is the:",
+        "topic": "Human Physiology",
+        "options": [
+          "AV node",
+          "SA node",
+          "Bundle of His",
+          "Purkinje fibres"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: SA node."
+      },
+      {
+        "q": "Which blood component is primarily responsible for blood clotting?",
+        "topic": "Human Physiology",
+        "options": [
+          "Erythrocytes",
+          "Leukocytes",
+          "Platelets",
+          "Plasma proteins alone"
+        ],
+        "answer": 2,
+        "explain": "Platelets start clot formation."
+      },
+      {
+        "q": "Which blood vessel carries oxygenated blood from the lungs to the heart?",
+        "topic": "Human Physiology",
+        "options": [
+          "Pulmonary artery",
+          "Pulmonary vein",
+          "Vena cava",
+          "Hepatic portal vein"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Pulmonary vein."
+      },
+      {
+        "q": "The hepatic portal vein carries blood from:",
+        "topic": "Human Physiology",
+        "options": [
+          "Heart to liver",
+          "Digestive organs to liver",
+          "Liver to lungs",
+          "Kidneys to heart"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Digestive organs to liver."
+      },
+      {
+        "q": "The functional contractile unit of skeletal muscle is the:",
+        "topic": "Human Physiology",
+        "options": [
+          "Myofibril",
+          "Sarcomere",
+          "Sarcoplasm",
+          "Sarcolemma"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Sarcomere."
+      },
+      {
+        "q": "During muscle contraction, calcium ions bind to:",
+        "topic": "Human Physiology",
+        "options": [
+          "Myosin",
+          "Troponin",
+          "Actin directly",
+          "ATP synthase"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Troponin."
+      },
+      {
+        "q": "Which part of the nervous system is responsible for integrating information and coordinating voluntary responses?",
+        "topic": "Human Physiology",
+        "options": [
+          "Central nervous system",
+          "Peripheral nervous system only",
+          "Autonomic nervous system only",
+          "Enteric nervous system only"
+        ],
+        "answer": 0,
+        "explain": "The brain and spinal cord integrate information."
+      },
+      {
+        "q": "The resting membrane potential of a typical neuron is maintained mainly by:",
+        "topic": "Human Physiology",
+        "options": [
+          "Equal distribution of sodium and potassium ions",
+          "Selective membrane permeability and the sodium-potassium pump",
+          "Continuous entry of calcium ions",
+          "Absence of membrane proteins"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Selective membrane permeability and the sodium-potassium pump."
+      },
+      {
+        "q": "At a chemical synapse, neurotransmitters are released from the:",
+        "topic": "Human Physiology",
+        "options": [
+          "Postsynaptic membrane",
+          "Presynaptic terminal",
+          "Myelin sheath",
+          "Axon hillock only"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Presynaptic terminal."
+      },
+      {
+        "q": "Which part of the brain is chiefly responsible for maintaining posture and coordinating voluntary muscular movements?",
+        "topic": "Human Physiology",
+        "options": [
+          "Cerebrum",
+          "Cerebellum",
+          "Medulla oblongata",
+          "Hypothalamus"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Cerebellum."
+      },
+      {
+        "q": "The hormone insulin is secreted by:",
+        "topic": "Human Physiology",
+        "options": [
+          "Alpha cells of the pancreas",
+          "Beta cells of the pancreas",
+          "Adrenal cortex",
+          "Thyroid follicular cells"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Beta cells of the pancreas."
+      },
+      {
+        "q": "Which hormone is primarily responsible for increasing blood calcium levels?",
+        "topic": "Human Physiology",
+        "options": [
+          "Calcitonin",
+          "Parathyroid hormone",
+          "Insulin",
+          "Aldosterone"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Parathyroid hormone."
+      },
+      {
+        "q": "The hormone thyroxine requires which mineral element for its synthesis?",
+        "topic": "Human Physiology",
+        "options": [
+          "Iron",
+          "Iodine",
+          "Calcium",
+          "Magnesium"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Iodine."
+      },
+      {
+        "q": "Which part of the eye controls the amount of light entering through the pupil?",
+        "topic": "Human Physiology",
+        "options": [
+          "Retina",
+          "Iris",
+          "Cornea",
+          "Optic nerve"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Iris."
+      },
+      {
+        "q": "The organ of Corti is responsible for:",
+        "topic": "Human Physiology",
+        "options": [
+          "Maintenance of body equilibrium only",
+          "Hearing",
+          "Vision",
+          "Smell"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Hearing."
+      },
+      {
+        "q": "Which of the following correctly describes a reflex action?",
+        "topic": "Human Physiology",
+        "options": [
+          "A voluntary response requiring conscious decision-making",
+          "A rapid, automatic response to a stimulus",
+          "A response involving only endocrine glands",
+          "A response that always originates in the cerebrum"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: A rapid, automatic response to a stimulus."
+      },
+      {
+        "q": "The formation of haploid gametes from diploid germ cells is achieved through:",
+        "topic": "Reproduction and Development",
+        "options": [
+          "Mitosis",
+          "Meiosis",
+          "Binary fission",
+          "Budding"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Meiosis."
+      },
+      {
+        "q": "In flowering plants, the pollen grain represents:",
+        "topic": "Reproduction and Development",
+        "options": [
+          "The female gametophyte",
+          "The male gametophyte",
+          "The sporophyte",
+          "The zygote"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: The male gametophyte."
+      },
+      {
+        "q": "The megaspore mother cell undergoes meiosis to produce:",
+        "topic": "Reproduction and Development",
+        "options": [
+          "Two diploid megaspores",
+          "Four haploid megaspores",
+          "Eight diploid nuclei",
+          "Four diploid pollen grains"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Four haploid megaspores."
+      },
+      {
+        "q": "The structure that receives pollen during pollination is the:",
+        "topic": "Reproduction and Development",
+        "options": [
+          "Ovary",
+          "Stigma",
+          "Anther",
+          "Ovule"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Stigma."
+      },
+      {
+        "q": "Which event occurs immediately after successful pollination in a compatible flowering plant?",
+        "topic": "Reproduction and Development",
+        "options": [
+          "Fruit maturation",
+          "Pollen germination",
+          "Seed dispersal",
+          "Embryo dormancy"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Pollen germination."
+      },
+      {
+        "q": "In humans, fertilisation normally occurs in the:",
+        "topic": "Reproduction and Development",
+        "options": [
+          "Uterus",
+          "Cervix",
+          "Ampullary region of the oviduct",
+          "Vagina"
+        ],
+        "answer": 2,
+        "explain": "Fertilisation normally occurs in the ampulla of the oviduct."
+      },
+      {
+        "q": "The acrosome of a sperm cell contains:",
+        "topic": "Reproduction and Development",
+        "options": [
+          "Mitochondria for ATP production",
+          "Enzymes that assist penetration of egg coverings",
+          "Ribosomes for protein synthesis",
+          "DNA responsible for cell division"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Enzymes that assist penetration of egg coverings."
+      },
+      {
+        "q": "Which hormone triggers ovulation in the human female?",
+        "topic": "Reproduction and Development",
+        "options": [
+          "FSH",
+          "LH",
+          "Progesterone",
+          "Prolactin"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: LH."
+      },
+      {
+        "q": "The corpus luteum primarily secretes:",
+        "topic": "Reproduction and Development",
+        "options": [
+          "Testosterone",
+          "Progesterone",
+          "Oxytocin",
+          "Thyroxine"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Progesterone."
+      },
+      {
+        "q": "Implantation in humans refers to:",
+        "topic": "Reproduction and Development",
+        "options": [
+          "Release of an ovum from the ovary",
+          "Attachment of the blastocyst to the uterine endometrium",
+          "Fusion of sperm and ovum",
+          "Formation of sperm cells"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Attachment of the blastocyst to the uterine endometrium."
+      },
+      {
+        "q": "The placenta performs all the following functions EXCEPT:",
+        "topic": "Reproduction and Development",
+        "options": [
+          "Exchange of nutrients",
+          "Exchange of respiratory gases",
+          "Production of certain hormones",
+          "Direct mixing of maternal and foetal blood under normal conditions"
+        ],
+        "answer": 3,
+        "explain": "Maternal and foetal blood do not normally mix."
+      },
+      {
+        "q": "Which reproductive technology involves the transfer of an embryo into the fallopian tube?",
+        "topic": "Reproduction and Development",
+        "options": [
+          "GIFT",
+          "ZIFT",
+          "IUI",
+          "Vasectomy"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: ZIFT."
+      },
+      {
+        "q": "The major function of the hormone oxytocin during childbirth is to:",
+        "topic": "Reproduction and Development",
+        "options": [
+          "Inhibit uterine contractions",
+          "Stimulate uterine contractions",
+          "Prevent milk production",
+          "Stop ovulation"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Stimulate uterine contractions."
+      },
+      {
+        "q": "Which of the following sexually transmitted infections is caused by a bacterium?",
+        "topic": "Reproduction and Development",
+        "options": [
+          "AIDS",
+          "Genital herpes",
+          "Gonorrhoea",
+          "Hepatitis B"
+        ],
+        "answer": 2,
+        "explain": "Gonorrhoea is bacterial; the others listed are viral."
+      },
+      {
+        "q": "Lactation is primarily stimulated by:",
+        "topic": "Reproduction and Development",
+        "options": [
+          "Testosterone",
+          "Prolactin",
+          "Thyroxine",
+          "Adrenaline"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Prolactin."
+      },
+      {
+        "q": "The theory of natural selection is most closely associated with:",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Lamarck",
+          "Darwin",
+          "Mendel",
+          "Pasteur"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Darwin."
+      },
+      {
+        "q": "The phrase survival of the fittest was coined by:",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Charles Darwin",
+          "Herbert Spencer",
+          "Hugo de Vries",
+          "Gregor Mendel"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Herbert Spencer."
+      },
+      {
+        "q": "Which of the following provides the strongest evidence of common ancestry among organisms?",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Similar habitats",
+          "Homologous structures",
+          "Similar body size",
+          "Identical feeding habits"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Homologous structures."
+      },
+      {
+        "q": "The forelimbs of humans, whales and bats are considered homologous because they:",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Perform identical functions",
+          "Have similar basic structural organisation due to common ancestry",
+          "Are found in the same habitat",
+          "Have identical external appearances"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Have similar basic structural organisation due to common ancestry."
+      },
+      {
+        "q": "Analogous organs are structures that:",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Have the same evolutionary origin and different functions",
+          "Perform similar functions but have different evolutionary origins",
+          "Have identical internal structures",
+          "Are always vestigial"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Perform similar functions but have different evolutionary origins."
+      },
+      {
+        "q": "Which of the following evolutionary mechanisms introduces new alleles into a population?",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Natural selection alone",
+          "Mutation",
+          "Genetic drift alone",
+          "Non-random mating alone"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Mutation."
+      },
+      {
+        "q": "Genetic drift has the greatest influence on allele frequencies in:",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Very large populations",
+          "Small populations",
+          "Populations with no genetic variation",
+          "Populations with unlimited gene flow"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Small populations."
+      },
+      {
+        "q": "The founder effect occurs when:",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "A population becomes extinct",
+          "A small group establishes a new population",
+          "All individuals reproduce equally",
+          "Natural selection stops permanently"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: A small group establishes a new population."
+      },
+      {
+        "q": "Which scientist proposed the mutation theory of evolution?",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Lamarck",
+          "Hugo de Vries",
+          "Darwin",
+          "Wallace"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Hugo de Vries."
+      },
+      {
+        "q": "The modern synthetic theory of evolution combines natural selection with:",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Classical embryology alone",
+          "Genetics and population biology",
+          "Spontaneous generation",
+          "Use and disuse of organs"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Genetics and population biology."
+      },
+      {
+        "q": "The ability of an organism to resist disease through specific immune responses is associated with:",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Digestion",
+          "Immunity",
+          "Excretion",
+          "Respiration"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Immunity."
+      },
+      {
+        "q": "Which immune cells are primarily responsible for antibody production?",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Neutrophils",
+          "Plasma cells",
+          "Erythrocytes",
+          "Platelets"
+        ],
+        "answer": 1,
+        "explain": "Plasma cells secrete antibodies."
+      },
+      {
+        "q": "Vaccination generally works by:",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Destroying all white blood cells",
+          "Stimulating immunological memory",
+          "Preventing the production of antibodies",
+          "Increasing body temperature permanently"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Stimulating immunological memory."
+      },
+      {
+        "q": "HIV primarily attacks which immune cells?",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Red blood cells",
+          "CD4+ T-helper lymphocytes",
+          "Platelets",
+          "Neutrophils only"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: CD4+ T-helper lymphocytes."
+      },
+      {
+        "q": "Which of the following is an example of an autoimmune disorder?",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Malaria",
+          "Rheumatoid arthritis",
+          "Cholera",
+          "Tuberculosis"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Rheumatoid arthritis."
+      },
+      {
+        "q": "The uncontrolled proliferation of abnormal cells is characteristic of:",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Anaemia",
+          "Cancer",
+          "Diabetes insipidus",
+          "Scurvy"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Cancer."
+      },
+      {
+        "q": "Antibiotics are generally ineffective against viral infections because viruses:",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Have exceptionally thick cell walls",
+          "Lack the cellular structures and metabolic machinery targeted by many antibiotics",
+          "Are larger than bacteria",
+          "Contain no genetic material"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Lack the cellular structures and metabolic machinery targeted by many antibiotics."
+      },
+      {
+        "q": "An individual develops an immediate allergic reaction following exposure to an allergen. Which antibody class is most strongly associated with this response?",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "IgA",
+          "IgG",
+          "IgE",
+          "IgM"
+        ],
+        "answer": 2,
+        "explain": "IgE mediates immediate allergic reactions."
+      },
+      {
+        "q": "Which of the following diseases is caused by a protozoan parasite?",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Tuberculosis",
+          "Malaria",
+          "Cholera",
+          "Typhoid"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Malaria."
+      },
+      {
+        "q": "The development of antibiotic resistance in bacterial populations is an example of:",
+        "topic": "Evolution and Human Health",
+        "options": [
+          "Artificial selection only",
+          "Natural selection",
+          "Spontaneous generation",
+          "Genetic equilibrium"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Natural selection."
+      },
+      {
+        "q": "The functional role of an organism in an ecosystem is its:",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Habitat",
+          "Ecological niche",
+          "Biome",
+          "Population density"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Ecological niche."
+      },
+      {
+        "q": "Which ecological pyramid is always upright?",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Pyramid of numbers",
+          "Pyramid of biomass",
+          "Pyramid of energy",
+          "All ecological pyramids"
+        ],
+        "answer": 2,
+        "explain": "Energy is lost at each level, so the energy pyramid is upright."
+      },
+      {
+        "q": "Approximately what percentage of energy is transferred from one trophic level to the next according to the ten-percent law?",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "1%",
+          "10%",
+          "50%",
+          "90%"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: 10%."
+      },
+      {
+        "q": "If producers contain 20,000 kJ of energy, approximately how much energy will be available to secondary consumers under the ten-percent law?",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "2,000 kJ",
+          "200 kJ",
+          "20 kJ",
+          "10,000 kJ"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: 200 kJ."
+      },
+      {
+        "q": "Which organisms are primarily responsible for decomposition in most terrestrial ecosystems?",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Producers",
+          "Fungi and bacteria",
+          "Herbivores",
+          "Carnivores"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Fungi and bacteria."
+      },
+      {
+        "q": "The primary source of energy for most ecosystems is:",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Soil minerals",
+          "Solar radiation",
+          "Wind",
+          "Decomposing organic matter"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Solar radiation."
+      },
+      {
+        "q": "Which of the following best describes a food web?",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "A single linear feeding relationship",
+          "Interconnected food chains within an ecosystem",
+          "A collection of non-living environmental factors",
+          "A diagram showing only producers"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Interconnected food chains within an ecosystem."
+      },
+      {
+        "q": "The gradual and predictable replacement of one biological community by another is called:",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Migration",
+          "Ecological succession",
+          "Biomagnification",
+          "Stratification"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Ecological succession."
+      },
+      {
+        "q": "Primary succession begins in an area where:",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "A mature forest has been cleared but soil remains",
+          "No previously developed soil exists",
+          "A grassland has been fertilised",
+          "A population has undergone migration"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: No previously developed soil exists."
+      },
+      {
+        "q": "Which of the following represents a density-dependent factor?",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Earthquake",
+          "Flood",
+          "Competition for limited food",
+          "Volcanic eruption"
+        ],
+        "answer": 2,
+        "explain": "Competition for food intensifies as density rises."
+      },
+      {
+        "q": "The carrying capacity of an environment refers to:",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "The maximum number of species in the world",
+          "The maximum population size an environment can sustainably support",
+          "The total number of producers only",
+          "The rate of mutation in a population"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: The maximum population size an environment can sustainably support."
+      },
+      {
+        "q": "Which population growth model produces an S-shaped curve?",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Exponential growth",
+          "Logistic growth",
+          "Linear growth",
+          "Geometric decline"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Logistic growth."
+      },
+      {
+        "q": "The interaction in which both species benefit is:",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Competition",
+          "Mutualism",
+          "Predation",
+          "Amensalism"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Mutualism."
+      },
+      {
+        "q": "Which of the following is an example of commensalism?",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Tapeworm in a human intestine",
+          "Orchid growing on a tree",
+          "Lion feeding on a zebra",
+          "Two plants competing for light"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Orchid growing on a tree."
+      },
+      {
+        "q": "The greatest biodiversity is generally found in:",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Polar regions",
+          "Tropical rainforests",
+          "Deserts",
+          "Tundra regions"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Tropical rainforests."
+      },
+      {
+        "q": "The variety of genes within a particular species is known as:",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Species diversity",
+          "Genetic diversity",
+          "Ecosystem diversity",
+          "Community diversity"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Genetic diversity."
+      },
+      {
+        "q": "The extinction of a species from a particular geographical area, while it still exists elsewhere, is called:",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Global extinction",
+          "Local extinction",
+          "Speciation",
+          "Adaptive radiation"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Local extinction."
+      },
+      {
+        "q": "Which of the following is an example of in-situ conservation?",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Seed bank",
+          "Botanical garden",
+          "National park",
+          "Zoological park"
+        ],
+        "answer": 2,
+        "explain": "A national park protects species in their natural habitat."
+      },
+      {
+        "q": "Biomagnification refers to:",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Increase in the size of organisms along a food chain",
+          "Increase in the concentration of persistent pollutants at higher trophic levels",
+          "Decrease in energy transfer between trophic levels",
+          "Increase in species diversity following succession"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Increase in the concentration of persistent pollutants at higher trophic levels."
+      },
+      {
+        "q": "Which gas is primarily responsible for ozone layer depletion through catalytic destruction of ozone?",
+        "topic": "Ecology and Biodiversity",
+        "options": [
+          "Oxygen",
+          "Chlorofluorocarbons-derived chlorine radicals",
+          "Nitrogen",
+          "Hydrogen"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Chlorofluorocarbons-derived chlorine radicals."
+      },
+      {
+        "q": "Restriction endonucleases are used in genetic engineering because they:",
+        "topic": "Biotechnology and Environmental Biology",
+        "options": [
+          "Join amino acids together",
+          "Cut DNA at specific recognition sequences",
+          "Produce ATP",
+          "Replicate entire chromosomes independently"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Cut DNA at specific recognition sequences."
+      },
+      {
+        "q": "Which enzyme is commonly used to join DNA fragments during recombinant DNA technology?",
+        "topic": "Biotechnology and Environmental Biology",
+        "options": [
+          "DNA helicase",
+          "DNA ligase",
+          "RNA polymerase",
+          "Reverse transcriptase"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: DNA ligase."
+      },
+      {
+        "q": "During gel electrophoresis, DNA fragments move towards the:",
+        "topic": "Biotechnology and Environmental Biology",
+        "options": [
+          "Negative electrode because DNA is positively charged",
+          "Positive electrode because DNA is negatively charged",
+          "Negative electrode because DNA is neutral",
+          "Positive electrode because DNA contains proteins"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Positive electrode because DNA is negatively charged."
+      },
+      {
+        "q": "Which of the following is commonly used as a vector in genetic engineering?",
+        "topic": "Biotechnology and Environmental Biology",
+        "options": [
+          "Ribosome",
+          "Plasmid",
+          "Lysosome",
+          "Golgi apparatus"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Plasmid."
+      },
+      {
+        "q": "The bacterium commonly used in the production of human insulin through recombinant DNA technology is:",
+        "topic": "Biotechnology and Environmental Biology",
+        "options": [
+          "Escherichia coli",
+          "Plasmodium falciparum",
+          "Rhizopus stolonifer",
+          "Lactobacillus bulgaricus"
+        ],
+        "answer": 0,
+        "explain": "Escherichia coli is widely used to make recombinant insulin."
+      },
+      {
+        "q": "Which of the following best describes a bioreactor?",
+        "topic": "Biotechnology and Environmental Biology",
+        "options": [
+          "An instrument used exclusively for observing cells",
+          "A vessel used to carry out biological processes under controlled conditions",
+          "A device used only for separating DNA fragments",
+          "A structure responsible for photosynthesis"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: A vessel used to carry out biological processes under controlled conditions."
+      },
+      {
+        "q": "The excessive enrichment of water bodies with nutrients, leading to algal blooms, is called:",
+        "topic": "Biotechnology and Environmental Biology",
+        "options": [
+          "Biomagnification",
+          "Eutrophication",
+          "Desertification",
+          "Acidification"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Eutrophication."
+      },
+      {
+        "q": "Which of the following is a major contributor to anthropogenic global warming?",
+        "topic": "Biotechnology and Environmental Biology",
+        "options": [
+          "Increased atmospheric greenhouse gases",
+          "Increased oxygen concentration",
+          "Reduced solar radiation",
+          "Decreased atmospheric water vapour"
+        ],
+        "answer": 0,
+        "explain": "Extra greenhouse gases trap more heat."
+      },
+      {
+        "q": "Acid rain is primarily associated with atmospheric emissions of:",
+        "topic": "Biotechnology and Environmental Biology",
+        "options": [
+          "Oxygen and hydrogen",
+          "Sulphur dioxide and nitrogen oxides",
+          "Carbon monoxide and methane",
+          "Nitrogen and argon"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: Sulphur dioxide and nitrogen oxides."
+      },
+      {
+        "q": "Which of the following best explains the importance of biodiversity conservation?",
+        "topic": "Biotechnology and Environmental Biology",
+        "options": [
+          "It eliminates all competition between organisms",
+          "It maintains ecosystem stability and preserves biological resources",
+          "It prevents every form of natural selection",
+          "It ensures that all species have identical population sizes"
+        ],
+        "answer": 1,
+        "explain": "The correct answer is: It maintains ecosystem stability and preserves biological resources."
       }
     ]
   }
