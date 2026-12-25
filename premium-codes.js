@@ -14,8 +14,7 @@
    To add more codes, run  node tools/make-codes.js 10  and paste the lines.
    ========================================================== */
 window.GST_CODES = [
-  "c949bc279ef6e4f51649de9f18a57c290a3850b5012ca6aeb03edbc4b5c952b7",
-  "a31f79823a77a68bbe39a0410f599c9bc35caaf007ad4c5056e55b296bfa4d9f",
+
   "4516fd87a738e49996c41c0ef3d3ecb59c1d32fef5bae577e7f7c88151ef924b",
   
   
