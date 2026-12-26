@@ -20,6 +20,18 @@
    ========================================================== */
 window.GST_NOTICES = [
   {
+    id: "2026-12-26-a",
+    icon: "star",
+    type: "update",
+    popup: false,
+    free: true,
+    date: "26 Dec 2026",
+    title: "Unlock all your courses",
+    text: "Premium access only. Get Premium to access your courses for tests and exams.",
+    link: "",
+    linkText: ""
+  },
+  {
     id: "2026-12-24-a",
     icon: "alert",
     type: "update",

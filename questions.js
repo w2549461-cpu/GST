@@ -9,10 +9,13 @@ window.GST_CONFIG = {
   shuffleQuestions: true,
   shuffleOptions: true,
   passMark: 50,             // percent shown as "Passing" on results
-  whatsappUrl: "https://whatsapp.com/channel/0029VbCdz9H6rsQoEQkTTV2J/2246",  // official channel link. Students are invited after finishing a test, and see a Join button on the home screen. Leave empty to turn it off.
+  whatsappUrl: "https://whatsapp.com/channel/0029VbCdz9H6rsQoEQkTTV2J",  // official channel link. Students are invited after finishing a test, and see a Join button on the home screen. Leave empty to turn it off.
   groupUrl: "https://chat.whatsapp.com/DZyIWhTEUMsHkJ5hI2mhN1?s=cl&p=a&iam=2",  // student group link
   premiumPrice: "₦2,000",   // shown on the Premium card and in the WhatsApp message
   premiumWhatsApp: "2349058237495",       // your WhatsApp number for premium requests: digits only, with country code, e.g. 2348012345678
+  accountNumber: "9058237495",   // payment account shown to free users
+  accountName: "Temitope Ayomide",
+  bankName: "Moniepoint",        // type your bank's name here, e.g. "OPay"
   freeDailyQuestions: 20,   // most questions a free user can practise in one day. Premium has no limit. Use 0 to remove the limit.
   freeBatchQuestions: 10,   // how many are open at a time
   freeWaitHours: 4,         // hours to wait for the next set (if you change these, also update the moving bar and notices.js)

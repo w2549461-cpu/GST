@@ -865,6 +865,31 @@ html[data-theme=dark] .opt.ok .t,html[data-theme=dark] .ro.right span{color:var(
   <div class="row"><button class="btn" id="pr-cancel" type="button">Cancel</button><button class="btn primary" id="pr-go" type="button">Unlock Premium</button></div>
 </dialog>
 
+<style>
+#dlg-unlock{width:min(92vw,372px);border:1px solid #8883;border-radius:16px;padding:22px;background:var(--surface);color:inherit;box-shadow:0 24px 60px #0006}
+#dlg-unlock::backdrop{background:#0009}
+#dlg-unlock h2{margin:0 0 6px;font-size:20px;line-height:1.3}
+#dlg-unlock p{margin:0 0 16px;font-size:14px;line-height:1.55;opacity:.8}
+.ul-r{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #8883;font-size:13px}
+.ul-r span{opacity:.65}.ul-r b{font-size:15px;text-align:right}
+.ul-link{display:block;width:100%;background:none;border:0;color:inherit;opacity:.7;font:inherit;font-size:13px;min-height:44px;cursor:pointer}
+#ul-copy{border:1px solid #8886;background:none;color:inherit;border-radius:8px;font:inherit;font-size:12px;padding:5px 10px;margin-left:8px;cursor:pointer}
+</style>
+<dialog id="dlg-unlock" aria-label="Premium access">
+  <div id="ul-1"><h2>Unlock all your courses</h2>
+    <p>Premium access only. Get Premium to access your courses for tests and exams.</p>
+    <button type="button" class="btn primary block" id="ul-go">Unlock</button></div>
+  <div id="ul-2" hidden><h2>Payment details</h2>
+    <p>Transfer to the account below, then send your payment screenshot.</p>
+    <div class="ul-r"><span>Amount</span><b id="ul-price"></b></div>
+    <div class="ul-r"><span>Account number</span><div><b id="ul-num"></b><button type="button" id="ul-copy">Copy</button></div></div>
+    <div class="ul-r"><span>Account name</span><b id="ul-name"></b></div>
+    <div class="ul-r" id="ul-bankrow"><span>Bank</span><b id="ul-bank"></b></div>
+    <p style="margin:14px 0">Send the screenshot on WhatsApp to <b id="ul-phone"></b> to get access immediately.</p>
+    <a class="btn primary block" id="ul-wa" target="_blank" rel="noopener">Send screenshot</a>
+    <button type="button" class="ul-link" id="ul-code">I have an access code</button></div>
+  <button type="button" class="ul-link" id="ul-x">Not now</button>
+</dialog>
 <script src="faculties.js"></script>
 <script src="questions.js"></script>
 <script src="premium-codes.js"></script>
@@ -1063,7 +1088,7 @@ function renderProfile(){
     ${url?`<a class="pf-row" id="pf-chan" href="${esc(url)}" target="_blank" rel="noopener"><span>Official GST and LIB channel</span><small>Open</small></a>`:""}
     <button class="pf-row" id="pf-share" type="button"><span>Share this site</span><small>Invite friends</small></button>
     ${isStandalone()?"":`<button class="pf-row" id="pf-install" type="button"><span>Download app</span><small>Add to home screen</small></button>`}
-    <button class="pf-row danger" id="pf-out" type="button"><span>Log out</span></button></div><p class="note" style="text-align:center;margin-top:18px">App version 57</p>`;
+    <button class="pf-row danger" id="pf-out" type="button"><span>Log out</span></button></div><p class="note" style="text-align:center;margin-top:18px">App version 59</p>`;
   $("#pf-notice").onclick=()=>{openNotices();setTimeout(renderProfile,0)};
   if(url)$("#pf-chan").onclick=()=>store.set("gst.chanJoin",true);
   $("#pf-share").onclick=()=>doShare("Practise GST and LIB with OAU CBT: "+shareLink());
@@ -1251,6 +1276,28 @@ function renderPremium(){
   $("#prem-open").onclick=openPrem;
   if(!num)$("#prem-buy").onclick=openPrem;
 }
+function unlockPopup(){
+  if(store.get("gst.unlockDay","")===dayKey()||document.querySelector("dialog[open]")||!$("#home-quota").offsetParent)return;
+  showUnlock();
+}
+document.addEventListener("click",e=>{if(e.target.closest("[data-unlock]")){document.querySelectorAll("dialog[open]").forEach(x=>x.close());showUnlock()}});
+function showUnlock(){
+  const d=$("#dlg-unlock");
+  if(isPremium()||d.open)return;
+  const num=String(CFG.accountNumber||""),wa=String(CFG.premiumWhatsApp||"").replace(/\D/g,"");
+  if(!num||!wa)return;
+  $("#ul-1").hidden=false;$("#ul-2").hidden=true;
+  $("#ul-price").textContent=CFG.premiumPrice||"";$("#ul-bank").textContent=CFG.bankName||"";$("#ul-bankrow").hidden=!CFG.bankName;$("#ul-copy").textContent="Copy";
+  $("#ul-num").textContent=num;$("#ul-name").textContent=CFG.accountName||"";
+  $("#ul-phone").textContent=wa.replace(/^234/,"0");
+  $("#ul-wa").href="https://wa.me/"+wa+"?text="+encodeURIComponent("Good day, I have paid for OAU CBT Premium. I am sending my payment screenshot.");
+  $("#ul-go").onclick=()=>{$("#ul-1").hidden=true;$("#ul-2").hidden=false};
+  $("#ul-copy").onclick=e=>{const b=e.currentTarget;navigator.clipboard&&navigator.clipboard.writeText(num).then(()=>b.textContent="Copied")};
+  $("#ul-code").onclick=()=>{d.close();openPrem()};
+  $("#ul-x").onclick=()=>d.close();
+  store.set("gst.unlockDay",dayKey());d.showModal();
+}
+setInterval(unlockPopup,3000);
 function openPrem(){$("#in-code").value="";bad("code","");$("#dlg-prem").showModal();$("#in-code").focus()}
 async function redeem(){
   const code=$("#in-code").value.trim();
@@ -1375,7 +1422,7 @@ function renderStreak(){
 
 /* ---------- notifications ---------- */
 const safeUrl=u=>/^https?:\/\//i.test(String(u||""))?String(u):"";
-const notices=()=>(window.GST_NOTICES||[]).filter(n=>n&&n.id&&n.title);
+const notices=()=>(window.GST_NOTICES||[]).filter(n=>n&&n.id&&n.title&&!(n.free&&isPremium()));
 function unseenCount(){const seen=store.get("gst.seen",[]);return notices().filter(n=>!seen.includes(n.id)).length}
 function updateBell(){const c=unseenCount(),b=$("#bell-n");b.hidden=!c;b.textContent=c>9?"9+":String(c);$("#bell").classList.toggle("ring",c>0)}
 const NT_IC={
@@ -1397,7 +1444,7 @@ function ntWhen(d){
 }
 function ntCard(n,fresh,seenPremium){
   const u=safeUrl(n.link),ad=n.type==="ad";
-  const act=(n.premium&&!isPremium())?(buyHref()?`<a class="btn primary" href="${esc(buyHref())}" target="_blank" rel="noopener">Get Premium</a>`:""):u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${esc(n.linkText||"Open")}</a>`:"";
+  const act=n.free?'<button type="button" class="btn primary" data-unlock>Unlock</button>':(n.premium&&!isPremium())?(buyHref()?`<a class="btn primary" href="${esc(buyHref())}" target="_blank" rel="noopener">Get Premium</a>`:""):u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${esc(n.linkText||"Open")}</a>`:"";
   return`<article class="nt${fresh?" new":""}">${ntIcon(n.icon||(ad?"tag":"megaphone"))}<div class="nt-body"><div class="nt-top"><span class="nt-tag${ad?" ad":""}">${ad?"Sponsored":"Update"}</span><time>${ntWhen(n.date)}</time></div><h3>${esc(n.title)}</h3>${n.text?`<p>${esc(n.text)}</p>`:""}${act}</div></article>`;
 }
 function openNotices(){
